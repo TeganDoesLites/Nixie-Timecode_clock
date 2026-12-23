@@ -9,10 +9,12 @@ Checked against the [HV5530 datasheet](https://ww1.microchip.com/downloads/aemDo
 - **SPI mode:** the chip shifts on the falling clock edge. Use `SPI_MODE1`, not `SPI_MODE0` (assuming non-inverting level shifters).
 - **Power-up:** outputs can start in a random state. Wire BL to a GPIO with a pull-down. This also allows PWM dimming.
 
-## Firmware blockers
+## Firmware blockers (fixed 2026-12-23)
 
-- **Build fails** in TinyUSB. `lib_ignore = Adafruit TinyUSB Library` in `platformio.ini` made a scratch copy build.
-- **The decoder never reads a frame.** Three bugs in `smpte_ltc.cpp`. A Python port fed generated LTC decoded 0 of 100 frames as written and 99 of 100 with all three fixed:
+The build now succeeds and the decoder logic passes a Python port test (24, 25, 30 and 30 drop-frame, 200 random mid-stream starts each, no wrong values). **Not yet tested on hardware.** The original findings:
+
+- **Build failed** in TinyUSB. Fixed with `lib_ignore = Adafruit TinyUSB Library` in `platformio.ini`.
+- **The decoder never read a frame.** Three bugs in `smpte_ltc.cpp`. A Python port fed generated LTC decoded 0 of 100 frames as written and 99 of 100 with all three fixed:
   1. Sync bytes should be `0xFC, 0xBF`, not `0xFD, 0x3F`.
   2. Sync is only checked every 80 bits from an arbitrary start. Use a sliding window checked after every bit.
   3. A short pulse followed by a long one resets the decoder. It should realign and continue.

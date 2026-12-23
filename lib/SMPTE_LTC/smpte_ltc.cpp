@@ -18,8 +18,10 @@
 // Tolerance window: +/-25% of nominal.
 //
 // LTC sync word occupies bits 64-79 of the 80-bit frame.
-// SMPTE defines the 16-bit value as 0x3FFD, transmitted LSB first (bit 64 first).
-// Stored in bit_buf[8]=0xFD, bit_buf[9]=0x3F after collection.
+// Bits 64-79 in transmission order are 0011 1111 1111 1101. Packed LSB first
+// that is bit_buf[8]=0xFC, bit_buf[9]=0xBF (0xBFFC).
+// The last 80 bits are kept in a sliding window and checked after every bit,
+// so the decoder finds the frame boundary wherever it starts listening.
 //
 // CDJ handling: nominal_us is adaptive (IIR filter), so pitch changes are
 // tracked frame-by-frame. Loops and jumps are handled naturally since the
@@ -60,21 +62,21 @@ void ltc_isr_edge(void) {
 // Decode state - only accessed from loop() via ltc_get_frame().
 // ---------------------------------------------------------------------------
 static uint32_t nominal_us    = 0;   // adaptive half-bit period estimate; 0 = hunting
-static uint8_t  bit_buf[10];         // 80-bit shift register (10 bytes), LSB first
+static uint8_t  bit_buf[10];         // sliding window of the last 80 bits; bit 0 = oldest
 static uint8_t  bit_count     = 0;
 static bool     half_pending  = false;
 static uint32_t half_interval = 0;
 
 // Sync word check: bits 64-79 in bit_buf[8] and bit_buf[9]
-#define SYNC_B8  0xFDu
-#define SYNC_B9  0x3Fu
+#define SYNC_B8  0xFCu
+#define SYNC_B9  0xBFu
 
+// Shift the window down by one and add the newest bit at position 79.
 static void push_bit(uint8_t b) {
-    uint8_t idx = bit_count >> 3;
-    uint8_t pos = bit_count & 7;
-    if (b) bit_buf[idx] |=  (1u << pos);
-    else   bit_buf[idx] &= ~(1u << pos);
-    bit_count++;
+    for (uint8_t i = 0; i < 9; i++)
+        bit_buf[i] = (uint8_t)((bit_buf[i] >> 1) | (bit_buf[i + 1] << 7));
+    bit_buf[9] = (uint8_t)((bit_buf[9] >> 1) | (b ? 0x80u : 0u));
+    if (bit_count < 80) bit_count++;
 }
 
 // Classify nominal half-bit period to frame rate by nearest-nominal match.
@@ -168,8 +170,14 @@ static void decode_one(uint32_t interval) {
             half_pending = false;
             pushed       = true;
         } else {
-            // Expected second short half, got long - lost sync.
-            reset_decoder();
+            // Expected second short half, got long: we paired halves across a
+            // bit boundary. The long interval is a whole 0-bit, so realign on
+            // it and discard the bits collected while out of step.
+            half_pending = false;
+            nominal_us   = (nominal_us * 7u + (interval >> 1)) >> 3;
+            bit_count    = 0;
+            push_bit(0);
+            pushed       = true;
         }
     } else {
         if (interval <= mid) {
@@ -185,9 +193,7 @@ static void decode_one(uint32_t interval) {
     }
 
     if (pushed && bit_count == 80) {
-        try_publish();
-        bit_count = 0;
-        memset(bit_buf, 0, sizeof(bit_buf));
+        try_publish();   // does nothing unless the sync word is at the end
     }
 }
 

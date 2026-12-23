@@ -1,6 +1,6 @@
 # Nixie Timecode Clock: design notes
 
-Notes from a review and design session on 2026-12-23. Nothing here is implemented in the firmware yet.
+Notes from a review and design session on 2026-12-23. Apart from the build and decoder fixes, nothing here is implemented in the firmware yet.
 
 | File | What's in it |
 |---|---|
@@ -10,7 +10,7 @@ Notes from a review and design session on 2026-12-23. Nothing here is implemente
 
 ## Suggested order of work
 
-1. Fix the build and the three decoder bugs.
+1. ~~Fix the build and the three decoder bugs.~~ Done 2026-12-23, not yet tested on hardware.
 2. Check the HV5530 hardware items before powering the tube board.
 3. Add the flywheel states, then forward/reverse reading and raw capture over USB serial.
 4. Add the analog reshaped output.

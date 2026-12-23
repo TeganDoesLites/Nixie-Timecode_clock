@@ -1,5 +1,7 @@
 # Agent prompts
 
+**02 and 03 are done** (2026-12-23, PC-tested, not yet run on hardware).
+
 One task per file. To use one, tell the agent: "Read notes/prompts/00-shared-context.md, then do notes/prompts/NN-name.md."
 
 | Prompt | Depends on | Needs from the owner first | Needs hardware to finish |

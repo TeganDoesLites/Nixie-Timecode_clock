@@ -1,3 +1,14 @@
 {
-    "C_Cpp.default.compilerPath": "c:\\msys64\\clang64.exe"
+    "C_Cpp.default.compilerPath": "c:\\msys64\\clang64.exe",
+    "python.languageServer": "Pylance",
+    "python.analysis.diagnosticSeverityOverrides": {
+        "reportMissingModuleSource": "none",
+        "reportShadowedImports": "none"
+    },
+    "python.analysis.extraPaths": [
+        "",
+        "c:\\Users\\flyin\\.vscode\\extensions\\wmerkens.vscode-circuitpython-v2-0.3.3\\stubs",
+        "c:\\Users\\flyin\\AppData\\Roaming\\Code\\User\\globalStorage\\wmerkens.vscode-circuitpython-v2\\bundle\\20250909\\adafruit-circuitpython-bundle-py-20250909\\lib"
+    ],
+    "circuitpython.board.version": null
 }

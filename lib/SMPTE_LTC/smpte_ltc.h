@@ -1,73 +1,39 @@
-#ifndef _SMPTE_LTC_H_
-#define _SMPTE_LTC_H_
+#pragma once
+#include <stdint.h>
+#include <stdbool.h>
 
-// #include <cstdint>
-// #include <string>
+// SMPTE 12M Linear Timecode biphase mark decoder.
+// Edge timing is measured via micros() - portable across all Arduino platforms.
+// The interrupt is attached internally by ltc_init(); caller just provides the pin.
+// All decoding runs in ltc_get_frame() from loop() - never in ISR context.
 
-using namespace std;
+typedef enum {
+    LTC_FPS_UNKNOWN = 0,
+    LTC_FPS_24      = 24,
+    LTC_FPS_25      = 25,
+    LTC_FPS_30_NDF  = 30,
+    LTC_FPS_30_DF   = 31    // nominal fps is 30; drop_frame flag is set in LTCFrame
+} LTCFrameRate;
 
-class Timecode {
-public:
-  // constructors
-  Timecode();
-  Timecode(unsigned int, unsigned int, unsigned int, unsigned int,
-           double = 30.0, bool = false);
-  Timecode(uint_fast32_t, double = 30.0, bool = false);
-  Timecode(const std::string &, const float & = 30.0, const bool & = false);
+typedef struct {
+    uint8_t      hours;
+    uint8_t      minutes;
+    uint8_t      seconds;
+    uint8_t      frames;
+    LTCFrameRate fps;
+    bool         drop_frame;
+} LTCFrame;
 
-  // static member functions
-  static std::string framesToString(uint_fast32_t, double, bool);
+// pin: interrupt-capable GPIO connected to LTC signal (after comparator frontend).
+// signal_timeout_ms: ms without a valid frame before ltc_signal_valid() returns false.
+void ltc_init(uint8_t pin, uint32_t signal_timeout_ms);
 
-  // getters
-  unsigned int hours() const;
-  unsigned int minutes() const;
-  unsigned int seconds() const;
-  unsigned int frames() const;
-  float framerate() const;
-  bool dropframe() const;
+// Called internally via attachInterrupt - exposed so callers can wire a wrapper if needed.
+void ltc_isr_edge(void);
 
-  uint_fast32_t totalFrames() const;
-  // setters
-  void hours(const unsigned int &);
-  void minutes(const unsigned int &);
-  void seconds(const unsigned int &);
-  void frames(const unsigned int &);
-  void framerate(const float &);
-  void dropframe(const bool &);
+// Call from loop(). Drains the edge buffer and runs the biphase decode state machine.
+// Returns true and fills *out if a new complete frame is available since the last call.
+bool ltc_get_frame(LTCFrame *out);
 
-  // type conversion
-  operator int() const;
-  std::string to_string() const;
-
-  // operators
-  Timecode operator+(const Timecode &) const;
-  Timecode operator+(const int &i) const;
-  Timecode operator-(const Timecode &) const;
-  Timecode operator-(const int &i) const;
-  Timecode operator*(const int &i) const;
-  bool operator==(const Timecode &) const;
-  bool operator!=(const Timecode &) const;
-  bool operator<(const Timecode &) const;
-  bool operator<=(const Timecode &) const;
-  bool operator>(const Timecode &) const;
-  bool operator>=(const Timecode &) const;
-
-  friend std::ostream &operator<<(std::ostream &, const Timecode &);
-
-private:
-  uint_fast16_t _hours;
-  uint_fast16_t _minutes;
-  uint_fast16_t _seconds;
-  uint_fast16_t _frames;
-  double _frameRate;
-  bool _dropFrame;
-
-  uint_fast32_t _maxFrames() const;
-  char _separator() const;
-  void _setTimecode(uint_fast32_t &);
-  void _setTimecode(const char *);
-  uint_fast16_t _nominalFramerate() const;
-  void _validate();
-};
-
-#endif //_TIMECODE_H_
+// Returns true if a valid frame was received within the configured timeout window.
+bool ltc_signal_valid(void);

@@ -11,7 +11,7 @@
 // LTC input
 // Must be an interrupt-capable pin. Signal comes pre-conditioned via
 // comparator / Schmitt trigger frontend (5V -> 3.3V level shift handled externally).
-// TCC0 is reserved exclusively for LTC edge timing capture.
+// Edge timing uses micros() in a pin interrupt.
 // ---------------------------------------------------------------------------
 #define LTC_INPUT_PIN           3    // interrupt-capable GPIO
 
@@ -55,20 +55,3 @@
 #define COLON_HH_MM             0
 #define COLON_MM_SS             1
 #define COLON_SS_FF             2
-
-// ---------------------------------------------------------------------------
-// LTC timing constants
-// Tolerance window: +/- 25% of nominal half-bit period.
-// TCC0 is clocked at 48 MHz after SAMD51 clock configuration.
-// Half-bit periods in microseconds at each frame rate:
-//   24fps  -> 1e6 / (24 * 80 * 2) = 260.42 us
-//   25fps  -> 1e6 / (25 * 80 * 2) = 250.00 us
-//   30fps  -> 1e6 / (30 * 80 * 2) = 208.33 us
-// ---------------------------------------------------------------------------
-#define LTC_HALFBIT_24FPS_US    260
-#define LTC_HALFBIT_25FPS_US    250
-#define LTC_HALFBIT_30FPS_US    208
-#define LTC_TIMING_TOLERANCE    25   // percent
-
-// Signal loss declared after this many milliseconds with no valid frame
-#define LTC_SIGNAL_TIMEOUT_MS   200

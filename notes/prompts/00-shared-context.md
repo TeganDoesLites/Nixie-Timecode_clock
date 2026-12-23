@@ -16,7 +16,7 @@ A Nixie clock that reads SMPTE LTC audio and shows HH MM SS FF on 8 IN-14 tubes,
 
 ## Build and test
 - Build: `~/.platformio/penv/Scripts/pio.exe run`
-- At the time of writing there was no desktop C++ compiler on this machine. Ask before installing one. Without it, a Python port can test logic, but say that this is what you did.
+- PC tests: `~/.platformio/penv/Scripts/pio.exe test -e host` (GCC 5.1, `-std=gnu++11`). Keep testable logic free of Arduino calls, as in `lib/LTCCore` and `lib/Flywheel`.
 - Separate what you tested from what still needs hardware.
 
 ## Finishing

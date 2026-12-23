@@ -59,9 +59,18 @@ For comparison, a 20 ppm crystal drifts about 1.7 s/day. At 29.97 drop-frame the
 - The counter must handle drop-frame skipping.
 - Raw mode over USB serial shows every frame as received.
 
+## Stop, hold and tube saver
+
+- Detect silence within about two bit times (under 1 ms at normal speed). Silence alone cannot tell a stop from a dropout.
+- Setting "on signal loss": **Stop** (hold the last received frame at once) or **Freewheel** (keep counting for the chosen time, then return to the last received frame and hold it).
+- A source that repeats the same frame is paused: hold it.
+- While running, the display adds one frame to make up decode delay. When held, show the last received frame without it.
+- Hold time is set by the user (for example 30 s, 1, 5 or 10 minutes), then the tube saver runs to prevent cathode poisoning.
+- Returning timecode ends the hold or saver. The clock shows whatever is being received now and never resumes from the held time. It takes 3 frames in sequence (about 0.1 s) first, to keep bad data off the tubes.
+
 ## Scrubbing
 
-- Direction: the sync word reads differently in reverse (`0x3FFD`, the value currently in the code).
+- Direction: the sync word reads differently in reverse (`0x3FFD` instead of `0xBFFC`).
 - Speed: track the time of every bit and report it as a percentage of normal. The fixed pulse limits in the decoder must go.
 - Target to test, not a promise: 0.1x to 4x.
 - Depends on the source. Some mute LTC while scrubbing or repeat small chunks of audio, which cannot be read reliably. Tape gets weaker as it slows.

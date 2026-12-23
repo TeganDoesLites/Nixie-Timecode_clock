@@ -7,6 +7,7 @@ Notes from a review and design session on 2026-12-23. Apart from the build and d
 | [code-review.md](code-review.md) | Problems found in the current code and hardware assumptions, and the Mega vs. Grand Central question |
 | [ltc-design.md](ltc-design.md) | Pass-through, generator, reference lock, frame rates, flywheel, scrubbing |
 | [display-and-lighting.md](display-and-lighting.md) | Waveform screen, DIY backlight, fast-scrub light wave |
+| [prompts/](prompts/README.md) | Ready-to-use task prompts for later agents |
 
 ## Suggested order of work
 

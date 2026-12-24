@@ -1,6 +1,6 @@
 # Net sheet
 
-What connects to what. The schematic is [hardware/nixie-clock.kicad_sch](../hardware/nixie-clock.kicad_sch). Last updated 2026-12-23. **Nothing here has been checked against your PCB or schematic, or powered up.**
+What connects to what. The schematic is [hardware/nixie-clock.kicad_sch](../hardware/nixie-clock.kicad_sch). Last updated 2026-12-24. **Nothing here has been checked against your PCB or schematic, or powered up.**
 
 Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not in the firmware. **TBD** = not decided.
 
@@ -19,13 +19,24 @@ Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not i
 | 31 | ENC_B | Knob, phase B | Proposed |
 | 32 | ENC_SW | Knob push switch | Proposed |
 | 33 | BTN_BACK | Menu/Back button, if fitted | Proposed |
-| 22 | SRC_SEL | Output source: reshaped input or generator | Proposed |
-| 23 (timer capable) | LTC_GEN | Generated LTC, to the output filter | Proposed |
+| 22 | SRC_SEL | Output source: low = reshaped input, high = generator | Proposed |
+| 23 (timer capable) | LTC_GEN | Generated LTC, to the output circuit | Proposed |
+| 29 | RELAY_EN | High = the clock drives the output; low = input wired to output | Proposed |
 | A3 | VIN_SENSE | Input voltage divider, see Hold-up capacitor | FW, off until fitted |
-| 37 | GPS_PPS | GPS pulse per second, if used | Proposed |
-| A2 | WAVE_ADC | Signal before the comparator, 0-3.3 V | Proposed |
-| 20 (SDA), 21 (SCL) | I2C | DS3231, if used | Proposed |
-| TBD | LCD_* | Screen, on its own SPI bus (prompt 07) | TBD |
+| A2 | WAVE_ADC | Copy of the signal before the comparator, 0-3.3 V | Proposed |
+| 14 | LCD_MOSI | Both screens, data | Proposed |
+| 15 | LCD_SCK | Both screens, clock | Proposed |
+| 24 | LCD_A0 | Mono screen, command or data | Proposed |
+| 25 | LCD_RST | Both screens, reset | Proposed |
+| 26 | LCD_CS | Mono screen, chip select | Proposed |
+| 27 | TFT_DC | Colour screen, command or data | Proposed |
+| 28 | TFT_CS | Colour screen, chip select | Proposed |
+| 12 | TFT_BL | Colour screen backlight (PWM) | Proposed |
+| 1 (TX) | BT_RX | ESP32 serial input, through 1k | Proposed |
+| 0 (RX) | BT_TX | ESP32 serial output, through 499R | Proposed |
+| 20 (SDA), 21 (SCL) | I2C | DS3231 clock chip | Proposed |
+| 2 | CLK_32K | DS3231 32 kHz output | Proposed |
+| SWD header | SWCLK, SWDIO, RESET | Cable from J10, so the ESP32 can load firmware | Proposed |
 
 All pins are 3.3 V and **not 5 V tolerant**.
 
@@ -34,9 +45,10 @@ All pins are 3.3 V and **not 5 V tolerant**.
 | Rail | Feeds | Status |
 |---|---|---|
 | 12 V in | USB-C through a PD trigger set to 12 V, then a 2 A fuse. Feeds everything below and the Grand Central DC jack | Decided, not built |
-| 3.3 V | Microcontroller, comparator output, knob | From the board |
-| 5 V | SN74AHCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A. All 30 LEDs full on is estimated at about 1.8 A |
-| 12 V (10.8-13.2 V) | HV5530 VDD and POL, level shifters, 170 V module | From USB-C |
+| 3.3 V | Microcontroller, comparator, knob, mono screen, clock chip, source switch | From the board |
+| BT_3V3 | ESP32-C3 module only | Its own AP2112K-3.3 regulator from 5 V |
+| 5 V | SN74AHCT125, LEDs, colour screen, ESP32 regulator. **A 12 V to 5 V module, not the board's 5V pin** | 3 A. **48 LEDs (30 plus 18 screen edge) full on is estimated at about 2.9 A, so cap the brightness** |
+| 12 V (10.8-13.2 V) | HV5530 VDD and POL, level shifters, 170 V module, output driver, relay | From USB-C |
 | 170 V | Tube and colon anodes, through one resistor each | NCH8200HV module (170 V fixed, 30 mA max, no enable pin). Q1 switches its 12 V from PSU_EN |
 | GND | Common to all of the above | |
 
@@ -154,24 +166,45 @@ One SK6812 RGBW chain from the SN74AHCT125 output (input from pin 11), in this o
 | D11-D18 | 8 | Under the tubes | SK6812 RGBW 5050, about 3000 K (Adafruit 2757 or 2760) or 4500 K (2758) |
 | D19-D34 | 16 | Sides of the tube glass, two per tube | Side-facing RGBW. **Part not chosen** |
 | D35-D40 | 6 | Colons, two each | Same as D19-D34 |
+| Off board | 18 | Edge light for the mono screen, on J8 (5 V, GND, data from D40) | SK6812 4020 side view |
 
 The side LEDs are drawn with the 6-pin pinout of the [Normand SK6812SIDE-FRGBW](https://www.normandled.com/upload/202011/SK6812SIDE-FRGBW%20LED%20Datasheet.pdf). Its white is 5500-7500 K, so do not buy that one: a warm part must match its pinout, or the symbol must change.
 
 LED data is sent by DMA (Adafruit DMA neopixel library, pin 11), so LED updates do not block interrupts. Not yet tried on hardware.
 
+## Screens
+
+Both share pins 14 and 15. Fit either or both.
+
+| Screen | Connector | Power | Notes |
+|---|---|---|---|
+| EA DOGL128S-6, mono 128x64 | J5 (LCD pins 1-20, nothing connected) and J6 (pins 21-40) | 3.3 V | Nine 1 uF capacitors (C50-C58). Its row 21-40 is numbered in the opposite direction to row 1-20: check the footprint |
+| Adafruit 4311, 2.0" colour | J7, 11 pins in the header's own order | 5 V | Its SD card is not connected |
+
+## Bluetooth
+
+ESP32-C3-WROOM-02 (U9) on its own regulator (U10). For firmware updates, phone settings and setting the time.
+
+- Serial link to the Grand Central on pins 0 and 1.
+- Firmware update: J10 cables to the Grand Central SWD header (2x5, 1.27 mm; check that yours has the connector fitted). The plan is to use the Adafruit_DAP library on the ESP32. **Adafruit does not list the ESP32-C3 as a tested host, so prove this before ordering boards.**
+- USB on J11 loads the ESP32 itself. SW3 is its boot button.
+- Keep copper and metal away from the module's antenna.
+
+## Clock chip
+
+DS3231 (U11) with a CR2032 cell (BT1). I2C on pins 20 and 21 with 4.7k pull-ups, 32 kHz output to pin 2. Do not fit a charger on the cell.
+
 ## LTC audio
 
-Parts are TBD (prompt 09).
-
-| Net | From | To |
+| Stage | Parts | Notes |
 |---|---|---|
-| LTC input | Input connector | Protection, then active balanced receiver |
-| Receiver output | Receiver | Comparator with hysteresis; output filter; scaling to WAVE_ADC |
-| LTC_IN | Comparator | Pin 3 |
-| Output | Source select (reshaped or LTC_GEN), filter, level trim, line driver | Output connector |
-| Bypass | Proposed relay | Connects input to output when unpowered |
-
-Never wire raw LTC to a microcontroller pin.
+| Input | J3, C9/C10, R12/R13, comparator U7 | Never wire raw LTC to a microcontroller pin |
+| Waveform copy | U14 buffer, R84 | To A2 |
+| Source select | U12, NC7SB3157 | SRC_SEL low = input, high = generator |
+| Edge shaping | R72 1k2, C69 10n | About 24 us rise time (calculated). The figure to meet, 25 us +/- 5 us, comes from a [secondary source](http://www.philrees.co.uk/articles/timecode.htm), not the SMPTE standard |
+| Level | RV1 10k trim | |
+| Balanced driver | U13 OPA1678 on 12 V, C71/C72 47u non-polar, R76/R77 47R | Up to about 5.9 V peak to peak between pins 2 and 3 (calculated) |
+| Relay | K1 G6K-2F-Y 12 V, Q3, D41 | Off or unpowered: J3 wired straight to J4. On: J4 driven by the clock |
 
 ## Check before applying 170 V
 
@@ -191,6 +224,7 @@ Set as net classes in `hardware/nixie-clock.kicad_pro`, so KiCad applies them wh
 | PWR_12V | `12V_RAW`, `+12V`, `VIN`, `HOLDUP` | 1.5 | 0.25 | 1.0 / 0.5 |
 | PWR_HV_FEED | `Net-(Q1-D)`, the switched 12 V to the 170 V module | 0.8 | 0.25 | 1.0 / 0.5 |
 | PWR_5V | `+5V` (use a copper pour) | 2.0 | 0.25 | 1.0 / 0.5 |
+| PWR_3V3 | `BT_3V3`, the ESP32 supply | 0.6 | 0.2 | 0.8 / 0.4 |
 | GROUND | `GND` (use the ground plane) | 0.5 | 0.2 | 0.8 / 0.4 |
 | Default | everything else: logic, LED data, LTC, `+3V3` | 0.25 | 0.2 | 0.6 / 0.3 |
 

@@ -1357,7 +1357,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "A"
-			(at 0 20.32 0)
+			(at 0 66.04 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1365,7 +1365,7 @@
 			)
 		)
 		(property "Value" "GrandCentral_M4"
-			(at 0 17.78 0)
+			(at 0 63.5 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1383,8 +1383,8 @@
 		)
 		(symbol "GrandCentral_M4_0_1"
 			(rectangle
-				(start -10.16 15.24)
-				(end 10.16 -15.24)
+				(start -10.16 60.96)
+				(end 10.16 -58.42)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -1396,7 +1396,7 @@
 		)
 		(symbol "GrandCentral_M4_1_1"
 			(pin passive line
-				(at -15.24 12.7 0)
+				(at -15.24 38.1 0)
 				(length 5.08)
 				(name "VIN"
 					(effects
@@ -1414,7 +1414,7 @@
 				)
 			)
 			(pin power_out line
-				(at -15.24 10.16 0)
+				(at -15.24 33.02 0)
 				(length 5.08)
 				(name "3V3"
 					(effects
@@ -1432,7 +1432,7 @@
 				)
 			)
 			(pin passive line
-				(at -15.24 7.62 0)
+				(at -15.24 27.94 0)
 				(length 5.08)
 				(name "5V"
 					(effects
@@ -1450,7 +1450,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 5.08 0)
+				(at -15.24 22.86 0)
 				(length 5.08)
 				(name "GND"
 					(effects
@@ -1468,7 +1468,7 @@
 				)
 			)
 			(pin input line
-				(at -15.24 2.54 0)
+				(at -15.24 17.78 0)
 				(length 5.08)
 				(name "A3"
 					(effects
@@ -1485,8 +1485,26 @@
 					)
 				)
 			)
+			(pin output line
+				(at -15.24 12.7 0)
+				(length 5.08)
+				(name "D7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
 			(pin input line
-				(at -15.24 0 0)
+				(at -15.24 -2.54 0)
 				(length 5.08)
 				(name "D3"
 					(effects
@@ -1503,17 +1521,17 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -15.24 -2.54 0)
+			(pin input line
+				(at -15.24 -7.62 0)
 				(length 5.08)
-				(name "D24"
+				(name "A2"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number "D24"
+				(number "A2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -1521,8 +1539,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -15.24 -5.08 0)
+			(pin output line
+				(at -15.24 -27.94 0)
 				(length 5.08)
 				(name "D22"
 					(effects
@@ -1539,8 +1557,8 @@
 					)
 				)
 			)
-			(pin passive line
-				(at -15.24 -7.62 0)
+			(pin output line
+				(at -15.24 -33.02 0)
 				(length 5.08)
 				(name "D23"
 					(effects
@@ -1558,7 +1576,25 @@
 				)
 			)
 			(pin output line
-				(at 15.24 12.7 180)
+				(at -15.24 -38.1 0)
+				(length 5.08)
+				(name "D29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D29"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 58.42 180)
 				(length 5.08)
 				(name "D11"
 					(effects
@@ -1576,79 +1612,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 10.16 180)
-				(length 5.08)
-				(name "D6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D6"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 7.62 180)
-				(length 5.08)
-				(name "D7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D7"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 5.08 180)
-				(length 5.08)
-				(name "D8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D8"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 2.54 180)
-				(length 5.08)
-				(name "D10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number "D10"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin output line
-				(at 15.24 0 180)
+				(at 15.24 45.72 180)
 				(length 5.08)
 				(name "MOSI_51"
 					(effects
@@ -1666,7 +1630,7 @@
 				)
 			)
 			(pin output line
-				(at 15.24 -2.54 180)
+				(at 15.24 38.1 180)
 				(length 5.08)
 				(name "SCK_52"
 					(effects
@@ -1683,8 +1647,278 @@
 					)
 				)
 			)
-			(pin input line
+			(pin output line
+				(at 15.24 30.48 180)
+				(length 5.08)
+				(name "D10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 22.86 180)
+				(length 5.08)
+				(name "D8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 10.16 180)
+				(length 5.08)
+				(name "D14_MOSI"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 7.62 180)
+				(length 5.08)
+				(name "D15_SCK"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 5.08 180)
+				(length 5.08)
+				(name "D24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D24"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 2.54 180)
+				(length 5.08)
+				(name "D25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D25"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 0 180)
+				(length 5.08)
+				(name "D26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D26"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -2.54 180)
+				(length 5.08)
+				(name "D27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D27"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
 				(at 15.24 -5.08 180)
+				(length 5.08)
+				(name "D28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D28"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -7.62 180)
+				(length 5.08)
+				(name "D12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -22.86 180)
+				(length 5.08)
+				(name "D1_TX"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 -25.4 180)
+				(length 5.08)
+				(name "D0_RX"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 15.24 -30.48 180)
+				(length 5.08)
+				(name "D20_SDA"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 15.24 -33.02 180)
+				(length 5.08)
+				(name "D21_SCL"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 -35.56 180)
+				(length 5.08)
+				(name "D2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "D2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 15.24 -48.26 180)
 				(length 5.08)
 				(name "D30"
 					(effects
@@ -1702,7 +1936,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -7.62 180)
+				(at 15.24 -50.8 180)
 				(length 5.08)
 				(name "D31"
 					(effects
@@ -1720,7 +1954,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -10.16 180)
+				(at 15.24 -53.34 180)
 				(length 5.08)
 				(name "D32"
 					(effects
@@ -1738,7 +1972,7 @@
 				)
 			)
 			(pin input line
-				(at 15.24 -12.7 180)
+				(at 15.24 -55.88 180)
 				(length 5.08)
 				(name "D33"
 					(effects

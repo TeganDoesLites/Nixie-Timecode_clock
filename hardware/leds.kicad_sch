@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Nixie Timecode Clock: LEDs")
-		(date "2026-12-23")
-		(rev "B")
+		(date "2026-12-24")
+		(rev "C")
 	)
 	(lib_symbols
 		(symbol "74xx:74AHCT125"
@@ -1352,7 +1352,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "af5bdb2c-47e2-5450-8ef2-7046c5e76eeb")
+		(uuid "0daffbcc-d743-5fb9-92bf-7ffce4f079ff")
 	)
 	(symbol
 		(lib_id "74xx:74AHCT125")
@@ -1362,7 +1362,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9297aedc-cd80-56d0-9989-477a626a7b70")
+		(uuid "77479e08-e787-5a2e-9139-0cab298f2198")
 		(property "Reference" "U8"
 			(at 38.1 30.48 0)
 			(effects
@@ -1389,13 +1389,13 @@
 			)
 		)
 		(pin "2"
-			(uuid "861a4668-efda-54ac-8826-beb580ba0852")
+			(uuid "1f215a80-0ec9-5189-8e46-e1117b73713e")
 		)
 		(pin "1"
-			(uuid "0daffbcc-d743-5fb9-92bf-7ffce4f079ff")
+			(uuid "175170b9-5c6f-5f7b-810a-0152f192fb06")
 		)
 		(pin "3"
-			(uuid "77479e08-e787-5a2e-9139-0cab298f2198")
+			(uuid "3411e3f6-94af-5acc-8bda-a6dd764cc175")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1415,7 +1415,7 @@
 			)
 			(justify right)
 		)
-		(uuid "1f215a80-0ec9-5189-8e46-e1117b73713e")
+		(uuid "40ea96de-b9fc-51c0-9231-88d89ea4b783")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -1425,7 +1425,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "175170b9-5c6f-5f7b-810a-0152f192fb06")
+		(uuid "aa656226-6379-5acb-a4fe-8e0610a6e65c")
 		(property "Reference" "#PWR55"
 			(at 38.1 54.61 0)
 			(effects
@@ -1454,7 +1454,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3411e3f6-94af-5acc-8bda-a6dd764cc175")
+			(uuid "37803fc1-f25e-5a30-8b73-a6a56ecc0a57")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1473,7 +1473,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "40ea96de-b9fc-51c0-9231-88d89ea4b783")
+		(uuid "8d5d6090-4072-5ced-9476-9e92969eb9d6")
 		(property "Reference" "R53"
 			(at 58.42 34.925 0)
 			(effects
@@ -1500,10 +1500,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "aa656226-6379-5acb-a4fe-8e0610a6e65c")
+			(uuid "f6c8bde7-d74d-52d2-8328-3c8166220687")
 		)
 		(pin "2"
-			(uuid "37803fc1-f25e-5a30-8b73-a6a56ecc0a57")
+			(uuid "6db9bae2-f32a-5f61-9724-1de4e68ce9c2")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1522,7 +1522,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8d5d6090-4072-5ced-9476-9e92969eb9d6")
+		(uuid "f6c0c10c-616a-59be-8bd7-7ece7612cf17")
 		(property "Reference" "D11"
 			(at 93.98 27.94 0)
 			(effects
@@ -1549,16 +1549,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "f6c8bde7-d74d-52d2-8328-3c8166220687")
+			(uuid "4c62330a-f2cf-510f-a64e-5eab4f8be7b1")
 		)
 		(pin "1"
-			(uuid "6db9bae2-f32a-5f61-9724-1de4e68ce9c2")
+			(uuid "48c6f05c-4fbe-5c8a-9d41-cfc11472aa29")
 		)
 		(pin "3"
-			(uuid "f6c0c10c-616a-59be-8bd7-7ece7612cf17")
+			(uuid "6b5985d4-c76c-55f0-9596-96055cffae09")
 		)
 		(pin "2"
-			(uuid "4c62330a-f2cf-510f-a64e-5eab4f8be7b1")
+			(uuid "61277eab-0c5e-5efc-9c55-3bc870d3b954")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1577,7 +1577,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "48c6f05c-4fbe-5c8a-9d41-cfc11472aa29")
+		(uuid "1cca671c-add3-5a29-8d48-9f018222f13a")
 		(property "Reference" "#PWR56"
 			(at 81.28 21.59 0)
 			(effects
@@ -1605,7 +1605,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b5985d4-c76c-55f0-9596-96055cffae09")
+			(uuid "52426153-56ba-5872-a3dc-6a920701aaba")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1624,7 +1624,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "61277eab-0c5e-5efc-9c55-3bc870d3b954")
+		(uuid "4c4e0da8-7d7e-56d8-8920-76e99231c30c")
 		(property "Reference" "#PWR57"
 			(at 81.28 54.61 0)
 			(effects
@@ -1653,7 +1653,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1cca671c-add3-5a29-8d48-9f018222f13a")
+			(uuid "5ca9bfa4-ec1d-5d6f-a3e9-e44bd4dc7e8e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1672,7 +1672,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "52426153-56ba-5872-a3dc-6a920701aaba")
+		(uuid "e35cb9a1-e660-50d5-bb2b-18356fc67dc5")
 		(property "Reference" "C14"
 			(at 102.235 58.42 0)
 			(effects
@@ -1699,10 +1699,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c4e0da8-7d7e-56d8-8920-76e99231c30c")
+			(uuid "9f41b4ee-fcc0-5e9c-bf9a-c3205c95bc4d")
 		)
 		(pin "2"
-			(uuid "5ca9bfa4-ec1d-5d6f-a3e9-e44bd4dc7e8e")
+			(uuid "3bfba855-d7ca-5f5f-96a4-e28ba3bc75b5")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1721,7 +1721,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e35cb9a1-e660-50d5-bb2b-18356fc67dc5")
+		(uuid "0f5322e0-b1dc-5a7c-8537-d2d6b7b86b53")
 		(property "Reference" "#PWR58"
 			(at 97.79 46.99 0)
 			(effects
@@ -1749,7 +1749,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9f41b4ee-fcc0-5e9c-bf9a-c3205c95bc4d")
+			(uuid "370355e7-0705-5984-afa2-2460ecc3edc1")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1768,7 +1768,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3bfba855-d7ca-5f5f-96a4-e28ba3bc75b5")
+		(uuid "c311bfe3-ca7a-5092-aa1e-cbf2e18d3402")
 		(property "Reference" "#PWR59"
 			(at 97.79 72.39 0)
 			(effects
@@ -1797,7 +1797,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0f5322e0-b1dc-5a7c-8537-d2d6b7b86b53")
+			(uuid "afe04a8d-3fbd-5a6d-a386-36618b5ea680")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1817,7 +1817,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "370355e7-0705-5984-afa2-2460ecc3edc1")
+		(uuid "e09796a8-1740-5694-8674-1941a85cd255")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -1827,7 +1827,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c311bfe3-ca7a-5092-aa1e-cbf2e18d3402")
+		(uuid "b6464393-09e3-5c1e-846c-7e45c8f95593")
 		(property "Reference" "D12"
 			(at 132.08 27.94 0)
 			(effects
@@ -1854,16 +1854,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "afe04a8d-3fbd-5a6d-a386-36618b5ea680")
+			(uuid "eec80c57-120d-5dcd-805a-0bb9f032730b")
 		)
 		(pin "1"
-			(uuid "e09796a8-1740-5694-8674-1941a85cd255")
+			(uuid "9e7d0400-a2f9-502b-95de-9775e31bf43b")
 		)
 		(pin "3"
-			(uuid "b6464393-09e3-5c1e-846c-7e45c8f95593")
+			(uuid "5ca11988-aa6d-5398-9201-773714c14357")
 		)
 		(pin "2"
-			(uuid "eec80c57-120d-5dcd-805a-0bb9f032730b")
+			(uuid "067ab7c8-c617-5735-a66b-36370e646a53")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1882,7 +1882,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9e7d0400-a2f9-502b-95de-9775e31bf43b")
+		(uuid "4fd938a1-fa0a-5828-81f5-f4ccb3f03b99")
 		(property "Reference" "#PWR60"
 			(at 119.38 21.59 0)
 			(effects
@@ -1910,7 +1910,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5ca11988-aa6d-5398-9201-773714c14357")
+			(uuid "4b4bc6e9-5622-536a-98b2-e977aeca3d5f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1929,7 +1929,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "067ab7c8-c617-5735-a66b-36370e646a53")
+		(uuid "6650a1cc-52b4-551a-b06e-7644ff4e0385")
 		(property "Reference" "#PWR61"
 			(at 119.38 54.61 0)
 			(effects
@@ -1958,7 +1958,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4fd938a1-fa0a-5828-81f5-f4ccb3f03b99")
+			(uuid "ac72bd24-f0b3-532e-bf78-8681d1f0ac5e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -1977,7 +1977,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4b4bc6e9-5622-536a-98b2-e977aeca3d5f")
+		(uuid "56f702a9-1173-5aeb-be8c-76ac711f48b0")
 		(property "Reference" "C15"
 			(at 140.335 58.42 0)
 			(effects
@@ -2004,10 +2004,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "6650a1cc-52b4-551a-b06e-7644ff4e0385")
+			(uuid "a0992e1a-fdf6-5ab7-9635-ee2c1123dc89")
 		)
 		(pin "2"
-			(uuid "ac72bd24-f0b3-532e-bf78-8681d1f0ac5e")
+			(uuid "1f101d1a-d058-56c9-9929-ab95c61c4593")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2026,7 +2026,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "56f702a9-1173-5aeb-be8c-76ac711f48b0")
+		(uuid "69fa7f7f-6ef6-50fd-bd99-3284bf0d03b0")
 		(property "Reference" "#PWR62"
 			(at 135.89 46.99 0)
 			(effects
@@ -2054,7 +2054,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0992e1a-fdf6-5ab7-9635-ee2c1123dc89")
+			(uuid "54da653b-11ae-5558-b768-b27cfa15c961")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2073,7 +2073,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1f101d1a-d058-56c9-9929-ab95c61c4593")
+		(uuid "075401b2-4892-5b14-9ef2-3209fc0562d3")
 		(property "Reference" "#PWR63"
 			(at 135.89 72.39 0)
 			(effects
@@ -2102,7 +2102,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "69fa7f7f-6ef6-50fd-bd99-3284bf0d03b0")
+			(uuid "4b150a8e-eee5-50bb-bd01-61c4c2e9d30a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2122,7 +2122,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "54da653b-11ae-5558-b768-b27cfa15c961")
+		(uuid "e9e0535b-205c-5372-be5f-66c3ef935334")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -2132,7 +2132,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "075401b2-4892-5b14-9ef2-3209fc0562d3")
+		(uuid "f8892ab3-e014-58f7-b6b2-0215d5a9db2d")
 		(property "Reference" "D13"
 			(at 170.18 27.94 0)
 			(effects
@@ -2159,16 +2159,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "4b150a8e-eee5-50bb-bd01-61c4c2e9d30a")
+			(uuid "7558dc49-38ec-520d-8609-cafdc57d7b84")
 		)
 		(pin "1"
-			(uuid "e9e0535b-205c-5372-be5f-66c3ef935334")
+			(uuid "a45dd4a5-ba12-570d-b95e-6a83273584de")
 		)
 		(pin "3"
-			(uuid "f8892ab3-e014-58f7-b6b2-0215d5a9db2d")
+			(uuid "a3585a3d-59c6-5f66-b0ad-6ca2e7902295")
 		)
 		(pin "2"
-			(uuid "7558dc49-38ec-520d-8609-cafdc57d7b84")
+			(uuid "7846eb33-3eac-50c9-acf4-8dcfe84c68e2")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2187,7 +2187,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a45dd4a5-ba12-570d-b95e-6a83273584de")
+		(uuid "031654b0-c17a-51f2-81bf-eaa27b3f9e0c")
 		(property "Reference" "#PWR64"
 			(at 157.48 21.59 0)
 			(effects
@@ -2215,7 +2215,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a3585a3d-59c6-5f66-b0ad-6ca2e7902295")
+			(uuid "3aaf9b12-961d-56a4-ad11-ab1d3cf69c92")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2234,7 +2234,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7846eb33-3eac-50c9-acf4-8dcfe84c68e2")
+		(uuid "cee5eed5-5fa1-5e24-b83f-45b45c273323")
 		(property "Reference" "#PWR65"
 			(at 157.48 54.61 0)
 			(effects
@@ -2263,7 +2263,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "031654b0-c17a-51f2-81bf-eaa27b3f9e0c")
+			(uuid "25ba3b29-5a38-5047-bafd-a6b52b813e3d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2282,7 +2282,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3aaf9b12-961d-56a4-ad11-ab1d3cf69c92")
+		(uuid "58cd79b0-9ea3-53df-bc06-454bac54aad0")
 		(property "Reference" "C16"
 			(at 178.435 58.42 0)
 			(effects
@@ -2309,10 +2309,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "cee5eed5-5fa1-5e24-b83f-45b45c273323")
+			(uuid "4d666901-4341-5dd5-8753-cccfd6f3e25c")
 		)
 		(pin "2"
-			(uuid "25ba3b29-5a38-5047-bafd-a6b52b813e3d")
+			(uuid "db4f7a8e-eca4-5240-bea8-638e4a5b356e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2331,7 +2331,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "58cd79b0-9ea3-53df-bc06-454bac54aad0")
+		(uuid "c653b0ab-7815-50de-a0b1-6ea4768d785f")
 		(property "Reference" "#PWR66"
 			(at 173.99 46.99 0)
 			(effects
@@ -2359,7 +2359,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d666901-4341-5dd5-8753-cccfd6f3e25c")
+			(uuid "90173e1f-36a6-5f0f-a208-8c00c7040db2")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2378,7 +2378,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "db4f7a8e-eca4-5240-bea8-638e4a5b356e")
+		(uuid "8de34941-bc75-57e7-9aea-cdb0ef031609")
 		(property "Reference" "#PWR67"
 			(at 173.99 72.39 0)
 			(effects
@@ -2407,7 +2407,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c653b0ab-7815-50de-a0b1-6ea4768d785f")
+			(uuid "7cae8bcb-f648-5840-881b-b90ab5621b60")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2427,7 +2427,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "90173e1f-36a6-5f0f-a208-8c00c7040db2")
+		(uuid "9b75a173-1102-5f0d-b3e8-ae65c21c347d")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -2437,7 +2437,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8de34941-bc75-57e7-9aea-cdb0ef031609")
+		(uuid "9a9327b4-4a52-5e62-8c95-8ddcd105588f")
 		(property "Reference" "D14"
 			(at 208.28 27.94 0)
 			(effects
@@ -2464,16 +2464,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "7cae8bcb-f648-5840-881b-b90ab5621b60")
+			(uuid "0c6dfc6f-627c-5482-9429-7cd749397ff7")
 		)
 		(pin "1"
-			(uuid "9b75a173-1102-5f0d-b3e8-ae65c21c347d")
+			(uuid "e585a478-ea67-5ccd-a9ae-24c1140135db")
 		)
 		(pin "3"
-			(uuid "9a9327b4-4a52-5e62-8c95-8ddcd105588f")
+			(uuid "e5d37d2b-d841-5e35-be46-0ac4b687a115")
 		)
 		(pin "2"
-			(uuid "0c6dfc6f-627c-5482-9429-7cd749397ff7")
+			(uuid "0e40191f-14a6-58c7-815f-730dac361026")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2492,7 +2492,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e585a478-ea67-5ccd-a9ae-24c1140135db")
+		(uuid "4124d9fe-b9b3-55c1-ba35-f95ea0d61447")
 		(property "Reference" "#PWR68"
 			(at 195.58 21.59 0)
 			(effects
@@ -2520,7 +2520,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e5d37d2b-d841-5e35-be46-0ac4b687a115")
+			(uuid "33369a78-9c0a-5353-9389-a45477e1346d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2539,7 +2539,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0e40191f-14a6-58c7-815f-730dac361026")
+		(uuid "931bc890-8412-55f2-a5a0-f0a34b61d762")
 		(property "Reference" "#PWR69"
 			(at 195.58 54.61 0)
 			(effects
@@ -2568,7 +2568,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4124d9fe-b9b3-55c1-ba35-f95ea0d61447")
+			(uuid "abb1995f-bf66-5f1f-901a-582b8c544c17")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2587,7 +2587,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "33369a78-9c0a-5353-9389-a45477e1346d")
+		(uuid "62c85f75-d5d8-5254-9567-fcddb88ce233")
 		(property "Reference" "C17"
 			(at 216.535 58.42 0)
 			(effects
@@ -2614,10 +2614,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "931bc890-8412-55f2-a5a0-f0a34b61d762")
+			(uuid "5f417c8d-a898-519c-907e-4cb43cc244c6")
 		)
 		(pin "2"
-			(uuid "abb1995f-bf66-5f1f-901a-582b8c544c17")
+			(uuid "4b87df85-9f95-5c2b-910b-7659305e8351")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2636,7 +2636,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "62c85f75-d5d8-5254-9567-fcddb88ce233")
+		(uuid "2bad79f0-70e7-505c-a9c7-c113c31cc061")
 		(property "Reference" "#PWR70"
 			(at 212.09 46.99 0)
 			(effects
@@ -2664,7 +2664,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f417c8d-a898-519c-907e-4cb43cc244c6")
+			(uuid "90472ff0-1011-5288-903a-05df2bffe75e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2683,7 +2683,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4b87df85-9f95-5c2b-910b-7659305e8351")
+		(uuid "927cb8aa-6b0f-5e5f-8e39-6db710babd62")
 		(property "Reference" "#PWR71"
 			(at 212.09 72.39 0)
 			(effects
@@ -2712,7 +2712,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2bad79f0-70e7-505c-a9c7-c113c31cc061")
+			(uuid "5dfa9205-29e2-531d-8611-9938e2fb2d5f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2732,7 +2732,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "90472ff0-1011-5288-903a-05df2bffe75e")
+		(uuid "7ce60ec7-da2f-5be8-b1e6-443969a2c256")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -2742,7 +2742,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "927cb8aa-6b0f-5e5f-8e39-6db710babd62")
+		(uuid "dfafbc86-e115-55ef-9a00-532669345a50")
 		(property "Reference" "D15"
 			(at 246.38 27.94 0)
 			(effects
@@ -2769,16 +2769,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "5dfa9205-29e2-531d-8611-9938e2fb2d5f")
+			(uuid "0149dec4-c096-51e1-a51a-08bff319c5e7")
 		)
 		(pin "1"
-			(uuid "7ce60ec7-da2f-5be8-b1e6-443969a2c256")
+			(uuid "19dc7375-37f1-552a-bd9c-02425166b334")
 		)
 		(pin "3"
-			(uuid "dfafbc86-e115-55ef-9a00-532669345a50")
+			(uuid "ca7fdd89-54d7-5c65-84a2-ea75f3470cdb")
 		)
 		(pin "2"
-			(uuid "0149dec4-c096-51e1-a51a-08bff319c5e7")
+			(uuid "89663be3-14fe-597e-806e-885db4d674a7")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2797,7 +2797,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "19dc7375-37f1-552a-bd9c-02425166b334")
+		(uuid "3841df6c-625c-5b50-9048-48e843495e4a")
 		(property "Reference" "#PWR72"
 			(at 233.68 21.59 0)
 			(effects
@@ -2825,7 +2825,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ca7fdd89-54d7-5c65-84a2-ea75f3470cdb")
+			(uuid "bb96923e-4a4f-5fdd-8b30-3b8e131f7d8b")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2844,7 +2844,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "89663be3-14fe-597e-806e-885db4d674a7")
+		(uuid "e01ca435-eff3-5b97-8d83-822358d1ec3c")
 		(property "Reference" "#PWR73"
 			(at 233.68 54.61 0)
 			(effects
@@ -2873,7 +2873,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3841df6c-625c-5b50-9048-48e843495e4a")
+			(uuid "ae15f214-0278-50c4-a3bb-f55800f1b34e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2892,7 +2892,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bb96923e-4a4f-5fdd-8b30-3b8e131f7d8b")
+		(uuid "a55ff4e4-32da-5844-a3b0-acbda1111002")
 		(property "Reference" "C18"
 			(at 254.635 58.42 0)
 			(effects
@@ -2919,10 +2919,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e01ca435-eff3-5b97-8d83-822358d1ec3c")
+			(uuid "d6c72503-9edb-5209-a5ac-9a1709787018")
 		)
 		(pin "2"
-			(uuid "ae15f214-0278-50c4-a3bb-f55800f1b34e")
+			(uuid "39a033c2-a5eb-540d-9297-52049583c89d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2941,7 +2941,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a55ff4e4-32da-5844-a3b0-acbda1111002")
+		(uuid "fd30f0ce-42b1-5b37-9162-031d53304d5e")
 		(property "Reference" "#PWR74"
 			(at 250.19 46.99 0)
 			(effects
@@ -2969,7 +2969,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d6c72503-9edb-5209-a5ac-9a1709787018")
+			(uuid "d04bbbde-bab7-5804-9cf2-c9313fb96dda")
 		)
 		(instances
 			(project "nixie-clock"
@@ -2988,7 +2988,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "39a033c2-a5eb-540d-9297-52049583c89d")
+		(uuid "ab65d979-daa0-5105-a8fb-acc9aed448a4")
 		(property "Reference" "#PWR75"
 			(at 250.19 72.39 0)
 			(effects
@@ -3017,7 +3017,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd30f0ce-42b1-5b37-9162-031d53304d5e")
+			(uuid "bff28c04-2f02-5af6-88a8-dc6e1f346874")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3037,7 +3037,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "d04bbbde-bab7-5804-9cf2-c9313fb96dda")
+		(uuid "4901b6ab-94b9-5aaf-9e5e-50c32ae70b53")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -3047,7 +3047,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ab65d979-daa0-5105-a8fb-acc9aed448a4")
+		(uuid "c12801c5-58ac-5aa6-9beb-b176232e9fc7")
 		(property "Reference" "D16"
 			(at 284.48 27.94 0)
 			(effects
@@ -3074,16 +3074,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "bff28c04-2f02-5af6-88a8-dc6e1f346874")
+			(uuid "93ce1cf7-7527-56b4-aaef-64050029cce0")
 		)
 		(pin "1"
-			(uuid "4901b6ab-94b9-5aaf-9e5e-50c32ae70b53")
+			(uuid "265e9c4e-5593-515c-a400-6502ae66746d")
 		)
 		(pin "3"
-			(uuid "c12801c5-58ac-5aa6-9beb-b176232e9fc7")
+			(uuid "3c45a99b-ce9a-5b2d-87c2-9844972b6180")
 		)
 		(pin "2"
-			(uuid "93ce1cf7-7527-56b4-aaef-64050029cce0")
+			(uuid "b2e75bb8-6ea5-57f6-906b-99addd0b9463")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3102,7 +3102,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "265e9c4e-5593-515c-a400-6502ae66746d")
+		(uuid "dc86ff8e-07e4-51d1-b01a-e3521669763b")
 		(property "Reference" "#PWR76"
 			(at 271.78 21.59 0)
 			(effects
@@ -3130,7 +3130,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3c45a99b-ce9a-5b2d-87c2-9844972b6180")
+			(uuid "3e46523d-b37c-580a-a77d-0fda1ab43150")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3149,7 +3149,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b2e75bb8-6ea5-57f6-906b-99addd0b9463")
+		(uuid "21fa5e9c-1114-5b2d-84ce-f2f09f955dd6")
 		(property "Reference" "#PWR77"
 			(at 271.78 54.61 0)
 			(effects
@@ -3178,7 +3178,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "dc86ff8e-07e4-51d1-b01a-e3521669763b")
+			(uuid "1f45c637-fbf6-5175-ae9d-8cb841be754a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3197,7 +3197,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3e46523d-b37c-580a-a77d-0fda1ab43150")
+		(uuid "b424e893-7639-59cf-b139-0a57999d5391")
 		(property "Reference" "C19"
 			(at 292.735 58.42 0)
 			(effects
@@ -3224,10 +3224,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "21fa5e9c-1114-5b2d-84ce-f2f09f955dd6")
+			(uuid "3611bbc8-801c-52db-8d56-54c1bfd2970f")
 		)
 		(pin "2"
-			(uuid "1f45c637-fbf6-5175-ae9d-8cb841be754a")
+			(uuid "248c8530-969c-5709-8eab-bd8841797c8d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3246,7 +3246,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b424e893-7639-59cf-b139-0a57999d5391")
+		(uuid "6dd87260-2880-5073-bad0-553d2a0d5092")
 		(property "Reference" "#PWR78"
 			(at 288.29 46.99 0)
 			(effects
@@ -3274,7 +3274,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3611bbc8-801c-52db-8d56-54c1bfd2970f")
+			(uuid "64a214af-1d61-59ea-8c04-0df29f6fc349")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3293,7 +3293,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "248c8530-969c-5709-8eab-bd8841797c8d")
+		(uuid "2a3be47c-8591-586e-806e-2b823314d7bc")
 		(property "Reference" "#PWR79"
 			(at 288.29 72.39 0)
 			(effects
@@ -3322,7 +3322,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6dd87260-2880-5073-bad0-553d2a0d5092")
+			(uuid "b0358ac9-edeb-52a5-a14a-75c29663f2d3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3342,7 +3342,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "64a214af-1d61-59ea-8c04-0df29f6fc349")
+		(uuid "bb8f7072-8d49-5f26-8778-7c73842425b0")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -3352,7 +3352,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2a3be47c-8591-586e-806e-2b823314d7bc")
+		(uuid "f3da84ae-2750-53e0-993a-02990494999f")
 		(property "Reference" "D17"
 			(at 322.58 27.94 0)
 			(effects
@@ -3379,16 +3379,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "b0358ac9-edeb-52a5-a14a-75c29663f2d3")
+			(uuid "cfa674ef-b411-59df-9de7-4f99d4b74d37")
 		)
 		(pin "1"
-			(uuid "bb8f7072-8d49-5f26-8778-7c73842425b0")
+			(uuid "7ba7c34c-fdc0-592f-ac65-b2a241f5828a")
 		)
 		(pin "3"
-			(uuid "f3da84ae-2750-53e0-993a-02990494999f")
+			(uuid "433fe165-33d2-53cc-99c5-1614b25c86fd")
 		)
 		(pin "2"
-			(uuid "cfa674ef-b411-59df-9de7-4f99d4b74d37")
+			(uuid "c233bcac-4302-5576-a599-168aebb78991")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3407,7 +3407,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7ba7c34c-fdc0-592f-ac65-b2a241f5828a")
+		(uuid "e47529f5-55b9-511c-9eaa-7b2fba735175")
 		(property "Reference" "#PWR80"
 			(at 309.88 21.59 0)
 			(effects
@@ -3435,7 +3435,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "433fe165-33d2-53cc-99c5-1614b25c86fd")
+			(uuid "50c3b169-cfd3-55d4-9ae6-0d2596e6720f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3454,7 +3454,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c233bcac-4302-5576-a599-168aebb78991")
+		(uuid "49b06b7b-e4dc-551e-bc06-0504c1bd07fa")
 		(property "Reference" "#PWR81"
 			(at 309.88 54.61 0)
 			(effects
@@ -3483,7 +3483,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e47529f5-55b9-511c-9eaa-7b2fba735175")
+			(uuid "f9d4ce42-257b-5f9a-b1d8-6d79bec0274f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3502,7 +3502,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "50c3b169-cfd3-55d4-9ae6-0d2596e6720f")
+		(uuid "0e88e302-f00b-5a5f-8b05-0c4ab15e00a5")
 		(property "Reference" "C20"
 			(at 330.835 58.42 0)
 			(effects
@@ -3529,10 +3529,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "49b06b7b-e4dc-551e-bc06-0504c1bd07fa")
+			(uuid "0e07151f-51f4-5a3d-bb2d-97e1a359373e")
 		)
 		(pin "2"
-			(uuid "f9d4ce42-257b-5f9a-b1d8-6d79bec0274f")
+			(uuid "4571b858-4d65-5ab9-8014-d2dd1d3af3ee")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3551,7 +3551,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0e88e302-f00b-5a5f-8b05-0c4ab15e00a5")
+		(uuid "5159932b-98a5-5c71-8ed3-c96b59965860")
 		(property "Reference" "#PWR82"
 			(at 326.39 46.99 0)
 			(effects
@@ -3579,7 +3579,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0e07151f-51f4-5a3d-bb2d-97e1a359373e")
+			(uuid "f414cbd3-7703-5893-a7df-49542ca238b0")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3598,7 +3598,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4571b858-4d65-5ab9-8014-d2dd1d3af3ee")
+		(uuid "2d922a34-0623-5dfa-bddd-81d0d3fc8b50")
 		(property "Reference" "#PWR83"
 			(at 326.39 72.39 0)
 			(effects
@@ -3627,7 +3627,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5159932b-98a5-5c71-8ed3-c96b59965860")
+			(uuid "76fb2173-a7f1-5cc0-8e6c-25abe69fa0c3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3647,7 +3647,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "f414cbd3-7703-5893-a7df-49542ca238b0")
+		(uuid "0c75da93-2807-56e2-a46f-819a37bebb0d")
 	)
 	(symbol
 		(lib_id "LED:WS2812B")
@@ -3657,7 +3657,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2d922a34-0623-5dfa-bddd-81d0d3fc8b50")
+		(uuid "3875db06-0de1-5d6c-a886-7c5e92d5deb9")
 		(property "Reference" "D18"
 			(at 360.68 27.94 0)
 			(effects
@@ -3684,16 +3684,16 @@
 			)
 		)
 		(pin "4"
-			(uuid "76fb2173-a7f1-5cc0-8e6c-25abe69fa0c3")
+			(uuid "fac8f7b6-03da-5f17-9924-d8ae41c77b24")
 		)
 		(pin "1"
-			(uuid "0c75da93-2807-56e2-a46f-819a37bebb0d")
+			(uuid "ad3a8d90-9550-5a86-807c-379506ac1aaf")
 		)
 		(pin "3"
-			(uuid "3875db06-0de1-5d6c-a886-7c5e92d5deb9")
+			(uuid "125418ad-54fd-5ed5-96f3-9f6450bf4647")
 		)
 		(pin "2"
-			(uuid "fac8f7b6-03da-5f17-9924-d8ae41c77b24")
+			(uuid "8a01abfd-add4-55c2-95ce-34f6727fc0bc")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3712,7 +3712,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ad3a8d90-9550-5a86-807c-379506ac1aaf")
+		(uuid "f4778610-5824-5969-a072-078d9603f4d7")
 		(property "Reference" "#PWR84"
 			(at 347.98 21.59 0)
 			(effects
@@ -3740,7 +3740,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "125418ad-54fd-5ed5-96f3-9f6450bf4647")
+			(uuid "b5149868-5b1a-57b8-9651-9e94747fe872")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3759,7 +3759,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8a01abfd-add4-55c2-95ce-34f6727fc0bc")
+		(uuid "c01a9c6e-9e75-50fe-bab4-cdbb83d5842f")
 		(property "Reference" "#PWR85"
 			(at 347.98 54.61 0)
 			(effects
@@ -3788,7 +3788,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f4778610-5824-5969-a072-078d9603f4d7")
+			(uuid "d981dc31-e355-5a5b-849d-3702e740ef9b")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3807,7 +3807,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b5149868-5b1a-57b8-9651-9e94747fe872")
+		(uuid "7d7f2ac8-5f83-5fd0-9c41-5a992af6ac71")
 		(property "Reference" "C21"
 			(at 368.935 58.42 0)
 			(effects
@@ -3834,10 +3834,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "c01a9c6e-9e75-50fe-bab4-cdbb83d5842f")
+			(uuid "b4ec03a7-90a3-50d7-9d9d-5612904adf4b")
 		)
 		(pin "2"
-			(uuid "d981dc31-e355-5a5b-849d-3702e740ef9b")
+			(uuid "9e08c44b-bc4c-5066-a1ef-a00df0727eae")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3856,7 +3856,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7d7f2ac8-5f83-5fd0-9c41-5a992af6ac71")
+		(uuid "cd0befe2-aafc-547c-ac30-598c9ecc3a7b")
 		(property "Reference" "#PWR86"
 			(at 364.49 46.99 0)
 			(effects
@@ -3884,7 +3884,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b4ec03a7-90a3-50d7-9d9d-5612904adf4b")
+			(uuid "744a22b5-0cce-5fd6-8b08-f05236921c23")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3903,7 +3903,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9e08c44b-bc4c-5066-a1ef-a00df0727eae")
+		(uuid "ac14d210-8679-5f8d-a01d-306a974e62b3")
 		(property "Reference" "#PWR87"
 			(at 364.49 72.39 0)
 			(effects
@@ -3932,7 +3932,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cd0befe2-aafc-547c-ac30-598c9ecc3a7b")
+			(uuid "1832a6dd-7cdc-5dd6-bee8-5b370bf3ee96")
 		)
 		(instances
 			(project "nixie-clock"
@@ -3952,7 +3952,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "744a22b5-0cce-5fd6-8b08-f05236921c23")
+		(uuid "11b53756-286e-5ed1-a1b3-efe01bbb2608")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -3962,7 +3962,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ac14d210-8679-5f8d-a01d-306a974e62b3")
+		(uuid "1549c65f-c8c6-54a6-8caa-b06685c71f8a")
 		(property "Reference" "D19"
 			(at 81.28 80.01 0)
 			(effects
@@ -3989,22 +3989,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "1832a6dd-7cdc-5dd6-bee8-5b370bf3ee96")
-		)
-		(pin "5"
-			(uuid "11b53756-286e-5ed1-a1b3-efe01bbb2608")
-		)
-		(pin "1"
-			(uuid "1549c65f-c8c6-54a6-8caa-b06685c71f8a")
-		)
-		(pin "3"
 			(uuid "66b3e8c9-ffb7-5c1f-81e1-af59154d32a2")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "6c7130f3-019b-54ad-8018-81c5953ca788")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "7451f8f3-58fa-5a28-884b-9631e2ebc3e4")
+		)
+		(pin "3"
+			(uuid "0dbdc31e-3285-59c9-9721-5ae8c81ef8af")
+		)
+		(pin "4"
+			(uuid "018b3f44-25c1-5f32-9c34-143cd8c045db")
+		)
+		(pin "2"
+			(uuid "bdb713ec-fa43-519d-b940-01472bcfa7b6")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4023,7 +4023,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0dbdc31e-3285-59c9-9721-5ae8c81ef8af")
+		(uuid "5456e6a9-f077-57f3-973e-73b1399b78f8")
 		(property "Reference" "#PWR88"
 			(at 62.23 90.17 0)
 			(effects
@@ -4051,7 +4051,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "018b3f44-25c1-5f32-9c34-143cd8c045db")
+			(uuid "087065f2-cd2c-5f05-a8fd-0cb47a865abe")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4070,7 +4070,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bdb713ec-fa43-519d-b940-01472bcfa7b6")
+		(uuid "31159bfe-6b28-5071-8052-673137d52dbe")
 		(property "Reference" "#PWR89"
 			(at 95.25 102.87 0)
 			(effects
@@ -4099,7 +4099,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5456e6a9-f077-57f3-973e-73b1399b78f8")
+			(uuid "13eef09d-eafd-5688-9162-e6da8f2166c9")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4112,7 +4112,7 @@
 	)
 	(no_connect
 		(at 92.71 91.44)
-		(uuid "087065f2-cd2c-5f05-a8fd-0cb47a865abe")
+		(uuid "4004bd04-d64e-5b3f-899f-16cb2c1e15fe")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -4122,7 +4122,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "31159bfe-6b28-5071-8052-673137d52dbe")
+		(uuid "bb6849c9-d907-5c72-8d6e-e166d0a819f7")
 		(property "Reference" "C22"
 			(at 102.235 111.76 0)
 			(effects
@@ -4149,10 +4149,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "13eef09d-eafd-5688-9162-e6da8f2166c9")
+			(uuid "867fb6fd-92c8-5e67-8729-6038cf7fd287")
 		)
 		(pin "2"
-			(uuid "4004bd04-d64e-5b3f-899f-16cb2c1e15fe")
+			(uuid "0a700cdd-a281-5e8a-8064-9a1a8a45213d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4171,7 +4171,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bb6849c9-d907-5c72-8d6e-e166d0a819f7")
+		(uuid "d0e6ae38-883b-5857-b56a-056a5abc33c3")
 		(property "Reference" "#PWR90"
 			(at 97.79 100.33 0)
 			(effects
@@ -4199,7 +4199,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "867fb6fd-92c8-5e67-8729-6038cf7fd287")
+			(uuid "8344d3ba-95fb-50d1-b1b4-22d97a4b71f4")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4218,7 +4218,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0a700cdd-a281-5e8a-8064-9a1a8a45213d")
+		(uuid "3febdf7c-54ab-5e31-a3f3-58e38e6cb0b2")
 		(property "Reference" "#PWR91"
 			(at 97.79 125.73 0)
 			(effects
@@ -4247,7 +4247,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0e6ae38-883b-5857-b56a-056a5abc33c3")
+			(uuid "2de2a6a9-e3d9-5090-9753-f2433cefb5c8")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4267,7 +4267,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "8344d3ba-95fb-50d1-b1b4-22d97a4b71f4")
+		(uuid "91b70447-4361-56d0-a546-222e9628d264")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -4277,7 +4277,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3febdf7c-54ab-5e31-a3f3-58e38e6cb0b2")
+		(uuid "46019af0-864d-54d9-8966-641f8873dbe9")
 		(property "Reference" "D20"
 			(at 119.38 80.01 0)
 			(effects
@@ -4304,22 +4304,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "2de2a6a9-e3d9-5090-9753-f2433cefb5c8")
-		)
-		(pin "5"
-			(uuid "91b70447-4361-56d0-a546-222e9628d264")
-		)
-		(pin "1"
-			(uuid "46019af0-864d-54d9-8966-641f8873dbe9")
-		)
-		(pin "3"
 			(uuid "3957f977-e70c-5b61-81f1-4e5bc6392439")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "d5bd060f-35cc-59ce-a780-7550dac8b60c")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "236f81d1-d76d-52f8-ad73-0585d744fcb9")
+		)
+		(pin "3"
+			(uuid "283bb673-1388-594f-94a0-0c8796ea5705")
+		)
+		(pin "4"
+			(uuid "a802de96-8ddc-56fa-a5c1-c968a2dad34f")
+		)
+		(pin "2"
+			(uuid "87845374-4d66-5168-9141-481ba86edef6")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4338,7 +4338,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "283bb673-1388-594f-94a0-0c8796ea5705")
+		(uuid "0cff842e-d2c2-5d6a-bdd3-3953fe932827")
 		(property "Reference" "#PWR92"
 			(at 100.33 90.17 0)
 			(effects
@@ -4366,7 +4366,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a802de96-8ddc-56fa-a5c1-c968a2dad34f")
+			(uuid "55ae1930-d520-51e4-bdd4-2d919c4213ac")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4385,7 +4385,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "87845374-4d66-5168-9141-481ba86edef6")
+		(uuid "5b351ca9-2804-5f98-b4a6-52cf33bfadb9")
 		(property "Reference" "#PWR93"
 			(at 133.35 102.87 0)
 			(effects
@@ -4414,7 +4414,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "0cff842e-d2c2-5d6a-bdd3-3953fe932827")
+			(uuid "41ed1a10-8fce-58d6-af78-de06dd64c9c5")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4427,7 +4427,7 @@
 	)
 	(no_connect
 		(at 130.81 91.44)
-		(uuid "55ae1930-d520-51e4-bdd4-2d919c4213ac")
+		(uuid "eab69d60-a682-56d5-8e74-c87af43317ea")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -4437,7 +4437,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5b351ca9-2804-5f98-b4a6-52cf33bfadb9")
+		(uuid "6eaae2fc-53ec-5576-b5f9-fd4fd7e46063")
 		(property "Reference" "C23"
 			(at 140.335 111.76 0)
 			(effects
@@ -4464,10 +4464,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "41ed1a10-8fce-58d6-af78-de06dd64c9c5")
+			(uuid "7baaf333-12fe-5f1a-9b3e-58fbbc020003")
 		)
 		(pin "2"
-			(uuid "eab69d60-a682-56d5-8e74-c87af43317ea")
+			(uuid "4201e750-74f3-5003-87b3-16c0a9241035")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4486,7 +4486,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6eaae2fc-53ec-5576-b5f9-fd4fd7e46063")
+		(uuid "4e766e20-c27e-5d23-8683-4f000801f649")
 		(property "Reference" "#PWR94"
 			(at 135.89 100.33 0)
 			(effects
@@ -4514,7 +4514,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7baaf333-12fe-5f1a-9b3e-58fbbc020003")
+			(uuid "ab50eba7-cef9-5741-b9dc-0b6dc0479ceb")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4533,7 +4533,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4201e750-74f3-5003-87b3-16c0a9241035")
+		(uuid "e7c279f0-1b29-5f60-bdf0-88dba188d92a")
 		(property "Reference" "#PWR95"
 			(at 135.89 125.73 0)
 			(effects
@@ -4562,7 +4562,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4e766e20-c27e-5d23-8683-4f000801f649")
+			(uuid "01c0116a-0b17-5181-9c79-2971b64c41e9")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4582,7 +4582,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "ab50eba7-cef9-5741-b9dc-0b6dc0479ceb")
+		(uuid "faacf6af-126d-54a0-a812-a0f2bd807560")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -4592,7 +4592,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e7c279f0-1b29-5f60-bdf0-88dba188d92a")
+		(uuid "ecb76120-fe64-5ba9-a8ee-9afa2d11b6f2")
 		(property "Reference" "D21"
 			(at 157.48 80.01 0)
 			(effects
@@ -4619,22 +4619,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "01c0116a-0b17-5181-9c79-2971b64c41e9")
-		)
-		(pin "5"
-			(uuid "faacf6af-126d-54a0-a812-a0f2bd807560")
-		)
-		(pin "1"
-			(uuid "ecb76120-fe64-5ba9-a8ee-9afa2d11b6f2")
-		)
-		(pin "3"
 			(uuid "9eebdec1-2dd6-59bc-9672-e287db26216c")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "9627ed98-b79e-5c94-ab60-41d23e3f212f")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "7bcf315b-8b41-5c69-91bd-8cd0b7fe9ceb")
+		)
+		(pin "3"
+			(uuid "c5e6ce46-f00a-51ca-9d65-2deae810d10e")
+		)
+		(pin "4"
+			(uuid "2e25a603-3621-59b6-aab2-f5373cd3678f")
+		)
+		(pin "2"
+			(uuid "dd5aaa71-4483-5197-a9d7-e1ab485ba598")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4653,7 +4653,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c5e6ce46-f00a-51ca-9d65-2deae810d10e")
+		(uuid "d612e49e-a078-538b-b472-dd5df3d9ca37")
 		(property "Reference" "#PWR96"
 			(at 138.43 90.17 0)
 			(effects
@@ -4681,7 +4681,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2e25a603-3621-59b6-aab2-f5373cd3678f")
+			(uuid "4827371d-144e-5370-bbaf-2faa4c59dfe3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4700,7 +4700,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "dd5aaa71-4483-5197-a9d7-e1ab485ba598")
+		(uuid "fda30f66-1183-5540-bfd6-8935e3012586")
 		(property "Reference" "#PWR97"
 			(at 171.45 102.87 0)
 			(effects
@@ -4729,7 +4729,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d612e49e-a078-538b-b472-dd5df3d9ca37")
+			(uuid "9eba3a86-c8fa-5335-a6fc-8c9352220f8f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4742,7 +4742,7 @@
 	)
 	(no_connect
 		(at 168.91 91.44)
-		(uuid "4827371d-144e-5370-bbaf-2faa4c59dfe3")
+		(uuid "4d3dab33-4119-5d87-ab20-c2ad93ac83ef")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -4752,7 +4752,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fda30f66-1183-5540-bfd6-8935e3012586")
+		(uuid "544a801b-8ac2-5ee8-9e25-28a62cf87007")
 		(property "Reference" "C24"
 			(at 178.435 111.76 0)
 			(effects
@@ -4779,10 +4779,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9eba3a86-c8fa-5335-a6fc-8c9352220f8f")
+			(uuid "b93fbb2a-f2e0-5641-a235-279baf3a48db")
 		)
 		(pin "2"
-			(uuid "4d3dab33-4119-5d87-ab20-c2ad93ac83ef")
+			(uuid "c449cdba-6e24-547d-bf5e-9dea2db56787")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4801,7 +4801,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "544a801b-8ac2-5ee8-9e25-28a62cf87007")
+		(uuid "15063d70-e27a-55ee-9219-482bb64d6c59")
 		(property "Reference" "#PWR98"
 			(at 173.99 100.33 0)
 			(effects
@@ -4829,7 +4829,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b93fbb2a-f2e0-5641-a235-279baf3a48db")
+			(uuid "9b3545a2-aa50-5fe3-855b-1875727ea670")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4848,7 +4848,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c449cdba-6e24-547d-bf5e-9dea2db56787")
+		(uuid "dd4346d8-1727-577f-bdf6-08ee282ff1dc")
 		(property "Reference" "#PWR99"
 			(at 173.99 125.73 0)
 			(effects
@@ -4877,7 +4877,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "15063d70-e27a-55ee-9219-482bb64d6c59")
+			(uuid "424078c8-1c76-5209-9e08-0ac86b9a0ed3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4897,7 +4897,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "9b3545a2-aa50-5fe3-855b-1875727ea670")
+		(uuid "7e564966-d6a9-533d-b9f5-be835a9452de")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -4907,7 +4907,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "dd4346d8-1727-577f-bdf6-08ee282ff1dc")
+		(uuid "8e09b17d-0c36-5198-924e-a0f0bd7cea57")
 		(property "Reference" "D22"
 			(at 195.58 80.01 0)
 			(effects
@@ -4934,22 +4934,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "424078c8-1c76-5209-9e08-0ac86b9a0ed3")
-		)
-		(pin "5"
-			(uuid "7e564966-d6a9-533d-b9f5-be835a9452de")
-		)
-		(pin "1"
-			(uuid "8e09b17d-0c36-5198-924e-a0f0bd7cea57")
-		)
-		(pin "3"
 			(uuid "70d34821-ca86-5758-9f6b-8f4e0553c1b0")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "88d4820b-a8eb-52bf-9718-ad628215f656")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "cd827a10-8d14-53ae-a797-8a4f618115a8")
+		)
+		(pin "3"
+			(uuid "3f43ef90-21e8-532c-9e4b-d614ec4bcffe")
+		)
+		(pin "4"
+			(uuid "1f70fed5-68cb-5d7e-9f99-5554350a4205")
+		)
+		(pin "2"
+			(uuid "6dabb9bf-1db4-5038-92c5-64c76e371781")
 		)
 		(instances
 			(project "nixie-clock"
@@ -4968,7 +4968,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3f43ef90-21e8-532c-9e4b-d614ec4bcffe")
+		(uuid "5f42c979-5796-5b40-b6d4-585559b3efd6")
 		(property "Reference" "#PWR100"
 			(at 176.53 90.17 0)
 			(effects
@@ -4996,7 +4996,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1f70fed5-68cb-5d7e-9f99-5554350a4205")
+			(uuid "e6818919-6cb6-5fc9-853d-53dc72a5c1da")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5015,7 +5015,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6dabb9bf-1db4-5038-92c5-64c76e371781")
+		(uuid "438a8b79-f3b4-5eaf-af12-caaca1c9c051")
 		(property "Reference" "#PWR101"
 			(at 209.55 102.87 0)
 			(effects
@@ -5044,7 +5044,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5f42c979-5796-5b40-b6d4-585559b3efd6")
+			(uuid "380a1bd0-1e8d-5f55-8704-84ce2435a012")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5057,7 +5057,7 @@
 	)
 	(no_connect
 		(at 207.01 91.44)
-		(uuid "e6818919-6cb6-5fc9-853d-53dc72a5c1da")
+		(uuid "f225d8c9-f417-5f7a-9e83-68f91ed3eda3")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5067,7 +5067,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "438a8b79-f3b4-5eaf-af12-caaca1c9c051")
+		(uuid "0d88273e-d67c-53e1-84bf-26cbc55a5dd2")
 		(property "Reference" "C29"
 			(at 216.535 111.76 0)
 			(effects
@@ -5094,10 +5094,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "380a1bd0-1e8d-5f55-8704-84ce2435a012")
+			(uuid "a4c721c0-a2de-5b0c-99dc-6b8960d9521f")
 		)
 		(pin "2"
-			(uuid "f225d8c9-f417-5f7a-9e83-68f91ed3eda3")
+			(uuid "488ec90f-a64a-5265-923c-b37e009904dc")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5116,7 +5116,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0d88273e-d67c-53e1-84bf-26cbc55a5dd2")
+		(uuid "689dfdde-35a3-5f21-8511-51fb36013350")
 		(property "Reference" "#PWR102"
 			(at 212.09 100.33 0)
 			(effects
@@ -5144,7 +5144,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "a4c721c0-a2de-5b0c-99dc-6b8960d9521f")
+			(uuid "89e6cee4-54b7-5a06-b0fb-b4f01d57c215")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5163,7 +5163,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "488ec90f-a64a-5265-923c-b37e009904dc")
+		(uuid "427f4190-3f73-59f5-a762-2d6298b21034")
 		(property "Reference" "#PWR103"
 			(at 212.09 125.73 0)
 			(effects
@@ -5192,7 +5192,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "689dfdde-35a3-5f21-8511-51fb36013350")
+			(uuid "413e1efc-a531-5f9d-8746-5a8560f52334")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5212,7 +5212,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "89e6cee4-54b7-5a06-b0fb-b4f01d57c215")
+		(uuid "f3b93059-107f-541c-a6fa-ea9df0780603")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -5222,7 +5222,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "427f4190-3f73-59f5-a762-2d6298b21034")
+		(uuid "2de383dd-3ca6-56cf-b83e-f73cffb2b842")
 		(property "Reference" "D23"
 			(at 233.68 80.01 0)
 			(effects
@@ -5249,22 +5249,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "413e1efc-a531-5f9d-8746-5a8560f52334")
-		)
-		(pin "5"
-			(uuid "f3b93059-107f-541c-a6fa-ea9df0780603")
-		)
-		(pin "1"
-			(uuid "2de383dd-3ca6-56cf-b83e-f73cffb2b842")
-		)
-		(pin "3"
 			(uuid "1e48b1ad-3404-52fd-820b-de2062280dc7")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "9c7c1adf-d19e-5435-ac03-42ae00adcce4")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "f35e5994-7170-5317-9547-b84e70b7ad15")
+		)
+		(pin "3"
+			(uuid "20c1c677-fa23-56ac-b0fe-d6e1211af6c8")
+		)
+		(pin "4"
+			(uuid "7c326457-876f-5085-a5a7-81c7e00fcdaf")
+		)
+		(pin "2"
+			(uuid "879b4e43-869c-5d2c-a5f9-e6b13f28696a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5283,7 +5283,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "20c1c677-fa23-56ac-b0fe-d6e1211af6c8")
+		(uuid "96fda4da-1ff2-5307-95b1-3ade2e1a34bd")
 		(property "Reference" "#PWR104"
 			(at 214.63 90.17 0)
 			(effects
@@ -5311,7 +5311,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c326457-876f-5085-a5a7-81c7e00fcdaf")
+			(uuid "0b278182-4b52-5870-8b5b-201db1ce9c21")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5330,7 +5330,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "879b4e43-869c-5d2c-a5f9-e6b13f28696a")
+		(uuid "bea19f8f-482e-5f4e-a1bc-4a0b67a32e4b")
 		(property "Reference" "#PWR105"
 			(at 247.65 102.87 0)
 			(effects
@@ -5359,7 +5359,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "96fda4da-1ff2-5307-95b1-3ade2e1a34bd")
+			(uuid "8cdd4ed5-526c-554c-84f9-a099cbf00895")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5372,7 +5372,7 @@
 	)
 	(no_connect
 		(at 245.11 91.44)
-		(uuid "0b278182-4b52-5870-8b5b-201db1ce9c21")
+		(uuid "2dc9a975-4d79-56b2-a707-ef758f2e2f4a")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5382,7 +5382,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "bea19f8f-482e-5f4e-a1bc-4a0b67a32e4b")
+		(uuid "48db3a7e-4137-5627-9ec6-fe50ef9c6685")
 		(property "Reference" "C30"
 			(at 254.635 111.76 0)
 			(effects
@@ -5409,10 +5409,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "8cdd4ed5-526c-554c-84f9-a099cbf00895")
+			(uuid "dbcc7ebf-6524-5b73-b778-7c1e0ac3d0a5")
 		)
 		(pin "2"
-			(uuid "2dc9a975-4d79-56b2-a707-ef758f2e2f4a")
+			(uuid "8d7db808-671f-51c8-851e-6701371d0208")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5431,7 +5431,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "48db3a7e-4137-5627-9ec6-fe50ef9c6685")
+		(uuid "59d11a34-73a3-55c7-94bf-a9bf68c989ae")
 		(property "Reference" "#PWR106"
 			(at 250.19 100.33 0)
 			(effects
@@ -5459,7 +5459,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "dbcc7ebf-6524-5b73-b778-7c1e0ac3d0a5")
+			(uuid "e09d57b6-0064-5087-a6c3-a686958ca218")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5478,7 +5478,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8d7db808-671f-51c8-851e-6701371d0208")
+		(uuid "e3c868d5-1085-53f2-8eef-fa9739ac9d05")
 		(property "Reference" "#PWR107"
 			(at 250.19 125.73 0)
 			(effects
@@ -5507,7 +5507,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "59d11a34-73a3-55c7-94bf-a9bf68c989ae")
+			(uuid "6caa41c0-44c3-5734-90dd-9c57bf410b0c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5527,7 +5527,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "e09d57b6-0064-5087-a6c3-a686958ca218")
+		(uuid "7ca195a2-c4e0-516b-ba34-c26ff1469cd0")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -5537,7 +5537,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e3c868d5-1085-53f2-8eef-fa9739ac9d05")
+		(uuid "7c53c588-4af8-52aa-afbd-72a5d3582072")
 		(property "Reference" "D24"
 			(at 271.78 80.01 0)
 			(effects
@@ -5564,22 +5564,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "6caa41c0-44c3-5734-90dd-9c57bf410b0c")
-		)
-		(pin "5"
-			(uuid "7ca195a2-c4e0-516b-ba34-c26ff1469cd0")
-		)
-		(pin "1"
-			(uuid "7c53c588-4af8-52aa-afbd-72a5d3582072")
-		)
-		(pin "3"
 			(uuid "4056f7fb-7ddf-501b-98bb-62b0fb3417b3")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "b25b3e08-aaaa-5efc-83e6-64df0be54037")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "a986e47f-9a79-5910-aa95-f52787488119")
+		)
+		(pin "3"
+			(uuid "3b05b29a-18f0-515d-85f4-3def52b83923")
+		)
+		(pin "4"
+			(uuid "df586f7e-d91d-59ca-a28a-5480117003b6")
+		)
+		(pin "2"
+			(uuid "251665b9-5b41-57b6-8a4e-f5088499167f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5598,7 +5598,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3b05b29a-18f0-515d-85f4-3def52b83923")
+		(uuid "c78156a9-4029-5a01-a98e-b1d0bb6d0158")
 		(property "Reference" "#PWR108"
 			(at 252.73 90.17 0)
 			(effects
@@ -5626,7 +5626,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "df586f7e-d91d-59ca-a28a-5480117003b6")
+			(uuid "6ca891eb-f464-5d67-868d-ee2762c515a5")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5645,7 +5645,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "251665b9-5b41-57b6-8a4e-f5088499167f")
+		(uuid "27a19743-5b91-5204-b664-18d28b8c68c4")
 		(property "Reference" "#PWR109"
 			(at 285.75 102.87 0)
 			(effects
@@ -5674,7 +5674,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c78156a9-4029-5a01-a98e-b1d0bb6d0158")
+			(uuid "024e3f8d-d531-5e43-8954-64598b82e444")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5687,7 +5687,7 @@
 	)
 	(no_connect
 		(at 283.21 91.44)
-		(uuid "6ca891eb-f464-5d67-868d-ee2762c515a5")
+		(uuid "75c4b213-fa11-5ad2-b11d-2813af39dd02")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -5697,7 +5697,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "27a19743-5b91-5204-b664-18d28b8c68c4")
+		(uuid "fb6038a3-07da-540d-814b-49f1e7360d47")
 		(property "Reference" "C31"
 			(at 292.735 111.76 0)
 			(effects
@@ -5724,10 +5724,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "024e3f8d-d531-5e43-8954-64598b82e444")
+			(uuid "55a93bd2-2c94-5ff6-a35d-af8d8edb9646")
 		)
 		(pin "2"
-			(uuid "75c4b213-fa11-5ad2-b11d-2813af39dd02")
+			(uuid "294dd7cb-1b48-5261-92a4-98fc94f8e834")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5746,7 +5746,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fb6038a3-07da-540d-814b-49f1e7360d47")
+		(uuid "89906e1e-affa-507a-b205-59494f4b43e0")
 		(property "Reference" "#PWR110"
 			(at 288.29 100.33 0)
 			(effects
@@ -5774,7 +5774,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "55a93bd2-2c94-5ff6-a35d-af8d8edb9646")
+			(uuid "e3fe2741-094b-5f74-8075-b69085d37aa2")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5793,7 +5793,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "294dd7cb-1b48-5261-92a4-98fc94f8e834")
+		(uuid "a5b7c212-df74-560d-ae78-3ea13e8f4168")
 		(property "Reference" "#PWR111"
 			(at 288.29 125.73 0)
 			(effects
@@ -5822,7 +5822,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "89906e1e-affa-507a-b205-59494f4b43e0")
+			(uuid "7b20d358-fdbd-507f-b573-e99839ceb2ab")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5842,7 +5842,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "e3fe2741-094b-5f74-8075-b69085d37aa2")
+		(uuid "6e9533de-5179-5b24-a14f-20d056a8af17")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -5852,7 +5852,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a5b7c212-df74-560d-ae78-3ea13e8f4168")
+		(uuid "6f29b32e-5651-592f-b57a-705fe25a5c13")
 		(property "Reference" "D25"
 			(at 309.88 80.01 0)
 			(effects
@@ -5879,22 +5879,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "7b20d358-fdbd-507f-b573-e99839ceb2ab")
-		)
-		(pin "5"
-			(uuid "6e9533de-5179-5b24-a14f-20d056a8af17")
-		)
-		(pin "1"
-			(uuid "6f29b32e-5651-592f-b57a-705fe25a5c13")
-		)
-		(pin "3"
 			(uuid "3711afc6-db2d-5fa5-a87c-29c50981dd82")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "a2090d8e-715b-5987-9c75-dfc6ad4b67c3")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "1b634df8-5bcd-55dd-a608-d25bf20c71f6")
+		)
+		(pin "3"
+			(uuid "ba314f84-5f25-5fd6-b1d8-9d951a234af7")
+		)
+		(pin "4"
+			(uuid "e6ae2b57-3475-590e-8fd3-8df59db51e85")
+		)
+		(pin "2"
+			(uuid "1d049876-8f29-5452-a5de-97f7b9ae8728")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5913,7 +5913,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ba314f84-5f25-5fd6-b1d8-9d951a234af7")
+		(uuid "630be6d9-a4f7-5177-9c3c-87ab2b3fc07e")
 		(property "Reference" "#PWR112"
 			(at 290.83 90.17 0)
 			(effects
@@ -5941,7 +5941,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e6ae2b57-3475-590e-8fd3-8df59db51e85")
+			(uuid "918f8887-fc2b-5771-8230-5e2ba1b61bd6")
 		)
 		(instances
 			(project "nixie-clock"
@@ -5960,7 +5960,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1d049876-8f29-5452-a5de-97f7b9ae8728")
+		(uuid "8c6337c3-353d-58d9-86ea-4e27a3a64d36")
 		(property "Reference" "#PWR113"
 			(at 323.85 102.87 0)
 			(effects
@@ -5989,7 +5989,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "630be6d9-a4f7-5177-9c3c-87ab2b3fc07e")
+			(uuid "9359f0f9-105c-5eb6-b891-1664ebc4ad57")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6002,7 +6002,7 @@
 	)
 	(no_connect
 		(at 321.31 91.44)
-		(uuid "918f8887-fc2b-5771-8230-5e2ba1b61bd6")
+		(uuid "9a9a7244-a337-584a-be78-fd64ffbcc293")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -6012,7 +6012,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8c6337c3-353d-58d9-86ea-4e27a3a64d36")
+		(uuid "b6dd6d5e-012a-5009-b24c-1d9f3ff023df")
 		(property "Reference" "C32"
 			(at 330.835 111.76 0)
 			(effects
@@ -6039,10 +6039,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9359f0f9-105c-5eb6-b891-1664ebc4ad57")
+			(uuid "051603b6-2bad-548b-a37c-f21ca02b68d2")
 		)
 		(pin "2"
-			(uuid "9a9a7244-a337-584a-be78-fd64ffbcc293")
+			(uuid "b16f2df7-d129-5bae-9e5a-99f22fbe767a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6061,7 +6061,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b6dd6d5e-012a-5009-b24c-1d9f3ff023df")
+		(uuid "d4512059-4ac2-5dc9-8eaf-af1f9634bc32")
 		(property "Reference" "#PWR114"
 			(at 326.39 100.33 0)
 			(effects
@@ -6089,7 +6089,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "051603b6-2bad-548b-a37c-f21ca02b68d2")
+			(uuid "375509c0-814c-51dd-a659-0895676660d5")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6108,7 +6108,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b16f2df7-d129-5bae-9e5a-99f22fbe767a")
+		(uuid "07e16ce5-bf8f-50dd-b4a2-907cd0ac2d6a")
 		(property "Reference" "#PWR115"
 			(at 326.39 125.73 0)
 			(effects
@@ -6137,7 +6137,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d4512059-4ac2-5dc9-8eaf-af1f9634bc32")
+			(uuid "ce8f99f6-7590-5634-a374-90d1d27be083")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6157,7 +6157,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "375509c0-814c-51dd-a659-0895676660d5")
+		(uuid "e1ce7a88-2c4e-5ac7-a09a-9b29c499c8a0")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -6167,7 +6167,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "07e16ce5-bf8f-50dd-b4a2-907cd0ac2d6a")
+		(uuid "577d2dcc-bcba-5be7-9388-36e993592e76")
 		(property "Reference" "D26"
 			(at 347.98 80.01 0)
 			(effects
@@ -6194,22 +6194,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "ce8f99f6-7590-5634-a374-90d1d27be083")
-		)
-		(pin "5"
-			(uuid "e1ce7a88-2c4e-5ac7-a09a-9b29c499c8a0")
-		)
-		(pin "1"
-			(uuid "577d2dcc-bcba-5be7-9388-36e993592e76")
-		)
-		(pin "3"
 			(uuid "e6b16bd1-4b35-5b18-9f26-27f608a38d60")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "fd9b7581-e069-55b8-8a9d-54dc762185df")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "7166640b-c4c7-55a2-a9d0-44b5b781d298")
+		)
+		(pin "3"
+			(uuid "24c9e81e-9e8f-5e98-94ce-482aeae20ed1")
+		)
+		(pin "4"
+			(uuid "5761b123-ddac-559f-838f-f5f02441f8d3")
+		)
+		(pin "2"
+			(uuid "32118bb4-e843-5e7f-bed3-86ae7b8a53ea")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6228,7 +6228,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "24c9e81e-9e8f-5e98-94ce-482aeae20ed1")
+		(uuid "82b085af-f702-5dba-a53d-e094788a1792")
 		(property "Reference" "#PWR116"
 			(at 328.93 90.17 0)
 			(effects
@@ -6256,7 +6256,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5761b123-ddac-559f-838f-f5f02441f8d3")
+			(uuid "694c6592-4032-5dd0-bb71-e233dcfed9e0")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6275,7 +6275,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "32118bb4-e843-5e7f-bed3-86ae7b8a53ea")
+		(uuid "0236fd34-76aa-51fa-90ba-b195aefccdbe")
 		(property "Reference" "#PWR117"
 			(at 361.95 102.87 0)
 			(effects
@@ -6304,7 +6304,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "82b085af-f702-5dba-a53d-e094788a1792")
+			(uuid "12b97048-413f-59aa-9681-b56bfa0f9d18")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6317,7 +6317,7 @@
 	)
 	(no_connect
 		(at 359.41 91.44)
-		(uuid "694c6592-4032-5dd0-bb71-e233dcfed9e0")
+		(uuid "d165b62d-40d8-5f6d-8763-9c07077807dc")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -6327,7 +6327,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0236fd34-76aa-51fa-90ba-b195aefccdbe")
+		(uuid "899fb730-6020-577f-8566-b4fb740452e6")
 		(property "Reference" "C33"
 			(at 368.935 111.76 0)
 			(effects
@@ -6354,10 +6354,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "12b97048-413f-59aa-9681-b56bfa0f9d18")
+			(uuid "db746b21-28a4-5f2e-a7b6-30f7a1f08477")
 		)
 		(pin "2"
-			(uuid "d165b62d-40d8-5f6d-8763-9c07077807dc")
+			(uuid "5608de78-679a-5499-a2c1-dc5a2469fc99")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6376,7 +6376,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "899fb730-6020-577f-8566-b4fb740452e6")
+		(uuid "63af10fd-c3f1-5c9f-8027-173ceeeddf46")
 		(property "Reference" "#PWR118"
 			(at 364.49 100.33 0)
 			(effects
@@ -6404,7 +6404,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "db746b21-28a4-5f2e-a7b6-30f7a1f08477")
+			(uuid "a1f60b6a-1088-5517-825a-8929251935e2")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6423,7 +6423,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5608de78-679a-5499-a2c1-dc5a2469fc99")
+		(uuid "a0ec2b12-5124-5921-bffc-963710ffbe16")
 		(property "Reference" "#PWR119"
 			(at 364.49 125.73 0)
 			(effects
@@ -6452,7 +6452,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "63af10fd-c3f1-5c9f-8027-173ceeeddf46")
+			(uuid "946a27f4-92d9-5a5f-bbd8-849c6375cd34")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6472,7 +6472,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "a1f60b6a-1088-5517-825a-8929251935e2")
+		(uuid "e763e5e2-96a1-5eca-a424-789b6060e913")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -6482,7 +6482,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a0ec2b12-5124-5921-bffc-963710ffbe16")
+		(uuid "a06aeebb-df89-51a5-b690-c7f5ba3e88a3")
 		(property "Reference" "D27"
 			(at 81.28 133.35 0)
 			(effects
@@ -6509,22 +6509,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "946a27f4-92d9-5a5f-bbd8-849c6375cd34")
-		)
-		(pin "5"
-			(uuid "e763e5e2-96a1-5eca-a424-789b6060e913")
-		)
-		(pin "1"
-			(uuid "a06aeebb-df89-51a5-b690-c7f5ba3e88a3")
-		)
-		(pin "3"
 			(uuid "110cb1db-ac1b-50ee-ae3d-46e9a9c5de46")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "8dccdf0f-209b-5108-a5a3-8bdc70622807")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "0d53601e-6882-512c-b8a5-eec9e02dbbfe")
+		)
+		(pin "3"
+			(uuid "97785516-120d-59d2-b498-d482dd090a86")
+		)
+		(pin "4"
+			(uuid "e552fa4b-69c2-5393-a56c-19f14cc3f923")
+		)
+		(pin "2"
+			(uuid "d32d851d-5bea-595e-9b1b-40fdae83baf3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6543,7 +6543,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "97785516-120d-59d2-b498-d482dd090a86")
+		(uuid "d9441895-5530-5442-88eb-115ff38688f6")
 		(property "Reference" "#PWR120"
 			(at 62.23 143.51 0)
 			(effects
@@ -6571,7 +6571,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e552fa4b-69c2-5393-a56c-19f14cc3f923")
+			(uuid "5894e00b-67d6-5369-99ef-02dfc0ff2a13")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6590,7 +6590,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d32d851d-5bea-595e-9b1b-40fdae83baf3")
+		(uuid "ba7b54c7-3c7a-5cd6-b424-8ceab1b1e0b8")
 		(property "Reference" "#PWR121"
 			(at 95.25 156.21 0)
 			(effects
@@ -6619,7 +6619,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d9441895-5530-5442-88eb-115ff38688f6")
+			(uuid "91e91fae-730c-5252-ad82-96f2306b3428")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6632,7 +6632,7 @@
 	)
 	(no_connect
 		(at 92.71 144.78)
-		(uuid "5894e00b-67d6-5369-99ef-02dfc0ff2a13")
+		(uuid "cf2e6f35-dafb-5f43-b62e-064cf81ab5d8")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -6642,7 +6642,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ba7b54c7-3c7a-5cd6-b424-8ceab1b1e0b8")
+		(uuid "0e284dcd-231a-55e9-9d62-e8ff4f85597d")
 		(property "Reference" "C34"
 			(at 102.235 165.1 0)
 			(effects
@@ -6669,10 +6669,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "91e91fae-730c-5252-ad82-96f2306b3428")
+			(uuid "00849f7f-14f1-56b7-bccb-ec4540ddf5b7")
 		)
 		(pin "2"
-			(uuid "cf2e6f35-dafb-5f43-b62e-064cf81ab5d8")
+			(uuid "891dea90-ed6c-55f1-a280-f85e8a66ef28")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6691,7 +6691,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0e284dcd-231a-55e9-9d62-e8ff4f85597d")
+		(uuid "7815f406-6d4b-5d70-aa66-ddeb18afb8bc")
 		(property "Reference" "#PWR122"
 			(at 97.79 153.67 0)
 			(effects
@@ -6719,7 +6719,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "00849f7f-14f1-56b7-bccb-ec4540ddf5b7")
+			(uuid "bfcdfc88-b0aa-5469-ab46-143598939c93")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6738,7 +6738,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "891dea90-ed6c-55f1-a280-f85e8a66ef28")
+		(uuid "3c90a5eb-f63a-584b-9f30-8f8e01b8ec15")
 		(property "Reference" "#PWR123"
 			(at 97.79 179.07 0)
 			(effects
@@ -6767,7 +6767,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7815f406-6d4b-5d70-aa66-ddeb18afb8bc")
+			(uuid "5fcf0066-6905-539e-b620-290816083e1f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6787,7 +6787,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "bfcdfc88-b0aa-5469-ab46-143598939c93")
+		(uuid "650e0bc0-52eb-52a5-a441-e648116598bd")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -6797,7 +6797,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3c90a5eb-f63a-584b-9f30-8f8e01b8ec15")
+		(uuid "ce38ad0d-9197-5e94-96d2-a28c95581803")
 		(property "Reference" "D28"
 			(at 119.38 133.35 0)
 			(effects
@@ -6824,22 +6824,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "5fcf0066-6905-539e-b620-290816083e1f")
-		)
-		(pin "5"
-			(uuid "650e0bc0-52eb-52a5-a441-e648116598bd")
-		)
-		(pin "1"
-			(uuid "ce38ad0d-9197-5e94-96d2-a28c95581803")
-		)
-		(pin "3"
 			(uuid "d48fc368-9b66-5e0e-b039-e319174876c8")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "6f5b907c-3cb2-5b20-9f7f-fc87872b178e")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "d7456c3e-1703-55bd-a25f-541f29522149")
+		)
+		(pin "3"
+			(uuid "a9aba702-4d59-5f25-b928-d058e683f036")
+		)
+		(pin "4"
+			(uuid "f4720094-adb7-50ab-a508-192afadd7f95")
+		)
+		(pin "2"
+			(uuid "a3919a1c-768b-5cbd-a463-702c04a453c3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6858,7 +6858,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a9aba702-4d59-5f25-b928-d058e683f036")
+		(uuid "4c718da1-478d-51e3-80a5-e4a1da27bb39")
 		(property "Reference" "#PWR124"
 			(at 100.33 143.51 0)
 			(effects
@@ -6886,7 +6886,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f4720094-adb7-50ab-a508-192afadd7f95")
+			(uuid "b939425d-40d5-584d-bd44-2dc90d41426c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6905,7 +6905,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a3919a1c-768b-5cbd-a463-702c04a453c3")
+		(uuid "ff31714d-152c-5a93-8173-0a29e4632220")
 		(property "Reference" "#PWR125"
 			(at 133.35 156.21 0)
 			(effects
@@ -6934,7 +6934,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c718da1-478d-51e3-80a5-e4a1da27bb39")
+			(uuid "e0d1c958-a0f0-59c6-b427-8a79c9a1d569")
 		)
 		(instances
 			(project "nixie-clock"
@@ -6947,7 +6947,7 @@
 	)
 	(no_connect
 		(at 130.81 144.78)
-		(uuid "b939425d-40d5-584d-bd44-2dc90d41426c")
+		(uuid "32e7168b-d780-5ce2-a8b2-7405cb2a7109")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -6957,7 +6957,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ff31714d-152c-5a93-8173-0a29e4632220")
+		(uuid "ee2936d5-8597-500e-bdbb-1039970afc39")
 		(property "Reference" "C35"
 			(at 140.335 165.1 0)
 			(effects
@@ -6984,10 +6984,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "e0d1c958-a0f0-59c6-b427-8a79c9a1d569")
+			(uuid "755ec5c2-3c85-53d7-8e4c-327d7404d777")
 		)
 		(pin "2"
-			(uuid "32e7168b-d780-5ce2-a8b2-7405cb2a7109")
+			(uuid "c75d92cb-f00a-5e78-8da0-9328a13aa4f7")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7006,7 +7006,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ee2936d5-8597-500e-bdbb-1039970afc39")
+		(uuid "96bbb8e8-ddbc-5c9a-b706-15910a980b8b")
 		(property "Reference" "#PWR126"
 			(at 135.89 153.67 0)
 			(effects
@@ -7034,7 +7034,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "755ec5c2-3c85-53d7-8e4c-327d7404d777")
+			(uuid "9668489f-3dc4-50df-a414-a9a69d89bddd")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7053,7 +7053,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c75d92cb-f00a-5e78-8da0-9328a13aa4f7")
+		(uuid "2933adf7-e64c-5c76-9fe9-14cb1640473f")
 		(property "Reference" "#PWR127"
 			(at 135.89 179.07 0)
 			(effects
@@ -7082,7 +7082,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "96bbb8e8-ddbc-5c9a-b706-15910a980b8b")
+			(uuid "6d8abe8b-2349-5ff3-86e8-d7390e147d3d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7102,7 +7102,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "9668489f-3dc4-50df-a414-a9a69d89bddd")
+		(uuid "8151e67b-5d15-51c4-8b4f-4381afd3582d")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -7112,7 +7112,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2933adf7-e64c-5c76-9fe9-14cb1640473f")
+		(uuid "31182370-e4bb-547a-8794-fe9b883c77da")
 		(property "Reference" "D29"
 			(at 157.48 133.35 0)
 			(effects
@@ -7139,22 +7139,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "6d8abe8b-2349-5ff3-86e8-d7390e147d3d")
-		)
-		(pin "5"
-			(uuid "8151e67b-5d15-51c4-8b4f-4381afd3582d")
-		)
-		(pin "1"
-			(uuid "31182370-e4bb-547a-8794-fe9b883c77da")
-		)
-		(pin "3"
 			(uuid "79b84f6b-c639-5008-9116-e8c46627543d")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "0ce19874-620c-5603-ac20-dfb8478633a6")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "1864f705-669d-5873-8ba6-f67387467e5e")
+		)
+		(pin "3"
+			(uuid "0b723728-55de-5c00-9e68-39097708a16e")
+		)
+		(pin "4"
+			(uuid "85dbfd4e-88ba-5e84-87f5-56d1356df6fc")
+		)
+		(pin "2"
+			(uuid "d51f7db8-7248-5442-9ec2-36801c854311")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7173,7 +7173,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0b723728-55de-5c00-9e68-39097708a16e")
+		(uuid "1b7c5128-0f1b-5803-b025-0588f5ee7bf9")
 		(property "Reference" "#PWR128"
 			(at 138.43 143.51 0)
 			(effects
@@ -7201,7 +7201,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "85dbfd4e-88ba-5e84-87f5-56d1356df6fc")
+			(uuid "91276166-9877-548c-8aad-bace827df4ed")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7220,7 +7220,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d51f7db8-7248-5442-9ec2-36801c854311")
+		(uuid "af46695a-8ba5-5aef-acf3-7aff52e32097")
 		(property "Reference" "#PWR129"
 			(at 171.45 156.21 0)
 			(effects
@@ -7249,7 +7249,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1b7c5128-0f1b-5803-b025-0588f5ee7bf9")
+			(uuid "75bfa8cb-e0b8-5b9c-a91c-11809500dd6f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7262,7 +7262,7 @@
 	)
 	(no_connect
 		(at 168.91 144.78)
-		(uuid "91276166-9877-548c-8aad-bace827df4ed")
+		(uuid "2571394b-adcc-548c-9644-2af452071fe2")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -7272,7 +7272,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "af46695a-8ba5-5aef-acf3-7aff52e32097")
+		(uuid "9fe6e093-7213-55a2-9fb2-18d9b33816a8")
 		(property "Reference" "C36"
 			(at 178.435 165.1 0)
 			(effects
@@ -7299,10 +7299,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "75bfa8cb-e0b8-5b9c-a91c-11809500dd6f")
+			(uuid "4ce7edc3-8368-5efa-90ab-20b03be93204")
 		)
 		(pin "2"
-			(uuid "2571394b-adcc-548c-9644-2af452071fe2")
+			(uuid "6be97ec4-2e43-5879-ba1b-4e00f70a820c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7321,7 +7321,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9fe6e093-7213-55a2-9fb2-18d9b33816a8")
+		(uuid "f149b2eb-1feb-549c-abf5-3fcad8a667d4")
 		(property "Reference" "#PWR130"
 			(at 173.99 153.67 0)
 			(effects
@@ -7349,7 +7349,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4ce7edc3-8368-5efa-90ab-20b03be93204")
+			(uuid "f31631a7-f3ae-59b8-aaae-8704027e9935")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7368,7 +7368,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6be97ec4-2e43-5879-ba1b-4e00f70a820c")
+		(uuid "0303840a-3184-55b3-8df8-1b02fb27c7e0")
 		(property "Reference" "#PWR131"
 			(at 173.99 179.07 0)
 			(effects
@@ -7397,7 +7397,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f149b2eb-1feb-549c-abf5-3fcad8a667d4")
+			(uuid "90485a0d-37f3-5d09-aebd-07452fd50586")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7417,7 +7417,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "f31631a7-f3ae-59b8-aaae-8704027e9935")
+		(uuid "68447b53-cc91-592a-9877-e6f28b444874")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -7427,7 +7427,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0303840a-3184-55b3-8df8-1b02fb27c7e0")
+		(uuid "16512597-5ae6-5444-867d-4fe98e4e8479")
 		(property "Reference" "D30"
 			(at 195.58 133.35 0)
 			(effects
@@ -7454,22 +7454,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "90485a0d-37f3-5d09-aebd-07452fd50586")
-		)
-		(pin "5"
-			(uuid "68447b53-cc91-592a-9877-e6f28b444874")
-		)
-		(pin "1"
-			(uuid "16512597-5ae6-5444-867d-4fe98e4e8479")
-		)
-		(pin "3"
 			(uuid "7a14ca3c-022a-52bb-9b2c-79557f135260")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "62401205-6b2b-506c-8abe-5ec4fa1571bc")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "e4394774-f110-5469-8bdc-3efc92cf469a")
+		)
+		(pin "3"
+			(uuid "14b3a22e-aa20-54ba-bce0-a73ea691dfa4")
+		)
+		(pin "4"
+			(uuid "4d2168d5-1c8f-5818-b17f-dc0f638d6573")
+		)
+		(pin "2"
+			(uuid "2b49b536-ac8b-5043-b0c1-53f3d54d4766")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7488,7 +7488,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "14b3a22e-aa20-54ba-bce0-a73ea691dfa4")
+		(uuid "be56ab5a-ddf7-5c93-b9b3-5b82e29ad809")
 		(property "Reference" "#PWR132"
 			(at 176.53 143.51 0)
 			(effects
@@ -7516,7 +7516,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d2168d5-1c8f-5818-b17f-dc0f638d6573")
+			(uuid "608f23ba-510d-5d9d-973a-e6e4ef862c2c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7535,7 +7535,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2b49b536-ac8b-5043-b0c1-53f3d54d4766")
+		(uuid "c52aca23-b785-5b75-8941-1814bf70e745")
 		(property "Reference" "#PWR133"
 			(at 209.55 156.21 0)
 			(effects
@@ -7564,7 +7564,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "be56ab5a-ddf7-5c93-b9b3-5b82e29ad809")
+			(uuid "7c99fe22-b463-558a-b3ff-2321381f6866")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7577,7 +7577,7 @@
 	)
 	(no_connect
 		(at 207.01 144.78)
-		(uuid "608f23ba-510d-5d9d-973a-e6e4ef862c2c")
+		(uuid "0ae7cc3a-a2fe-5d72-b70e-abc20ed800ec")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -7587,7 +7587,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c52aca23-b785-5b75-8941-1814bf70e745")
+		(uuid "8a2ca4c0-1500-5880-9c52-124c95f9844f")
 		(property "Reference" "C37"
 			(at 216.535 165.1 0)
 			(effects
@@ -7614,10 +7614,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c99fe22-b463-558a-b3ff-2321381f6866")
+			(uuid "57b7ba1a-3e7b-582d-95b6-711377d7f5ce")
 		)
 		(pin "2"
-			(uuid "0ae7cc3a-a2fe-5d72-b70e-abc20ed800ec")
+			(uuid "f965b759-753b-5fb2-9a4b-545a267e935a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7636,7 +7636,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8a2ca4c0-1500-5880-9c52-124c95f9844f")
+		(uuid "e3ce2be8-c078-551b-985b-c78ffcc57353")
 		(property "Reference" "#PWR134"
 			(at 212.09 153.67 0)
 			(effects
@@ -7664,7 +7664,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "57b7ba1a-3e7b-582d-95b6-711377d7f5ce")
+			(uuid "2305dfef-f90c-5976-8525-eed152fd510d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7683,7 +7683,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f965b759-753b-5fb2-9a4b-545a267e935a")
+		(uuid "cc6b2818-1e69-5325-8300-d84eb0b6d4c8")
 		(property "Reference" "#PWR135"
 			(at 212.09 179.07 0)
 			(effects
@@ -7712,7 +7712,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e3ce2be8-c078-551b-985b-c78ffcc57353")
+			(uuid "63cb41ea-21ca-5d3d-ab59-ef44e14fa445")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7732,7 +7732,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "2305dfef-f90c-5976-8525-eed152fd510d")
+		(uuid "ef89c68b-45ac-522a-95b6-c81a7987a541")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -7742,7 +7742,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cc6b2818-1e69-5325-8300-d84eb0b6d4c8")
+		(uuid "8114e758-592c-5785-976e-737e7278080a")
 		(property "Reference" "D31"
 			(at 233.68 133.35 0)
 			(effects
@@ -7769,22 +7769,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "63cb41ea-21ca-5d3d-ab59-ef44e14fa445")
-		)
-		(pin "5"
-			(uuid "ef89c68b-45ac-522a-95b6-c81a7987a541")
-		)
-		(pin "1"
-			(uuid "8114e758-592c-5785-976e-737e7278080a")
-		)
-		(pin "3"
 			(uuid "a85a91b1-be39-5cd1-a65b-7a0da6350ba9")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "caaf6c17-6290-520d-8606-07e73492381f")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "e545a74e-2abc-55d3-ad89-d6159fc48076")
+		)
+		(pin "3"
+			(uuid "1a129132-305e-537e-a032-bc72192229ab")
+		)
+		(pin "4"
+			(uuid "e32e9071-78f1-5adc-9035-f52cae55c0bc")
+		)
+		(pin "2"
+			(uuid "1d514394-d0bc-5316-885e-c0a0fc49a81a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7803,7 +7803,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1a129132-305e-537e-a032-bc72192229ab")
+		(uuid "61167cd4-e1f1-5cd1-ad2a-f6257bf4db9f")
 		(property "Reference" "#PWR136"
 			(at 214.63 143.51 0)
 			(effects
@@ -7831,7 +7831,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e32e9071-78f1-5adc-9035-f52cae55c0bc")
+			(uuid "feb0836e-c160-5c0b-8981-cce81397ab2d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7850,7 +7850,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1d514394-d0bc-5316-885e-c0a0fc49a81a")
+		(uuid "6e111fcf-1746-55c0-ab57-17b104507356")
 		(property "Reference" "#PWR137"
 			(at 247.65 156.21 0)
 			(effects
@@ -7879,7 +7879,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "61167cd4-e1f1-5cd1-ad2a-f6257bf4db9f")
+			(uuid "b7543f17-be7e-5db7-990d-90fb8a3281bf")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7892,7 +7892,7 @@
 	)
 	(no_connect
 		(at 245.11 144.78)
-		(uuid "feb0836e-c160-5c0b-8981-cce81397ab2d")
+		(uuid "b8592906-44ca-547e-b9ff-aca2f3d86b05")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -7902,7 +7902,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6e111fcf-1746-55c0-ab57-17b104507356")
+		(uuid "b0742088-ee22-5b13-9711-56805e74bc64")
 		(property "Reference" "C38"
 			(at 254.635 165.1 0)
 			(effects
@@ -7929,10 +7929,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b7543f17-be7e-5db7-990d-90fb8a3281bf")
+			(uuid "4ac85beb-2e49-5985-a018-feb4c092a720")
 		)
 		(pin "2"
-			(uuid "b8592906-44ca-547e-b9ff-aca2f3d86b05")
+			(uuid "85befa8c-140e-5baf-b597-3a6eba10d1ee")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7951,7 +7951,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b0742088-ee22-5b13-9711-56805e74bc64")
+		(uuid "c79442a9-bcfd-506b-b759-7fb5c8cb50f3")
 		(property "Reference" "#PWR138"
 			(at 250.19 153.67 0)
 			(effects
@@ -7979,7 +7979,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "4ac85beb-2e49-5985-a018-feb4c092a720")
+			(uuid "703068b2-9506-5253-a45b-2b5dde2087c0")
 		)
 		(instances
 			(project "nixie-clock"
@@ -7998,7 +7998,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "85befa8c-140e-5baf-b597-3a6eba10d1ee")
+		(uuid "1265c06b-2fbc-5ee3-a2b0-0d94e326e07f")
 		(property "Reference" "#PWR139"
 			(at 250.19 179.07 0)
 			(effects
@@ -8027,7 +8027,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c79442a9-bcfd-506b-b759-7fb5c8cb50f3")
+			(uuid "a1b612e9-6f3e-58aa-89c0-414d898448ff")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8047,7 +8047,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "703068b2-9506-5253-a45b-2b5dde2087c0")
+		(uuid "230c5726-e5a6-5e02-af05-0c0e13f8bbb6")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -8057,7 +8057,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1265c06b-2fbc-5ee3-a2b0-0d94e326e07f")
+		(uuid "bae11b7e-afa2-5d94-9b3c-e304a481a403")
 		(property "Reference" "D32"
 			(at 271.78 133.35 0)
 			(effects
@@ -8084,22 +8084,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "a1b612e9-6f3e-58aa-89c0-414d898448ff")
-		)
-		(pin "5"
-			(uuid "230c5726-e5a6-5e02-af05-0c0e13f8bbb6")
-		)
-		(pin "1"
-			(uuid "bae11b7e-afa2-5d94-9b3c-e304a481a403")
-		)
-		(pin "3"
 			(uuid "92d911bb-c447-5126-ba5f-59b069e953ee")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "1066cc2f-350f-57a5-9ada-7c065ae36e68")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "757e231b-ad36-5d39-ba1c-2ffb7ae44503")
+		)
+		(pin "3"
+			(uuid "f7e58923-86a3-5303-a6fe-e6231f806b07")
+		)
+		(pin "4"
+			(uuid "520dc8fe-09a4-5732-a94d-ce67e5874722")
+		)
+		(pin "2"
+			(uuid "10f6d8a4-51b2-57f9-9b97-854f1e395f1a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8118,7 +8118,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f7e58923-86a3-5303-a6fe-e6231f806b07")
+		(uuid "d0965ee3-a057-566d-b982-c9cc03856853")
 		(property "Reference" "#PWR140"
 			(at 252.73 143.51 0)
 			(effects
@@ -8146,7 +8146,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "520dc8fe-09a4-5732-a94d-ce67e5874722")
+			(uuid "d4d604f5-00ff-5844-9132-fad75babba82")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8165,7 +8165,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "10f6d8a4-51b2-57f9-9b97-854f1e395f1a")
+		(uuid "5e20ff23-7a59-53a6-a9a6-6211d4fba25a")
 		(property "Reference" "#PWR141"
 			(at 285.75 156.21 0)
 			(effects
@@ -8194,7 +8194,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0965ee3-a057-566d-b982-c9cc03856853")
+			(uuid "2aa84a1f-3c94-5994-aae9-11ea5f28ec84")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8207,7 +8207,7 @@
 	)
 	(no_connect
 		(at 283.21 144.78)
-		(uuid "d4d604f5-00ff-5844-9132-fad75babba82")
+		(uuid "8e1ab52d-7416-5a97-a44e-4d55361c8f69")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -8217,7 +8217,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5e20ff23-7a59-53a6-a9a6-6211d4fba25a")
+		(uuid "f43a1b24-a85c-5987-9a48-5c491198b716")
 		(property "Reference" "C39"
 			(at 292.735 165.1 0)
 			(effects
@@ -8244,10 +8244,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2aa84a1f-3c94-5994-aae9-11ea5f28ec84")
+			(uuid "3cba353f-62dd-515a-9d9a-da541f6f837d")
 		)
 		(pin "2"
-			(uuid "8e1ab52d-7416-5a97-a44e-4d55361c8f69")
+			(uuid "66f8328b-0f31-51fb-aa26-ad9fcdd6d79e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8266,7 +8266,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f43a1b24-a85c-5987-9a48-5c491198b716")
+		(uuid "92e2c787-24ac-57ee-b5be-5a05fd349fe5")
 		(property "Reference" "#PWR142"
 			(at 288.29 153.67 0)
 			(effects
@@ -8294,7 +8294,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3cba353f-62dd-515a-9d9a-da541f6f837d")
+			(uuid "6dff6039-55ec-5a5e-a749-92455d15b849")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8313,7 +8313,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "66f8328b-0f31-51fb-aa26-ad9fcdd6d79e")
+		(uuid "7f4f0f3e-ca8e-5c6a-904c-e2dbb0d04f4f")
 		(property "Reference" "#PWR143"
 			(at 288.29 179.07 0)
 			(effects
@@ -8342,7 +8342,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "92e2c787-24ac-57ee-b5be-5a05fd349fe5")
+			(uuid "832c834d-4df7-5ae5-8552-277bc1b45b31")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8362,7 +8362,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "6dff6039-55ec-5a5e-a749-92455d15b849")
+		(uuid "e52fcc31-824e-539d-aee6-4d9fa21bf680")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -8372,7 +8372,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7f4f0f3e-ca8e-5c6a-904c-e2dbb0d04f4f")
+		(uuid "5a8957b0-ed17-568d-8aee-91159fe02f48")
 		(property "Reference" "D33"
 			(at 309.88 133.35 0)
 			(effects
@@ -8399,22 +8399,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "832c834d-4df7-5ae5-8552-277bc1b45b31")
-		)
-		(pin "5"
-			(uuid "e52fcc31-824e-539d-aee6-4d9fa21bf680")
-		)
-		(pin "1"
-			(uuid "5a8957b0-ed17-568d-8aee-91159fe02f48")
-		)
-		(pin "3"
 			(uuid "884f379f-6be3-56e5-bd7a-9941868bfa50")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "a9bf61ad-ce94-5b7a-b58b-af341d5e3cb0")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "96c194d1-976f-5585-b2a3-916f15505991")
+		)
+		(pin "3"
+			(uuid "d6a0c785-8aaa-5406-a799-f7def26f9858")
+		)
+		(pin "4"
+			(uuid "fd084562-e5ba-59f0-84c3-0754e14c23c8")
+		)
+		(pin "2"
+			(uuid "49710948-fe57-513b-a781-42d6dd0d1736")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8433,7 +8433,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d6a0c785-8aaa-5406-a799-f7def26f9858")
+		(uuid "172ba12e-40b8-529a-ac3a-b742146d137f")
 		(property "Reference" "#PWR144"
 			(at 290.83 143.51 0)
 			(effects
@@ -8461,7 +8461,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fd084562-e5ba-59f0-84c3-0754e14c23c8")
+			(uuid "8cb21be7-f9e2-5806-a534-494c794335cb")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8480,7 +8480,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "49710948-fe57-513b-a781-42d6dd0d1736")
+		(uuid "83d53916-4c7f-5fab-b56f-e2caa816bf09")
 		(property "Reference" "#PWR145"
 			(at 323.85 156.21 0)
 			(effects
@@ -8509,7 +8509,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "172ba12e-40b8-529a-ac3a-b742146d137f")
+			(uuid "7a5f941c-fba7-5fe7-bef2-f69eb6e8f15a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8522,7 +8522,7 @@
 	)
 	(no_connect
 		(at 321.31 144.78)
-		(uuid "8cb21be7-f9e2-5806-a534-494c794335cb")
+		(uuid "d68f12c8-654b-5ead-b26b-348d9284b7ab")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -8532,7 +8532,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "83d53916-4c7f-5fab-b56f-e2caa816bf09")
+		(uuid "9be851d6-dcb6-5460-bad1-dd58296b7cd5")
 		(property "Reference" "C40"
 			(at 330.835 165.1 0)
 			(effects
@@ -8559,10 +8559,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7a5f941c-fba7-5fe7-bef2-f69eb6e8f15a")
+			(uuid "d52523ac-32dc-5fc1-8345-234efdc3f8c5")
 		)
 		(pin "2"
-			(uuid "d68f12c8-654b-5ead-b26b-348d9284b7ab")
+			(uuid "83ac7d11-935d-5f6f-bbad-8700d2bd4f4e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8581,7 +8581,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9be851d6-dcb6-5460-bad1-dd58296b7cd5")
+		(uuid "ba5c0771-0a37-5ca6-a42a-e14ee627f7de")
 		(property "Reference" "#PWR146"
 			(at 326.39 153.67 0)
 			(effects
@@ -8609,7 +8609,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d52523ac-32dc-5fc1-8345-234efdc3f8c5")
+			(uuid "0cf3e9f3-5d05-5a62-8149-b7485c95fcda")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8628,7 +8628,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "83ac7d11-935d-5f6f-bbad-8700d2bd4f4e")
+		(uuid "fe2ec12c-a078-5375-8b9d-13528795f275")
 		(property "Reference" "#PWR147"
 			(at 326.39 179.07 0)
 			(effects
@@ -8657,7 +8657,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ba5c0771-0a37-5ca6-a42a-e14ee627f7de")
+			(uuid "fff3a2d9-046b-56ef-aa10-79b1aebc6727")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8677,7 +8677,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "0cf3e9f3-5d05-5a62-8149-b7485c95fcda")
+		(uuid "2369bec6-55ef-5277-8601-2f888dc50013")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -8687,7 +8687,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "fe2ec12c-a078-5375-8b9d-13528795f275")
+		(uuid "e25cc840-4c56-5918-854c-366dba9dc51c")
 		(property "Reference" "D34"
 			(at 347.98 133.35 0)
 			(effects
@@ -8714,22 +8714,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "fff3a2d9-046b-56ef-aa10-79b1aebc6727")
-		)
-		(pin "5"
-			(uuid "2369bec6-55ef-5277-8601-2f888dc50013")
-		)
-		(pin "1"
-			(uuid "e25cc840-4c56-5918-854c-366dba9dc51c")
-		)
-		(pin "3"
 			(uuid "b1bd26fb-6f2a-5a1b-b147-f87b8fe47918")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "50e422c4-ccab-50d9-8dba-5dcc9c7df4b4")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "f82c4e9d-0262-5d68-8347-2a8043aae808")
+		)
+		(pin "3"
+			(uuid "41928d3e-b5dd-5164-9392-b7b7b5f3e028")
+		)
+		(pin "4"
+			(uuid "71654c74-c0de-5635-a973-7decef76bb65")
+		)
+		(pin "2"
+			(uuid "cbad1210-6c51-5a91-8196-b020c638748b")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8748,7 +8748,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "41928d3e-b5dd-5164-9392-b7b7b5f3e028")
+		(uuid "b162ff8c-9795-5cd8-97e7-37c78aabb985")
 		(property "Reference" "#PWR148"
 			(at 328.93 143.51 0)
 			(effects
@@ -8776,7 +8776,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "71654c74-c0de-5635-a973-7decef76bb65")
+			(uuid "c39a13ab-a233-519d-a276-2d716f6f2bd3")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8795,7 +8795,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cbad1210-6c51-5a91-8196-b020c638748b")
+		(uuid "1d6842ff-8a26-5d80-9f8b-9281a5b67951")
 		(property "Reference" "#PWR149"
 			(at 361.95 156.21 0)
 			(effects
@@ -8824,7 +8824,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b162ff8c-9795-5cd8-97e7-37c78aabb985")
+			(uuid "f371b4e0-a5fa-55db-ad68-9ba600fc3700")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8837,7 +8837,7 @@
 	)
 	(no_connect
 		(at 359.41 144.78)
-		(uuid "c39a13ab-a233-519d-a276-2d716f6f2bd3")
+		(uuid "04a1e9be-371b-5a5e-8ad4-7221082bdc5c")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -8847,7 +8847,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1d6842ff-8a26-5d80-9f8b-9281a5b67951")
+		(uuid "16f14f2d-d2c9-56f3-a014-bf32dff70b77")
 		(property "Reference" "C41"
 			(at 368.935 165.1 0)
 			(effects
@@ -8874,10 +8874,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "f371b4e0-a5fa-55db-ad68-9ba600fc3700")
+			(uuid "439fc38e-9843-51ac-b825-d6109ed52ceb")
 		)
 		(pin "2"
-			(uuid "04a1e9be-371b-5a5e-8ad4-7221082bdc5c")
+			(uuid "beade245-5fb5-518e-a196-34573ba30972")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8896,7 +8896,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "16f14f2d-d2c9-56f3-a014-bf32dff70b77")
+		(uuid "94a581fb-44cc-597f-93ed-377ec9100135")
 		(property "Reference" "#PWR150"
 			(at 364.49 153.67 0)
 			(effects
@@ -8924,7 +8924,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "439fc38e-9843-51ac-b825-d6109ed52ceb")
+			(uuid "8885808f-eef3-54e0-bf31-fff5696b201e")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8943,7 +8943,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "beade245-5fb5-518e-a196-34573ba30972")
+		(uuid "8f9bf746-65ae-5ca5-9cfa-32a76d432786")
 		(property "Reference" "#PWR151"
 			(at 364.49 179.07 0)
 			(effects
@@ -8972,7 +8972,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "94a581fb-44cc-597f-93ed-377ec9100135")
+			(uuid "9e5823f7-9a41-5d3e-abbf-28b43fe927b0")
 		)
 		(instances
 			(project "nixie-clock"
@@ -8992,7 +8992,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "8885808f-eef3-54e0-bf31-fff5696b201e")
+		(uuid "a87294a2-359a-5453-8af4-d3a901f988e0")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -9002,7 +9002,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8f9bf746-65ae-5ca5-9cfa-32a76d432786")
+		(uuid "5950a385-ae71-59a7-8824-606075541985")
 		(property "Reference" "D35"
 			(at 81.28 186.69 0)
 			(effects
@@ -9029,22 +9029,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "9e5823f7-9a41-5d3e-abbf-28b43fe927b0")
-		)
-		(pin "5"
-			(uuid "a87294a2-359a-5453-8af4-d3a901f988e0")
-		)
-		(pin "1"
-			(uuid "5950a385-ae71-59a7-8824-606075541985")
-		)
-		(pin "3"
 			(uuid "aa54daea-820d-5830-b82f-fe22578e08ad")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "1439e7f0-7a9c-5664-8a79-7923688148fb")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "f69cf767-a298-57f8-8ddf-ae86966fb89c")
+		)
+		(pin "3"
+			(uuid "b4deb682-f064-5166-87e4-7ecc756da122")
+		)
+		(pin "4"
+			(uuid "9234d63e-8e6d-55c1-b772-2d8f54d83c54")
+		)
+		(pin "2"
+			(uuid "2683edf6-0fc0-5e12-bb42-b0c5f2f2d2b0")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9063,7 +9063,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b4deb682-f064-5166-87e4-7ecc756da122")
+		(uuid "b0b1ad89-59a2-551e-b5bf-dc4e0672f01a")
 		(property "Reference" "#PWR152"
 			(at 62.23 196.85 0)
 			(effects
@@ -9091,7 +9091,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "9234d63e-8e6d-55c1-b772-2d8f54d83c54")
+			(uuid "6b42f665-da08-5705-ae67-545abfad675b")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9110,7 +9110,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2683edf6-0fc0-5e12-bb42-b0c5f2f2d2b0")
+		(uuid "a6aff50b-e315-5c8d-83b6-92cd20d0fd3f")
 		(property "Reference" "#PWR153"
 			(at 95.25 209.55 0)
 			(effects
@@ -9139,7 +9139,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0b1ad89-59a2-551e-b5bf-dc4e0672f01a")
+			(uuid "d0c7431a-6213-5e03-932a-55d46a6835ac")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9152,7 +9152,7 @@
 	)
 	(no_connect
 		(at 92.71 198.12)
-		(uuid "6b42f665-da08-5705-ae67-545abfad675b")
+		(uuid "3ecfa0b4-1bf4-581a-b2f1-351642ac32c6")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -9162,7 +9162,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "a6aff50b-e315-5c8d-83b6-92cd20d0fd3f")
+		(uuid "b7a63dcc-8357-571b-b68b-e1d310c04d5a")
 		(property "Reference" "C42"
 			(at 102.235 218.44 0)
 			(effects
@@ -9189,10 +9189,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "d0c7431a-6213-5e03-932a-55d46a6835ac")
+			(uuid "6b50eaba-a34f-57ed-bb4a-9b2e82bd0612")
 		)
 		(pin "2"
-			(uuid "3ecfa0b4-1bf4-581a-b2f1-351642ac32c6")
+			(uuid "1ab1a61f-ad13-59d6-bad9-7b4a4b9239d6")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9211,7 +9211,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b7a63dcc-8357-571b-b68b-e1d310c04d5a")
+		(uuid "ffd09b15-c353-5bea-b7fe-1adc7bca74f3")
 		(property "Reference" "#PWR154"
 			(at 97.79 207.01 0)
 			(effects
@@ -9239,7 +9239,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b50eaba-a34f-57ed-bb4a-9b2e82bd0612")
+			(uuid "19ee2558-9504-5ddb-81f4-77e7c1c09d13")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9258,7 +9258,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1ab1a61f-ad13-59d6-bad9-7b4a4b9239d6")
+		(uuid "ce92997f-85b4-5499-9a89-5794dff5e239")
 		(property "Reference" "#PWR155"
 			(at 97.79 232.41 0)
 			(effects
@@ -9287,7 +9287,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ffd09b15-c353-5bea-b7fe-1adc7bca74f3")
+			(uuid "86d46b9b-69f2-536e-baee-127adddaf147")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9307,7 +9307,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "19ee2558-9504-5ddb-81f4-77e7c1c09d13")
+		(uuid "26dd45c9-ecd4-5a12-9f76-4bea0b8e8ba4")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -9317,7 +9317,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ce92997f-85b4-5499-9a89-5794dff5e239")
+		(uuid "cdfeb056-f02b-51b0-b513-5744da11f8b0")
 		(property "Reference" "D36"
 			(at 119.38 186.69 0)
 			(effects
@@ -9344,22 +9344,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "86d46b9b-69f2-536e-baee-127adddaf147")
-		)
-		(pin "5"
-			(uuid "26dd45c9-ecd4-5a12-9f76-4bea0b8e8ba4")
-		)
-		(pin "1"
-			(uuid "cdfeb056-f02b-51b0-b513-5744da11f8b0")
-		)
-		(pin "3"
 			(uuid "02ecb633-0418-590a-bee4-e85f0b9dd646")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "e2d95950-8d17-545c-b8da-1f14226db1db")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "038cd5ab-fb0d-5a28-885f-31659ab75e2f")
+		)
+		(pin "3"
+			(uuid "52465ad9-fa21-53cf-8ee9-3517985ab32b")
+		)
+		(pin "4"
+			(uuid "e57ab4ed-8345-5d39-8782-96c23ec59608")
+		)
+		(pin "2"
+			(uuid "6283556b-2d1b-5ca6-8cf3-6e5f75fbc54c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9378,7 +9378,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "52465ad9-fa21-53cf-8ee9-3517985ab32b")
+		(uuid "960a53b3-9ca4-5b87-b97e-333d71cb15bc")
 		(property "Reference" "#PWR156"
 			(at 100.33 196.85 0)
 			(effects
@@ -9406,7 +9406,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "e57ab4ed-8345-5d39-8782-96c23ec59608")
+			(uuid "a48d41d4-44dc-5a9f-848c-5893c5d24d63")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9425,7 +9425,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6283556b-2d1b-5ca6-8cf3-6e5f75fbc54c")
+		(uuid "15783c9f-ddc5-58c7-996b-22a5129d9b9f")
 		(property "Reference" "#PWR157"
 			(at 133.35 209.55 0)
 			(effects
@@ -9454,7 +9454,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "960a53b3-9ca4-5b87-b97e-333d71cb15bc")
+			(uuid "3ee334f2-6171-5bd2-8e0f-22a3188128c8")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9467,7 +9467,7 @@
 	)
 	(no_connect
 		(at 130.81 198.12)
-		(uuid "a48d41d4-44dc-5a9f-848c-5893c5d24d63")
+		(uuid "4ab4a5ab-0776-5d99-b937-717242a5c636")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -9477,7 +9477,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "15783c9f-ddc5-58c7-996b-22a5129d9b9f")
+		(uuid "cd3f46a3-814a-5c44-927d-e31272111762")
 		(property "Reference" "C43"
 			(at 140.335 218.44 0)
 			(effects
@@ -9504,10 +9504,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "3ee334f2-6171-5bd2-8e0f-22a3188128c8")
+			(uuid "30fc23d9-00c3-55cc-a82f-4d8e72671204")
 		)
 		(pin "2"
-			(uuid "4ab4a5ab-0776-5d99-b937-717242a5c636")
+			(uuid "cfedd9a2-f67a-52e2-b701-c37f6e6754b8")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9526,7 +9526,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cd3f46a3-814a-5c44-927d-e31272111762")
+		(uuid "28508c44-8b5b-553a-9422-88657a5260f6")
 		(property "Reference" "#PWR158"
 			(at 135.89 207.01 0)
 			(effects
@@ -9554,7 +9554,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "30fc23d9-00c3-55cc-a82f-4d8e72671204")
+			(uuid "d12928a8-22e3-5380-88bf-3bc021477e16")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9573,7 +9573,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "cfedd9a2-f67a-52e2-b701-c37f6e6754b8")
+		(uuid "9a0d80c8-d3c1-55bc-b451-d45c1a439794")
 		(property "Reference" "#PWR159"
 			(at 135.89 232.41 0)
 			(effects
@@ -9602,7 +9602,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "28508c44-8b5b-553a-9422-88657a5260f6")
+			(uuid "015061ff-e6d4-5ed5-bb7b-83a8a7bcde46")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9622,7 +9622,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "d12928a8-22e3-5380-88bf-3bc021477e16")
+		(uuid "9c3e448d-c7d6-560c-913c-b4402f3afb01")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -9632,7 +9632,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9a0d80c8-d3c1-55bc-b451-d45c1a439794")
+		(uuid "05461304-9f2e-545a-bd0c-733e73a389dd")
 		(property "Reference" "D37"
 			(at 157.48 186.69 0)
 			(effects
@@ -9659,22 +9659,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "015061ff-e6d4-5ed5-bb7b-83a8a7bcde46")
-		)
-		(pin "5"
-			(uuid "9c3e448d-c7d6-560c-913c-b4402f3afb01")
-		)
-		(pin "1"
-			(uuid "05461304-9f2e-545a-bd0c-733e73a389dd")
-		)
-		(pin "3"
 			(uuid "44ac36b0-a875-5b2b-93ea-fecee3d5c426")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "9df1f8e6-3e18-5367-9aac-4e638ab099c1")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "cfaf5465-de53-5e62-bbf8-beb7a92b2efb")
+		)
+		(pin "3"
+			(uuid "621d2e26-38ba-5e6e-830a-9182dcb9db90")
+		)
+		(pin "4"
+			(uuid "49cec821-316e-5fe3-bdc5-3896bac75ab4")
+		)
+		(pin "2"
+			(uuid "5704d210-788d-53f1-92c3-53dabab6abe6")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9693,7 +9693,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "621d2e26-38ba-5e6e-830a-9182dcb9db90")
+		(uuid "ae65ff76-3c4e-500f-a701-a7a616f73870")
 		(property "Reference" "#PWR160"
 			(at 138.43 196.85 0)
 			(effects
@@ -9721,7 +9721,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "49cec821-316e-5fe3-bdc5-3896bac75ab4")
+			(uuid "b8df4b5a-9489-53d3-9872-79119d85a56b")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9740,7 +9740,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5704d210-788d-53f1-92c3-53dabab6abe6")
+		(uuid "114082d0-46ca-58ca-bdcf-3bc2e4278e30")
 		(property "Reference" "#PWR161"
 			(at 171.45 209.55 0)
 			(effects
@@ -9769,7 +9769,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ae65ff76-3c4e-500f-a701-a7a616f73870")
+			(uuid "b4c56aaf-10f0-5ee7-8f55-0170cdfeb132")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9782,7 +9782,7 @@
 	)
 	(no_connect
 		(at 168.91 198.12)
-		(uuid "b8df4b5a-9489-53d3-9872-79119d85a56b")
+		(uuid "c0c54176-c1ab-5cd5-a74c-40fa9aad596b")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -9792,7 +9792,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "114082d0-46ca-58ca-bdcf-3bc2e4278e30")
+		(uuid "0ecbd0d1-6631-5904-8998-def262749710")
 		(property "Reference" "C44"
 			(at 178.435 218.44 0)
 			(effects
@@ -9819,10 +9819,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "b4c56aaf-10f0-5ee7-8f55-0170cdfeb132")
+			(uuid "5655aa4f-0fb4-512f-9edb-83983e4b7974")
 		)
 		(pin "2"
-			(uuid "c0c54176-c1ab-5cd5-a74c-40fa9aad596b")
+			(uuid "10e9b3b9-12e6-55e5-80b9-ee062ea24197")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9841,7 +9841,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0ecbd0d1-6631-5904-8998-def262749710")
+		(uuid "81d42f53-3b42-5292-a4b2-dd29e5f73bd5")
 		(property "Reference" "#PWR162"
 			(at 173.99 207.01 0)
 			(effects
@@ -9869,7 +9869,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "5655aa4f-0fb4-512f-9edb-83983e4b7974")
+			(uuid "5e86a95c-819a-51b1-ad56-8d953e9a98cf")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9888,7 +9888,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "10e9b3b9-12e6-55e5-80b9-ee062ea24197")
+		(uuid "c657539d-b18b-5191-aadd-9772fc00c920")
 		(property "Reference" "#PWR163"
 			(at 173.99 232.41 0)
 			(effects
@@ -9917,7 +9917,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "81d42f53-3b42-5292-a4b2-dd29e5f73bd5")
+			(uuid "fdd0d6b4-17a3-52ba-9ec1-06f3acf1d3dc")
 		)
 		(instances
 			(project "nixie-clock"
@@ -9937,7 +9937,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "5e86a95c-819a-51b1-ad56-8d953e9a98cf")
+		(uuid "e305c44d-6e37-5305-871d-b79ef2d46442")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -9947,7 +9947,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c657539d-b18b-5191-aadd-9772fc00c920")
+		(uuid "d2f6c0d9-60a6-55ac-98ee-3cbe0ca779a3")
 		(property "Reference" "D38"
 			(at 195.58 186.69 0)
 			(effects
@@ -9974,22 +9974,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "fdd0d6b4-17a3-52ba-9ec1-06f3acf1d3dc")
-		)
-		(pin "5"
-			(uuid "e305c44d-6e37-5305-871d-b79ef2d46442")
-		)
-		(pin "1"
-			(uuid "d2f6c0d9-60a6-55ac-98ee-3cbe0ca779a3")
-		)
-		(pin "3"
 			(uuid "af8bfce2-f63f-591a-b8ce-7ecf3f81cafa")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "0152dda8-e458-5fdd-b4ae-52503533c6dd")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "6b3a14f1-fa3e-599a-b04d-2b03c220226b")
+		)
+		(pin "3"
+			(uuid "8a079bcb-c2d7-5f32-8127-58b9283cc595")
+		)
+		(pin "4"
+			(uuid "70319575-1e0c-5afa-900d-0546e4c3b5bb")
+		)
+		(pin "2"
+			(uuid "271eea13-e035-5da5-8c6b-86d65d54fc87")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10008,7 +10008,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8a079bcb-c2d7-5f32-8127-58b9283cc595")
+		(uuid "ded3423f-834a-54d2-b312-0d199217e27c")
 		(property "Reference" "#PWR164"
 			(at 176.53 196.85 0)
 			(effects
@@ -10036,7 +10036,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "70319575-1e0c-5afa-900d-0546e4c3b5bb")
+			(uuid "25be0d59-ea25-5931-be2f-dffaf4e2c166")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10055,7 +10055,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "271eea13-e035-5da5-8c6b-86d65d54fc87")
+		(uuid "8ff0905b-c082-5984-af15-86b86efcdc94")
 		(property "Reference" "#PWR165"
 			(at 209.55 209.55 0)
 			(effects
@@ -10084,7 +10084,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "ded3423f-834a-54d2-b312-0d199217e27c")
+			(uuid "9114c0bd-6881-5880-b744-46f834f695cb")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10097,7 +10097,7 @@
 	)
 	(no_connect
 		(at 207.01 198.12)
-		(uuid "25be0d59-ea25-5931-be2f-dffaf4e2c166")
+		(uuid "16d22334-5a6d-535d-a54a-496cc3867a17")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -10107,7 +10107,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "8ff0905b-c082-5984-af15-86b86efcdc94")
+		(uuid "ba578685-48e0-58ea-aead-fcdfc41085ce")
 		(property "Reference" "C45"
 			(at 216.535 218.44 0)
 			(effects
@@ -10134,10 +10134,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "9114c0bd-6881-5880-b744-46f834f695cb")
+			(uuid "d1292e80-6c3d-5340-97df-9c6e084df9e0")
 		)
 		(pin "2"
-			(uuid "16d22334-5a6d-535d-a54a-496cc3867a17")
+			(uuid "06ccd351-fcd5-5a9f-93c1-cc5a71fcf45c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10156,7 +10156,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ba578685-48e0-58ea-aead-fcdfc41085ce")
+		(uuid "3d5ad6b0-659f-5c12-b9a6-b57259da2615")
 		(property "Reference" "#PWR166"
 			(at 212.09 207.01 0)
 			(effects
@@ -10184,7 +10184,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d1292e80-6c3d-5340-97df-9c6e084df9e0")
+			(uuid "8d5af5d0-1687-5a94-bea2-4f0306135d99")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10203,7 +10203,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "06ccd351-fcd5-5a9f-93c1-cc5a71fcf45c")
+		(uuid "87317739-fcfc-52e7-9cd6-a2fb7289885a")
 		(property "Reference" "#PWR167"
 			(at 212.09 232.41 0)
 			(effects
@@ -10232,7 +10232,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3d5ad6b0-659f-5c12-b9a6-b57259da2615")
+			(uuid "b217b84b-44d2-5d3b-a0bf-8cf80d3e8bbd")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10252,7 +10252,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "8d5af5d0-1687-5a94-bea2-4f0306135d99")
+		(uuid "c0890a20-4f1d-535c-9019-47d6a6b1d446")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -10262,7 +10262,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "87317739-fcfc-52e7-9cd6-a2fb7289885a")
+		(uuid "8f1ed87f-ec03-561f-9358-af99fed25aae")
 		(property "Reference" "D39"
 			(at 233.68 186.69 0)
 			(effects
@@ -10289,22 +10289,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "b217b84b-44d2-5d3b-a0bf-8cf80d3e8bbd")
-		)
-		(pin "5"
-			(uuid "c0890a20-4f1d-535c-9019-47d6a6b1d446")
-		)
-		(pin "1"
-			(uuid "8f1ed87f-ec03-561f-9358-af99fed25aae")
-		)
-		(pin "3"
 			(uuid "41afba91-437a-5cb5-9c64-f1c53548e409")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "c162b402-440b-58b6-a5a0-dbc59b687858")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "eaa5bd5c-d881-5f6b-aef0-e04be6e3a70a")
+		)
+		(pin "3"
+			(uuid "c7789d68-283d-5bb3-b395-b5eb60eafadb")
+		)
+		(pin "4"
+			(uuid "90b0577e-9ef6-5344-bd19-e2a91c4f8bec")
+		)
+		(pin "2"
+			(uuid "27fe2348-ed4c-5c43-93d1-f60355dc3366")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10323,7 +10323,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "c7789d68-283d-5bb3-b395-b5eb60eafadb")
+		(uuid "655ee1ff-912c-5245-8b1b-b837b5cde28e")
 		(property "Reference" "#PWR168"
 			(at 214.63 196.85 0)
 			(effects
@@ -10351,7 +10351,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "90b0577e-9ef6-5344-bd19-e2a91c4f8bec")
+			(uuid "2193e4b6-0c26-5003-9f5d-a2e571a1664d")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10370,7 +10370,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "27fe2348-ed4c-5c43-93d1-f60355dc3366")
+		(uuid "f3f4af93-eefd-58cf-8d90-e94efffacb94")
 		(property "Reference" "#PWR169"
 			(at 247.65 209.55 0)
 			(effects
@@ -10399,7 +10399,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "655ee1ff-912c-5245-8b1b-b837b5cde28e")
+			(uuid "53bed7d0-8d9a-5b3a-a7e2-6bfe7b670019")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10412,7 +10412,7 @@
 	)
 	(no_connect
 		(at 245.11 198.12)
-		(uuid "2193e4b6-0c26-5003-9f5d-a2e571a1664d")
+		(uuid "1ec09030-c757-5dad-a122-7ba79c86bb3a")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -10422,7 +10422,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "f3f4af93-eefd-58cf-8d90-e94efffacb94")
+		(uuid "99be1a73-574b-54fa-bb61-97ef9ac63618")
 		(property "Reference" "C46"
 			(at 254.635 218.44 0)
 			(effects
@@ -10449,10 +10449,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "53bed7d0-8d9a-5b3a-a7e2-6bfe7b670019")
+			(uuid "cb791c1a-5fa8-594d-8d5d-2385e4c5a095")
 		)
 		(pin "2"
-			(uuid "1ec09030-c757-5dad-a122-7ba79c86bb3a")
+			(uuid "237a2344-2962-5ccb-ba8d-a69208af2fc6")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10471,7 +10471,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "99be1a73-574b-54fa-bb61-97ef9ac63618")
+		(uuid "f9820327-5f20-5764-9094-bb58ee4a6c6a")
 		(property "Reference" "#PWR170"
 			(at 250.19 207.01 0)
 			(effects
@@ -10499,7 +10499,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "cb791c1a-5fa8-594d-8d5d-2385e4c5a095")
+			(uuid "315aa283-017d-50de-98f8-6c477bd83e98")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10518,7 +10518,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "237a2344-2962-5ccb-ba8d-a69208af2fc6")
+		(uuid "b952bd49-c454-5130-b153-0055f532daeb")
 		(property "Reference" "#PWR171"
 			(at 250.19 232.41 0)
 			(effects
@@ -10547,7 +10547,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "f9820327-5f20-5764-9094-bb58ee4a6c6a")
+			(uuid "c8289db7-dafe-5bbf-8f5a-c4c3f13b351f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10567,7 +10567,7 @@
 			)
 			(justify left top)
 		)
-		(uuid "315aa283-017d-50de-98f8-6c477bd83e98")
+		(uuid "d45cd79f-f54e-505c-b5cd-32a14d26a85d")
 	)
 	(symbol
 		(lib_id "nixie:SK6812_SIDE_RGBW")
@@ -10577,7 +10577,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "b952bd49-c454-5130-b153-0055f532daeb")
+		(uuid "d6b195b2-8462-5bec-9858-57816c424f7b")
 		(property "Reference" "D40"
 			(at 271.78 186.69 0)
 			(effects
@@ -10604,22 +10604,22 @@
 			)
 		)
 		(pin "6"
-			(uuid "c8289db7-dafe-5bbf-8f5a-c4c3f13b351f")
-		)
-		(pin "5"
-			(uuid "d45cd79f-f54e-505c-b5cd-32a14d26a85d")
-		)
-		(pin "1"
-			(uuid "d6b195b2-8462-5bec-9858-57816c424f7b")
-		)
-		(pin "3"
 			(uuid "b0996f58-e294-5f43-9639-afa50c7081fb")
 		)
-		(pin "4"
+		(pin "5"
 			(uuid "a194b640-430c-5fa3-bdd1-b2b5588bba27")
 		)
-		(pin "2"
+		(pin "1"
 			(uuid "2ca81a0f-bb3f-5539-a5c8-997dc9d94e86")
+		)
+		(pin "3"
+			(uuid "2c17329a-2a5e-5fd3-8c03-39fe2b3e19c9")
+		)
+		(pin "4"
+			(uuid "66498665-dc7f-5b08-9c4b-91c034e78c20")
+		)
+		(pin "2"
+			(uuid "9e1b633d-74b5-5f5c-b9da-4304a0998cf2")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10638,7 +10638,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2c17329a-2a5e-5fd3-8c03-39fe2b3e19c9")
+		(uuid "df2a8640-fe61-5002-9bf1-75128415b053")
 		(property "Reference" "#PWR172"
 			(at 252.73 196.85 0)
 			(effects
@@ -10666,7 +10666,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "66498665-dc7f-5b08-9c4b-91c034e78c20")
+			(uuid "777584ba-344d-5f91-9aa3-9003117a2a51")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10685,7 +10685,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "9e1b633d-74b5-5f5c-b9da-4304a0998cf2")
+		(uuid "0a9fd613-0598-5701-911a-a5d40c8bd6a5")
 		(property "Reference" "#PWR173"
 			(at 285.75 209.55 0)
 			(effects
@@ -10714,7 +10714,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "df2a8640-fe61-5002-9bf1-75128415b053")
+			(uuid "771e86d8-23dc-591c-9305-07755aa568f4")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10727,7 +10727,7 @@
 	)
 	(no_connect
 		(at 283.21 198.12)
-		(uuid "777584ba-344d-5f91-9aa3-9003117a2a51")
+		(uuid "baf03a2e-c729-5989-9273-42a64ff7c252")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -10737,7 +10737,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0a9fd613-0598-5701-911a-a5d40c8bd6a5")
+		(uuid "2b58652d-69b4-5b4e-b124-43972bf381f4")
 		(property "Reference" "C47"
 			(at 292.735 218.44 0)
 			(effects
@@ -10764,10 +10764,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "771e86d8-23dc-591c-9305-07755aa568f4")
+			(uuid "738bd3e9-f3dc-51fb-8b52-0b3c591455d8")
 		)
 		(pin "2"
-			(uuid "baf03a2e-c729-5989-9273-42a64ff7c252")
+			(uuid "3d542149-1a51-5ac1-86cf-65c4b25facde")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10786,7 +10786,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "2b58652d-69b4-5b4e-b124-43972bf381f4")
+		(uuid "72475c9f-6380-5eda-a790-daa4f4212674")
 		(property "Reference" "#PWR174"
 			(at 288.29 207.01 0)
 			(effects
@@ -10814,7 +10814,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "738bd3e9-f3dc-51fb-8b52-0b3c591455d8")
+			(uuid "c6f520e8-7bf7-599c-a6dc-b425c2987d73")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10833,7 +10833,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "3d542149-1a51-5ac1-86cf-65c4b25facde")
+		(uuid "94c02371-4a5b-571f-bb39-32df4e20dbbb")
 		(property "Reference" "#PWR175"
 			(at 288.29 232.41 0)
 			(effects
@@ -10862,7 +10862,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "72475c9f-6380-5eda-a790-daa4f4212674")
+			(uuid "aee9b6df-d386-5ee4-817d-24f5c04bdcaf")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10882,11 +10882,18 @@
 			)
 			(justify left top)
 		)
-		(uuid "c6f520e8-7bf7-599c-a6dc-b425c2987d73")
+		(uuid "211cbd0b-9dba-5756-bbfb-39744c120be6")
 	)
-	(no_connect
-		(at 283.21 193.04)
-		(uuid "94c02371-4a5b-571f-bb39-32df4e20dbbb")
+	(global_label "LED_LCD"
+		(shape passive)
+		(at 288.29 193.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "a6375ce5-c580-5531-9d34-90225e1d50fe")
 	)
 	(symbol
 		(lib_id "74xx:74AHCT125")
@@ -10896,7 +10903,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "aee9b6df-d386-5ee4-817d-24f5c04bdcaf")
+		(uuid "c8785d50-548a-513a-a3f0-ab7a5aa98d16")
 		(property "Reference" "U8"
 			(at 38.1 246.38 0)
 			(effects
@@ -10923,13 +10930,13 @@
 			)
 		)
 		(pin "5"
-			(uuid "211cbd0b-9dba-5756-bbfb-39744c120be6")
+			(uuid "355cc6d0-36d6-5d22-843d-95aedead48b3")
 		)
 		(pin "4"
-			(uuid "a6375ce5-c580-5531-9d34-90225e1d50fe")
+			(uuid "b0216bdd-3d8d-52f1-ab42-088f13c48497")
 		)
 		(pin "6"
-			(uuid "c8785d50-548a-513a-a3f0-ab7a5aa98d16")
+			(uuid "0cb7a6d0-4cc4-5eda-b7de-9e37cf13a3df")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10948,7 +10955,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "355cc6d0-36d6-5d22-843d-95aedead48b3")
+		(uuid "3243c70e-4ba2-5b14-b9de-6b4232436de1")
 		(property "Reference" "#PWR176"
 			(at 30.48 264.16 0)
 			(effects
@@ -10977,7 +10984,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b0216bdd-3d8d-52f1-ab42-088f13c48497")
+			(uuid "09e615db-d839-5e61-a6bd-22ee082967f1")
 		)
 		(instances
 			(project "nixie-clock"
@@ -10996,7 +11003,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0cb7a6d0-4cc4-5eda-b7de-9e37cf13a3df")
+		(uuid "22e713e4-3d11-5fe0-bea9-5073a3fdbba1")
 		(property "Reference" "#PWR177"
 			(at 38.1 270.51 0)
 			(effects
@@ -11025,7 +11032,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3243c70e-4ba2-5b14-b9de-6b4232436de1")
+			(uuid "9a12b9fb-ef83-5438-aaaf-d27d69c75e23")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11038,7 +11045,7 @@
 	)
 	(no_connect
 		(at 45.72 254)
-		(uuid "09e615db-d839-5e61-a6bd-22ee082967f1")
+		(uuid "15783f14-6a05-5713-a962-61a4a337fd2b")
 	)
 	(symbol
 		(lib_id "74xx:74AHCT125")
@@ -11048,7 +11055,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "22e713e4-3d11-5fe0-bea9-5073a3fdbba1")
+		(uuid "bf70f6f9-80e5-5868-86a4-eee535cfe9c3")
 		(property "Reference" "U8"
 			(at 78.74 246.38 0)
 			(effects
@@ -11075,13 +11082,13 @@
 			)
 		)
 		(pin "9"
-			(uuid "9a12b9fb-ef83-5438-aaaf-d27d69c75e23")
+			(uuid "1c3e0b7a-043a-59c6-830a-88110773875a")
 		)
 		(pin "10"
-			(uuid "15783f14-6a05-5713-a962-61a4a337fd2b")
+			(uuid "c171b9d7-6fe8-5d32-9fc2-cef1da7f0571")
 		)
 		(pin "8"
-			(uuid "bf70f6f9-80e5-5868-86a4-eee535cfe9c3")
+			(uuid "7bd111c1-bc82-519a-bc4b-5212c275fc79")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11100,7 +11107,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "1c3e0b7a-043a-59c6-830a-88110773875a")
+		(uuid "24cd96b6-0265-5666-b8b1-6dcd1089df23")
 		(property "Reference" "#PWR178"
 			(at 71.12 264.16 0)
 			(effects
@@ -11129,7 +11136,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "c171b9d7-6fe8-5d32-9fc2-cef1da7f0571")
+			(uuid "5532b00e-c58c-5425-ba2a-3e3b235724dc")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11148,7 +11155,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7bd111c1-bc82-519a-bc4b-5212c275fc79")
+		(uuid "823d31fd-e23d-54db-9a8c-b878c7c22bb5")
 		(property "Reference" "#PWR179"
 			(at 78.74 270.51 0)
 			(effects
@@ -11177,7 +11184,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "24cd96b6-0265-5666-b8b1-6dcd1089df23")
+			(uuid "6f640f50-f0e0-573b-a960-391d3e2f48ba")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11190,7 +11197,7 @@
 	)
 	(no_connect
 		(at 86.36 254)
-		(uuid "5532b00e-c58c-5425-ba2a-3e3b235724dc")
+		(uuid "ff399f40-e262-595f-b65b-6238638f1e3d")
 	)
 	(symbol
 		(lib_id "74xx:74AHCT125")
@@ -11200,7 +11207,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "823d31fd-e23d-54db-9a8c-b878c7c22bb5")
+		(uuid "c35df0ba-1209-5d84-88fc-7baaff0e2e3a")
 		(property "Reference" "U8"
 			(at 119.38 246.38 0)
 			(effects
@@ -11227,13 +11234,13 @@
 			)
 		)
 		(pin "12"
-			(uuid "6f640f50-f0e0-573b-a960-391d3e2f48ba")
+			(uuid "6340c0e5-a3b6-5420-b81e-24cad018751a")
 		)
 		(pin "13"
-			(uuid "ff399f40-e262-595f-b65b-6238638f1e3d")
+			(uuid "7fb56797-8878-55c3-9998-f2d45172adbd")
 		)
 		(pin "11"
-			(uuid "c35df0ba-1209-5d84-88fc-7baaff0e2e3a")
+			(uuid "ee4e1c74-0e2d-5ad9-9fd3-bdaf40adb943")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11252,7 +11259,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "6340c0e5-a3b6-5420-b81e-24cad018751a")
+		(uuid "fb53a2ac-4451-57df-9c0f-2821b3dbd27b")
 		(property "Reference" "#PWR180"
 			(at 111.76 264.16 0)
 			(effects
@@ -11281,7 +11288,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "7fb56797-8878-55c3-9998-f2d45172adbd")
+			(uuid "f22d6e4b-881f-59d3-b9a7-d2fd23b51d86")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11300,7 +11307,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "ee4e1c74-0e2d-5ad9-9fd3-bdaf40adb943")
+		(uuid "4006be26-8eb1-528c-9295-0ca5ad647ce2")
 		(property "Reference" "#PWR181"
 			(at 119.38 270.51 0)
 			(effects
@@ -11329,7 +11336,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "fb53a2ac-4451-57df-9c0f-2821b3dbd27b")
+			(uuid "53f8de01-868b-566b-aa78-908fbc7525ba")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11342,7 +11349,7 @@
 	)
 	(no_connect
 		(at 127 254)
-		(uuid "f22d6e4b-881f-59d3-b9a7-d2fd23b51d86")
+		(uuid "13f5e1e7-c169-5682-b107-c240c53f545e")
 	)
 	(symbol
 		(lib_id "74xx:74AHCT125")
@@ -11352,7 +11359,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "4006be26-8eb1-528c-9295-0ca5ad647ce2")
+		(uuid "0aac16c7-0db0-5f17-a3a5-820556f39628")
 		(property "Reference" "U8"
 			(at 173.99 252.73 0)
 			(effects
@@ -11379,10 +11386,10 @@
 			)
 		)
 		(pin "14"
-			(uuid "53f8de01-868b-566b-aa78-908fbc7525ba")
+			(uuid "8202c654-d4f2-513b-bfa4-500cf2e19149")
 		)
 		(pin "7"
-			(uuid "13f5e1e7-c169-5682-b107-c240c53f545e")
+			(uuid "d37db9e9-2c7c-5f87-94da-bd7da6fdc30a")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11401,7 +11408,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "0aac16c7-0db0-5f17-a3a5-820556f39628")
+		(uuid "8d7016e8-b69e-5605-b224-7bc589e2a768")
 		(property "Reference" "#PWR182"
 			(at 165.1 232.41 0)
 			(effects
@@ -11429,7 +11436,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8202c654-d4f2-513b-bfa4-500cf2e19149")
+			(uuid "e5fa3e7a-f2bb-532e-8dcf-879636f8f041")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11448,7 +11455,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "d37db9e9-2c7c-5f87-94da-bd7da6fdc30a")
+		(uuid "69e2630b-4aa0-500e-ba28-55c8899ef14b")
 		(property "Reference" "#PWR183"
 			(at 165.1 275.59 0)
 			(effects
@@ -11477,7 +11484,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "8d7016e8-b69e-5605-b224-7bc589e2a768")
+			(uuid "d5ef0ebd-5aa4-5e97-b8f5-66b9823ff03f")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11496,7 +11503,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "e5fa3e7a-f2bb-532e-8dcf-879636f8f041")
+		(uuid "7f29b900-260d-50b3-b50c-05816657f167")
 		(property "Reference" "C13"
 			(at 200.025 252.73 0)
 			(effects
@@ -11523,10 +11530,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "69e2630b-4aa0-500e-ba28-55c8899ef14b")
+			(uuid "744cf93f-ae09-55bd-899b-137c57964b6e")
 		)
 		(pin "2"
-			(uuid "d5ef0ebd-5aa4-5e97-b8f5-66b9823ff03f")
+			(uuid "5e6121f4-891c-596e-92f8-a0af5bf14c22")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11545,7 +11552,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "7f29b900-260d-50b3-b50c-05816657f167")
+		(uuid "d6f2c8f3-9943-53d8-b015-f1643a22ad56")
 		(property "Reference" "#PWR184"
 			(at 195.58 241.3 0)
 			(effects
@@ -11573,7 +11580,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "744cf93f-ae09-55bd-899b-137c57964b6e")
+			(uuid "767cb984-93e8-5c7b-b130-ecf07ac2b95c")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11592,7 +11599,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(dnp no)
-		(uuid "5e6121f4-891c-596e-92f8-a0af5bf14c22")
+		(uuid "cd4eb891-60b0-5873-bc9a-acee3d89f7cc")
 		(property "Reference" "#PWR185"
 			(at 195.58 266.7 0)
 			(effects
@@ -11621,7 +11628,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "d6f2c8f3-9943-53d8-b015-f1643a22ad56")
+			(uuid "8a6eb356-2605-501e-a86e-3fb0ff9590ea")
 		)
 		(instances
 			(project "nixie-clock"
@@ -11641,7 +11648,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fca08032-eb3a-5742-9857-01f0aaf6508e")
+		(uuid "45163eda-ce32-5acf-b08b-3bd4830e72a0")
 	)
 	(wire
 		(pts
@@ -11652,7 +11659,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c3a5d2e4-92c6-5107-848a-94ef722ccef7")
+		(uuid "2f7b59ea-939a-58fb-8fb3-4f5d73c9df9f")
 	)
 	(wire
 		(pts
@@ -11663,7 +11670,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f5bbeffc-b6ce-52b6-891f-ba07d256beea")
+		(uuid "67501af5-f8fa-5605-a87d-da64d1e5542e")
 	)
 	(wire
 		(pts
@@ -11674,7 +11681,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b086413d-0274-5220-87be-563631daf8b7")
+		(uuid "7340e7a1-1bb1-5432-88cc-eff27f7fb1a3")
 	)
 	(wire
 		(pts
@@ -11685,7 +11692,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2823a821-a21d-5c6d-96d3-5a400b081c79")
+		(uuid "5f09eb84-8c6c-571b-b746-40dca5815353")
 	)
 	(wire
 		(pts
@@ -11696,7 +11703,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "73da84cc-2c86-5578-9f6a-8ca3d01a9ea3")
+		(uuid "91a1836c-c5e3-553c-ad57-44dca38c5413")
 	)
 	(wire
 		(pts
@@ -11707,7 +11714,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8a07b4b7-af2c-54a9-a4af-dd602c6aa568")
+		(uuid "39befbef-9103-57ad-8387-2901bca1ba8c")
 	)
 	(wire
 		(pts
@@ -11718,7 +11725,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "fb3ef29f-93d1-5ce4-a58f-ee48a5be7d9a")
+		(uuid "abd6e1a0-bbad-5a27-ab17-5b1dcacf5fce")
 	)
 	(wire
 		(pts
@@ -11729,7 +11736,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a3ff86eb-5ab7-5ac8-a24d-913df7a5d795")
+		(uuid "da9448bd-dec9-51a5-95fc-9e53c683892d")
 	)
 	(wire
 		(pts
@@ -11740,7 +11747,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5775f029-4ff4-59cd-8894-91291da74974")
+		(uuid "b04ff08c-d338-5a73-bdea-84bd78a1c332")
 	)
 	(wire
 		(pts
@@ -11751,7 +11758,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d4585ce6-a4b3-5561-a983-3508cb202c6a")
+		(uuid "08045899-ebb0-5dae-bb89-cc6f49c507dd")
 	)
 	(wire
 		(pts
@@ -11762,7 +11769,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "92a867d3-f764-5be7-b413-1ac8db04805d")
+		(uuid "a0fb2c92-6d50-556b-89f4-9ea2b493c2e7")
 	)
 	(wire
 		(pts
@@ -11773,7 +11780,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e62b0388-e9eb-544c-a96f-2f2c3640a7f4")
+		(uuid "21dc4496-3379-508d-a561-058649bac05c")
 	)
 	(wire
 		(pts
@@ -11784,7 +11791,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "38b7eb80-562e-5822-adbf-6d4abcd93136")
+		(uuid "00246ce2-fbd2-5274-8d29-74ffabac1541")
 	)
 	(wire
 		(pts
@@ -11795,7 +11802,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "020fd783-e539-5aa2-b9b7-e047b36552c9")
+		(uuid "2de87015-3474-52d4-bd06-39ceba57f87c")
 	)
 	(wire
 		(pts
@@ -11806,7 +11813,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "82aafb4a-7eef-5f36-bdea-d1dd3ea9f541")
+		(uuid "9ede9da5-af11-5a1d-be17-9cefc0e32627")
 	)
 	(wire
 		(pts
@@ -11817,7 +11824,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b2a6daeb-0972-55e8-bc54-04ef94c0fabb")
+		(uuid "1176a4de-576c-5197-af2e-340c8384414e")
 	)
 	(wire
 		(pts
@@ -11828,7 +11835,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff526289-62f4-5cf6-8c1f-5e12f42f7b96")
+		(uuid "c00c8e48-aee4-5714-8fa9-2726943ba4de")
 	)
 	(wire
 		(pts
@@ -11839,7 +11846,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bef19c6b-4833-50b1-82d1-1633f98dfb18")
+		(uuid "ebf91709-8b6f-5ee7-8a99-fb0aedccc3e0")
 	)
 	(wire
 		(pts
@@ -11850,7 +11857,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ca46dcdd-5dcc-5704-911d-40e7de709fdc")
+		(uuid "c02b7332-b8a4-5f07-9d1a-2cd3fa8fd2da")
 	)
 	(wire
 		(pts
@@ -11861,7 +11868,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e289b791-b550-5757-ac57-ad1b206a011a")
+		(uuid "ac6f5c19-88f7-56aa-8ab8-611be9d8ebc6")
 	)
 	(wire
 		(pts
@@ -11872,7 +11879,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "201a639f-dfe4-5575-bf7f-1a8a5a8ec2fe")
+		(uuid "50af6ee6-9c2c-5c82-8873-a725d6552c80")
 	)
 	(wire
 		(pts
@@ -11883,7 +11890,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4a2c88e8-7762-5858-9997-47a98ed519c3")
+		(uuid "79e46803-02b5-5475-9158-a84ed5c4078c")
 	)
 	(wire
 		(pts
@@ -11894,7 +11901,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0abd0a07-f03c-5d48-bede-29bdc4c34fa0")
+		(uuid "aa486ca3-f558-5bd5-a50b-efad4016f527")
 	)
 	(wire
 		(pts
@@ -11905,7 +11912,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57ff7b99-4ab0-50ba-81de-9f910b104bdc")
+		(uuid "41fe71a1-82f3-54ae-b9d5-d4ebbcc2aea7")
 	)
 	(wire
 		(pts
@@ -11916,7 +11923,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f2a81394-1cc6-573a-8428-4b264c07e34c")
+		(uuid "eb59eff2-ee92-5319-8542-9d85a314cd27")
 	)
 	(wire
 		(pts
@@ -11927,7 +11934,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3ef9a66c-bab0-53a8-acb2-ff10823785c0")
+		(uuid "4d4e7a5a-1e53-5469-9065-28ad8023df19")
 	)
 	(wire
 		(pts
@@ -11938,7 +11945,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "908e7079-cbf6-552a-acf4-43490884607e")
+		(uuid "dfb6e349-e7d1-5765-9174-06ba8a94c2ee")
 	)
 	(wire
 		(pts
@@ -11949,7 +11956,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "571c3896-4962-589c-ae56-8eb8223d72e3")
+		(uuid "1f2199d1-fb85-54dc-ad92-1ae288d4e574")
 	)
 	(wire
 		(pts
@@ -11960,7 +11967,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ed3de80a-ce22-5e8b-8eb8-a44711160399")
+		(uuid "e1c6130f-118a-583f-9438-67fa4f1131b7")
 	)
 	(wire
 		(pts
@@ -11971,7 +11978,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "63eb284c-9fdc-5fcf-a153-b0e4e3d871fe")
+		(uuid "926fb98b-ffbc-5e7e-91a0-a41d05e9d4fe")
 	)
 	(wire
 		(pts
@@ -11982,7 +11989,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8dd86e6b-257e-592d-a34a-93ab9050df79")
+		(uuid "f3bb6eb7-5418-5c99-abf0-9d5253a57faf")
 	)
 	(wire
 		(pts
@@ -11993,7 +12000,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "069a07fc-8d4c-519c-80da-bcde3a90b78f")
+		(uuid "a3d010e5-498d-584d-bd4e-ea3336562a86")
 	)
 	(wire
 		(pts
@@ -12004,7 +12011,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "de097c2c-93da-5b97-8156-3f5e99ec50b2")
+		(uuid "0c52ebc4-3a1b-599b-90e5-92a91271c789")
 	)
 	(wire
 		(pts
@@ -12015,7 +12022,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a497cb2d-a113-56a1-b01c-353c12355d28")
+		(uuid "cb81e306-7441-5041-a56f-ccaa469c7f20")
 	)
 	(wire
 		(pts
@@ -12026,7 +12033,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cd605238-b34c-5048-988e-d631fc1bde19")
+		(uuid "02f6d48e-93e4-5123-903f-bade640e24c6")
 	)
 	(wire
 		(pts
@@ -12037,7 +12044,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "972c4ac7-0cdd-5c93-9b13-b7f0c925867a")
+		(uuid "88fccd17-7118-504f-830e-76534be7dcb9")
 	)
 	(wire
 		(pts
@@ -12048,7 +12055,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "10914b90-acb7-573c-ab20-e5c5c9526023")
+		(uuid "413bf94c-c986-54bb-99c8-67432ffbfd2a")
 	)
 	(wire
 		(pts
@@ -12059,7 +12066,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0d843652-893c-51b4-ba25-1b967bafd4e9")
+		(uuid "1cd43b62-ec46-5af5-8985-ebc63ea49980")
 	)
 	(wire
 		(pts
@@ -12070,7 +12077,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1284276b-775f-5975-bec7-5b854b1aed80")
+		(uuid "67f246d6-b8a5-5775-8258-c290195f1df1")
 	)
 	(wire
 		(pts
@@ -12081,7 +12088,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "eb43145e-4f0c-52f8-836c-a9ec12a9119f")
+		(uuid "c71935b8-860c-5f70-8e1b-548cc4b03e04")
 	)
 	(wire
 		(pts
@@ -12092,7 +12099,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "466ab141-795b-50fc-9ce7-9afb5f1e98e1")
+		(uuid "7e17dcf6-7b48-5157-972c-d212d300847b")
 	)
 	(wire
 		(pts
@@ -12103,7 +12110,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e418b1f6-5cec-5ae9-b534-74ffa1123b48")
+		(uuid "6b3d21c0-e213-53f6-9aee-510ac5caa5a6")
 	)
 	(wire
 		(pts
@@ -12114,7 +12121,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6aa4d0f7-4923-51ab-b979-970f9eb7c86c")
+		(uuid "f058d8b7-ac1c-5566-9efe-72918fdbb84e")
 	)
 	(wire
 		(pts
@@ -12125,7 +12132,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b0775095-5aef-5dab-bbe2-826f328850e8")
+		(uuid "64402bb7-4146-59ec-9a10-4c0103d8cfef")
 	)
 	(wire
 		(pts
@@ -12136,7 +12143,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7aaea370-06d6-5129-8321-257fd0fdbbfa")
+		(uuid "e34c35c5-728f-566d-a9ec-4b58f269d54f")
 	)
 	(wire
 		(pts
@@ -12147,7 +12154,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "85b2515d-38ed-5b36-93ce-e369be28a313")
+		(uuid "92d84a44-cad2-5546-b4d0-b1ff82048e46")
 	)
 	(wire
 		(pts
@@ -12158,7 +12165,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0dd28a83-0ed8-5e2c-8a09-0271b84b3e29")
+		(uuid "3339d7fc-fb91-584d-9042-b034663b2667")
 	)
 	(wire
 		(pts
@@ -12169,7 +12176,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bc09dd2e-6172-538e-8b60-74a8675be2d0")
+		(uuid "109ef214-2601-59a3-8e55-cb766fc1ad02")
 	)
 	(wire
 		(pts
@@ -12180,7 +12187,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "355af8b1-37f6-5f8c-8afe-ee83d758e0ab")
+		(uuid "3efb7a9d-c5f6-5dbe-a31a-7bcc92ebb2df")
 	)
 	(wire
 		(pts
@@ -12191,7 +12198,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "041fc003-9cfd-5bcf-a1ad-db62859afe72")
+		(uuid "ad4969ba-dd1f-5be6-87c9-2ba443aea112")
 	)
 	(wire
 		(pts
@@ -12202,7 +12209,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1d86cd2d-2d61-5256-9595-e134592a29d0")
+		(uuid "9b56f156-a2eb-5b0c-b18c-a42e74ef6098")
 	)
 	(wire
 		(pts
@@ -12213,7 +12220,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "58537110-bc6e-5593-90d5-72060936eefe")
+		(uuid "22c379c6-00ec-5f1a-8c73-fbf9b9c4c3e1")
 	)
 	(wire
 		(pts
@@ -12224,7 +12231,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5759fa25-bbeb-5ff0-bb20-25b78b05f2cc")
+		(uuid "ce81ae29-2312-5861-a2ad-388536da4ffd")
 	)
 	(wire
 		(pts
@@ -12235,7 +12242,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0baa5a0f-60bb-52c7-8743-a4a1fa8b2113")
+		(uuid "2d30ed44-0444-5fff-a8fc-95f2ba3f2547")
 	)
 	(wire
 		(pts
@@ -12246,7 +12253,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "53e19537-84a3-5f79-9691-7544b9670c11")
+		(uuid "aa54456f-441b-53d1-b68b-360e19b109e3")
 	)
 	(wire
 		(pts
@@ -12257,7 +12264,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0dcfcadd-136b-5a9d-bb1c-d44ee4bce9d2")
+		(uuid "a5a982f5-fd6d-5c9b-9487-341eb0d0f1a6")
 	)
 	(wire
 		(pts
@@ -12268,7 +12275,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "43224b7c-ca1a-5d21-85c1-8edc37a9ba12")
+		(uuid "ea8983b4-d5e2-533e-9145-857eb002c0a1")
 	)
 	(wire
 		(pts
@@ -12279,7 +12286,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b4d31cbd-5cc9-5ab0-8f3e-3563303b5f15")
+		(uuid "f9e38846-6432-5b31-8f48-a55bf989799d")
 	)
 	(wire
 		(pts
@@ -12290,7 +12297,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "33e41e31-d8eb-50ba-a0d8-d7ab8d55109f")
+		(uuid "01a34c67-133d-5488-aca7-3ca555f83fe9")
 	)
 	(wire
 		(pts
@@ -12301,7 +12308,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6fa78be1-3aad-5a01-8b4a-37639adc6637")
+		(uuid "7d68b170-3b75-5c65-9cd0-279bb2e746b9")
 	)
 	(wire
 		(pts
@@ -12312,7 +12319,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ed2ca77b-32e2-5e9c-bfdd-e15bbee00f2a")
+		(uuid "b770dee1-863f-517d-af28-82d4a075af48")
 	)
 	(wire
 		(pts
@@ -12323,7 +12330,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f0bcba26-a41d-56aa-9f71-b14339d48465")
+		(uuid "b40e3bab-6853-566b-a82b-5be91b91c86b")
 	)
 	(wire
 		(pts
@@ -12334,7 +12341,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "eea412bb-6dcd-54b0-b572-c7a20142b60c")
+		(uuid "010f4579-5771-54af-9f1a-746ed9845253")
 	)
 	(wire
 		(pts
@@ -12345,7 +12352,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5fc0e2ca-565b-5034-8b9f-bb07c6afd230")
+		(uuid "6d4e2021-7795-5f05-bf6b-e624a4e66722")
 	)
 	(wire
 		(pts
@@ -12356,7 +12363,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "94ff1d55-da29-52dc-a02d-20f63616dca2")
+		(uuid "3b6a8774-4be4-566d-948f-968804c249f7")
 	)
 	(wire
 		(pts
@@ -12367,7 +12374,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b35a072c-9b23-54c0-a401-9f2893ddfacc")
+		(uuid "c6efcf35-69c0-51cb-bc6c-465b64138ae4")
 	)
 	(wire
 		(pts
@@ -12378,7 +12385,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ca131cf9-cb2b-5cec-9792-c4d7251787de")
+		(uuid "19c5a263-42cc-5eaf-a9cc-10a983f83948")
 	)
 	(wire
 		(pts
@@ -12389,7 +12396,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e5b5db4f-7982-5364-95e4-aca22d244355")
+		(uuid "3c6b16aa-aa60-51d4-9291-1eb5c898a4ab")
 	)
 	(wire
 		(pts
@@ -12400,7 +12407,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "14055d78-20d7-526b-a7c3-e08444db3df2")
+		(uuid "a226619e-1458-517c-becc-9846a712fc28")
 	)
 	(wire
 		(pts
@@ -12411,7 +12418,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "eb89d48e-b871-5189-bc79-70dedafc122c")
+		(uuid "391f3476-3564-549e-aed9-563900032d3c")
 	)
 	(wire
 		(pts
@@ -12422,7 +12429,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "deeb5f4a-a77a-507e-aeea-d504b2bb75a2")
+		(uuid "0d9929b3-03b6-552e-8818-344270b59f77")
 	)
 	(wire
 		(pts
@@ -12433,7 +12440,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a6ff041d-62c9-5e09-bbde-7d049addcaed")
+		(uuid "e3bd39a3-dfca-5f90-9e68-6248e0b20c22")
 	)
 	(wire
 		(pts
@@ -12444,7 +12451,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dae8e214-83bf-5437-947f-5ee88e9a6463")
+		(uuid "f55ac898-014e-523a-b9c7-777bd5f01f09")
 	)
 	(wire
 		(pts
@@ -12455,7 +12462,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "53304ec5-69ec-5c16-ba07-5fbf2a8e251d")
+		(uuid "1bb9c83e-6145-5782-b520-955fe3b45290")
 	)
 	(wire
 		(pts
@@ -12466,7 +12473,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a95bc32b-c00c-52d8-92b8-4e19a6bca27c")
+		(uuid "5ea97aa5-7a31-54c9-9def-ab86d731bc54")
 	)
 	(wire
 		(pts
@@ -12477,7 +12484,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bc9f3394-1af2-5f4f-b203-d63684591a56")
+		(uuid "a59f0bf9-2597-5a03-8f66-21c6e706e822")
 	)
 	(wire
 		(pts
@@ -12488,7 +12495,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8bf65460-af58-55ce-9769-d40dfe6fcfd9")
+		(uuid "f6dcb0f4-76e5-52a8-b81b-574f1e7e3e63")
 	)
 	(wire
 		(pts
@@ -12499,7 +12506,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f7e62077-4824-5bf8-aa9f-400ed9c6b8c2")
+		(uuid "ec677f72-e0f3-52d8-8a94-60389ef94813")
 	)
 	(wire
 		(pts
@@ -12510,7 +12517,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "76317ec7-b4c1-50e1-bae2-225224546b62")
+		(uuid "1776b685-3e43-514b-bd5c-06c1c686a73e")
 	)
 	(wire
 		(pts
@@ -12521,7 +12528,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a9889738-1e0c-531a-ac2b-3cc51cedff79")
+		(uuid "3e4fc011-62bd-5f24-8867-acbff17dfe2f")
 	)
 	(wire
 		(pts
@@ -12532,7 +12539,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "767a31c1-1d1e-51a2-b645-655c8dd5dc11")
+		(uuid "5453076a-7276-5772-af4f-35eaf0e0173c")
 	)
 	(wire
 		(pts
@@ -12543,7 +12550,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "921abf1b-c50f-54a7-847b-551353a8fbbc")
+		(uuid "92e6585a-7919-5a92-9bb2-aa0a54f0fdc2")
 	)
 	(wire
 		(pts
@@ -12554,7 +12561,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cb9a02e8-e450-5b7d-b85a-e69e5cf49cbc")
+		(uuid "cda49f75-b7d8-526b-a282-ad8042b3cbf2")
 	)
 	(wire
 		(pts
@@ -12565,7 +12572,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dce57b5e-c7b0-5f12-a67d-3eaa1ed238f2")
+		(uuid "5e5a23a0-504b-5b31-b109-1046fade12f2")
 	)
 	(wire
 		(pts
@@ -12576,7 +12583,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d9bb967-9072-5086-a257-d7708116b10f")
+		(uuid "801c41d2-bfb5-5abc-ad72-11e6c570577a")
 	)
 	(wire
 		(pts
@@ -12587,7 +12594,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "10b973bf-50e4-5417-905f-eb3a32adeeb7")
+		(uuid "c8481a9c-6a60-556c-a363-da55dfaaf129")
 	)
 	(wire
 		(pts
@@ -12598,7 +12605,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1f75a30f-f916-5e5c-bac7-19508f84bfb7")
+		(uuid "6766263f-b6c1-5d5e-b669-a72eba928d3b")
 	)
 	(wire
 		(pts
@@ -12609,7 +12616,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0d91093f-90d5-5903-83ba-f98786dd343e")
+		(uuid "5c5c91e1-61a4-55c5-8685-39b1e4f8c6b0")
 	)
 	(wire
 		(pts
@@ -12620,7 +12627,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7054e375-bd88-5fd9-a2e8-a3f811a3d18d")
+		(uuid "b8571d0e-6514-5e75-bf74-03a52a0ad40c")
 	)
 	(wire
 		(pts
@@ -12631,7 +12638,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e065c54b-1504-5665-8340-fa50f6bdee7b")
+		(uuid "a0b31892-c5a5-5e00-8756-f9cd0d8e2ab3")
 	)
 	(wire
 		(pts
@@ -12642,7 +12649,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "dd1114e9-4090-5927-9d78-ced3d8b3ae5e")
+		(uuid "61c680c8-2da1-5d50-85b0-0fa63593a639")
 	)
 	(wire
 		(pts
@@ -12653,7 +12660,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "98d62e6f-9214-504f-ba44-3181fda213d1")
+		(uuid "b937a245-45de-5e09-8110-3085cf6b319c")
 	)
 	(wire
 		(pts
@@ -12664,7 +12671,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "038ebae2-1795-5a6d-a198-673acc05541f")
+		(uuid "0870088d-4d3c-577d-a4ce-0c4d4be4a4fc")
 	)
 	(wire
 		(pts
@@ -12675,7 +12682,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a9720546-0a3b-58c6-9e29-e564d0394b7f")
+		(uuid "e09b5ba1-5da3-59a8-a85b-94cd18cf1c70")
 	)
 	(wire
 		(pts
@@ -12686,7 +12693,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f85b67b-bad0-5693-a798-176f794e94bf")
+		(uuid "5174b118-2777-5911-8781-b3590efb83fd")
 	)
 	(wire
 		(pts
@@ -12697,7 +12704,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff28af14-85c5-5904-a02b-96d68bf2b92f")
+		(uuid "17fa358d-3fac-57b6-aab2-0fc32f5fc9de")
 	)
 	(wire
 		(pts
@@ -12708,7 +12715,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "850a09b9-0a1e-57cb-a657-32c07f8f89dc")
+		(uuid "67ccdae5-09c1-532d-959f-4ff4708f9de0")
 	)
 	(wire
 		(pts
@@ -12719,7 +12726,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "25ad572b-6a58-504d-b415-73fde7de2a2b")
+		(uuid "8fd5af2f-7687-52df-bd42-ca514e29a9aa")
 	)
 	(wire
 		(pts
@@ -12730,7 +12737,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bd5752e1-0ca4-5fc6-8f89-44173e6191a9")
+		(uuid "af6cb8f2-fbdd-5467-8aac-0846e031df3d")
 	)
 	(wire
 		(pts
@@ -12741,7 +12748,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9e3b1293-3359-5a4d-ace3-0d6639484a79")
+		(uuid "1720f781-55b5-5efb-91a2-20fa05bcbfe4")
 	)
 	(wire
 		(pts
@@ -12752,7 +12759,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b88fbdbd-ef07-5ab7-84b7-3e85ef5681e8")
+		(uuid "eee552e1-d3ea-5c54-a0ae-33302e148e94")
 	)
 	(wire
 		(pts
@@ -12763,7 +12770,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "78715699-da62-5353-84a8-085ba97ee6e4")
+		(uuid "3f6d2f2e-b771-5c39-b7b8-b00be112d193")
 	)
 	(wire
 		(pts
@@ -12774,7 +12781,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1e45bb46-8972-5a47-90c1-707f05023cfd")
+		(uuid "ca344888-aa90-5d77-b09d-ec1babe7ce89")
 	)
 	(wire
 		(pts
@@ -12785,7 +12792,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "87debf5d-7523-5080-8ff4-6769feeff103")
+		(uuid "c2fcecf5-4ccb-5997-b151-7c2cbe52b562")
 	)
 	(wire
 		(pts
@@ -12796,7 +12803,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6dcbad7e-c4fd-5a0c-9a88-1971b02a7b20")
+		(uuid "c97b28fc-3461-5d3c-9478-1d3ede30eac5")
 	)
 	(wire
 		(pts
@@ -12807,7 +12814,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "422d1db7-0f14-57f1-ae03-de640929195d")
+		(uuid "5bfe9e86-1c9b-5a91-bf88-e58fe334b78c")
 	)
 	(wire
 		(pts
@@ -12818,7 +12825,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "252d82aa-a3af-52e2-958e-c8c65e40cf14")
+		(uuid "cdc1eeef-2098-59d4-beb0-87c8c2201224")
 	)
 	(wire
 		(pts
@@ -12829,7 +12836,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1d327b2c-13ac-54b0-a9f3-2d72fd7dd7fb")
+		(uuid "683ffbb1-c8b5-5981-8b99-ef5632350876")
 	)
 	(wire
 		(pts
@@ -12840,7 +12847,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e1be9c43-4bd1-5413-bd6f-2f2e8f43131f")
+		(uuid "4393b453-162d-5eba-a306-ff1971b68527")
 	)
 	(wire
 		(pts
@@ -12851,7 +12858,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0865adfa-a6a0-5ef2-9d4f-c95f2d40cff3")
+		(uuid "2d15d8c7-7944-5a2d-947a-1fda6d4252c3")
 	)
 	(wire
 		(pts
@@ -12862,7 +12869,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e4a594fc-5cbe-5f20-ae91-82c83d248ee5")
+		(uuid "baa9dab6-efa1-5eea-8fd7-61597be05e64")
 	)
 	(wire
 		(pts
@@ -12873,7 +12880,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9f3da6ae-2bd1-5a74-92af-3dd1be8b42f7")
+		(uuid "66c9c530-5b0b-5adc-ad79-3466c023eb6c")
 	)
 	(wire
 		(pts
@@ -12884,7 +12891,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "891624a5-c5e7-57f0-b990-e032b09167fb")
+		(uuid "37c0514e-d7b6-5ed4-b98f-8b28b43156a6")
 	)
 	(wire
 		(pts
@@ -12895,7 +12902,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1e559730-9052-51b3-9a3b-3156af14fde9")
+		(uuid "cd51b5ff-6b46-5cd3-8e0b-d6bd15c415b9")
 	)
 	(wire
 		(pts
@@ -12906,7 +12913,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "67f98118-9b72-53f8-a325-444c162609e8")
+		(uuid "060e0d17-d717-503c-8cd1-c3f233093dfb")
 	)
 	(wire
 		(pts
@@ -12917,7 +12924,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "34a6004d-8228-58b1-95d9-5389a7c736a5")
+		(uuid "16b13538-bd28-5c56-89d0-60dbec8b4e9b")
 	)
 	(wire
 		(pts
@@ -12928,7 +12935,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "42b40322-2775-512e-9f04-196749bd43da")
+		(uuid "686760b9-811a-52ae-adcd-907e1af58220")
 	)
 	(wire
 		(pts
@@ -12939,7 +12946,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7e85c473-ed6f-5f0d-b584-b204293ad3a4")
+		(uuid "e8796619-b29e-5457-9e8d-cc7149375f8a")
 	)
 	(wire
 		(pts
@@ -12950,7 +12957,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ac9d5937-0c15-525e-ac0e-8c3fb23e5b7d")
+		(uuid "5cab3368-7cec-5e80-be0c-264b7aaef1f3")
 	)
 	(wire
 		(pts
@@ -12961,7 +12968,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "879b9ad6-514e-5021-881b-9c267b4dfeb9")
+		(uuid "570bfad0-4c99-58ac-b7ce-bd91247117bb")
 	)
 	(wire
 		(pts
@@ -12972,7 +12979,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "46ced98a-dd46-5aab-b60a-3491491a447c")
+		(uuid "093061ff-45ea-501b-9676-c6fa53fb55ec")
 	)
 	(wire
 		(pts
@@ -12983,7 +12990,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "baf106e3-7e60-538f-b0bd-a4c526b73bd4")
+		(uuid "34641c6e-abe3-5950-8ea2-a7e0ce6f9735")
 	)
 	(wire
 		(pts
@@ -12994,7 +13001,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ba2d795f-1a67-574d-908b-7fa985ce08ed")
+		(uuid "1732ec61-47b5-53e0-8be3-263a448ce7c6")
 	)
 	(wire
 		(pts
@@ -13005,7 +13012,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c8f79ecf-c0f2-5fc7-b6ed-453f64a5d649")
+		(uuid "a9916203-4e79-5db7-8660-16e3d098aeb2")
 	)
 	(wire
 		(pts
@@ -13016,7 +13023,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "80831024-4e57-54d8-bc86-4b62bab9c0a6")
+		(uuid "5501db55-b878-5efe-a8c3-4318a39c67dd")
 	)
 	(wire
 		(pts
@@ -13027,7 +13034,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "428824d4-1386-5e78-bc27-e7ac65d6a894")
+		(uuid "218db777-3a53-5ab6-8f49-a5722166f755")
 	)
 	(wire
 		(pts
@@ -13038,7 +13045,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "43458c06-f56c-57d8-b5d7-e1f4bd6886b1")
+		(uuid "559dfb48-49a1-51c8-bd46-458800bed44c")
 	)
 	(wire
 		(pts
@@ -13049,7 +13056,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "40f1bb67-34e3-5c19-b39c-6e64c1803a69")
+		(uuid "9e8da426-9935-5385-a237-0cd525294309")
 	)
 	(wire
 		(pts
@@ -13060,7 +13067,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "862723f3-b979-5c33-a6a4-d278842b32c3")
+		(uuid "59646727-b298-54dc-8180-82a7d6350ffc")
 	)
 	(wire
 		(pts
@@ -13071,7 +13078,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4f6f0bc6-8dd9-5e89-996c-897febdf2c90")
+		(uuid "2b954063-0db2-5df3-950d-cc9f716902ab")
 	)
 	(wire
 		(pts
@@ -13082,7 +13089,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3ec45dfe-cc40-5acd-a4ee-4c042309b7ad")
+		(uuid "9d242301-6df3-5ef4-a229-e7f6fe391c8c")
 	)
 	(wire
 		(pts
@@ -13093,7 +13100,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7c788410-eb47-54e3-b626-37308726605e")
+		(uuid "1faa7689-58a7-58ec-8694-4f3710646821")
 	)
 	(wire
 		(pts
@@ -13104,7 +13111,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "faf025ab-f944-5524-a634-f211f6c349f4")
+		(uuid "9aaba61e-a48b-52fd-b529-16852a8676ae")
 	)
 	(wire
 		(pts
@@ -13115,7 +13122,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "7f65a61f-cde2-5514-93ad-f0e0af4542f3")
+		(uuid "753155ae-3bff-51e7-a1a5-530ca027d01f")
 	)
 	(wire
 		(pts
@@ -13126,7 +13133,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "501e8d1f-2f13-5b64-8371-f226635cadc0")
+		(uuid "582eda3e-0464-56a0-a34c-f6a2dbe9d5e4")
 	)
 	(wire
 		(pts
@@ -13137,7 +13144,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "432aa77d-1e6e-591a-92c8-9d060619e3b3")
+		(uuid "2539db1a-c034-5679-b51e-860170e8aa77")
 	)
 	(wire
 		(pts
@@ -13148,7 +13155,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "988f0c2d-e93a-5997-a75a-33ba245cb48e")
+		(uuid "a16955cb-0038-5473-bd75-72e482b793ff")
 	)
 	(wire
 		(pts
@@ -13159,7 +13166,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "800cb6cd-01b1-50b0-9d5f-cd62ed943e28")
+		(uuid "4de4ad48-a058-5644-951c-50ed67dbb91a")
 	)
 	(wire
 		(pts
@@ -13170,7 +13177,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f6159812-7594-5e4d-b339-6e11764799df")
+		(uuid "201f362c-c62e-5aa0-9d9d-c1b03521ba76")
 	)
 	(wire
 		(pts
@@ -13181,7 +13188,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6371c8a7-a0c8-5b3b-b42f-23471a7cb7a1")
+		(uuid "6d7c2dfc-bee0-5f92-ac7c-d97f1e868c50")
 	)
 	(wire
 		(pts
@@ -13192,7 +13199,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "114dd54a-5f6e-55ec-b8bb-f2e450ad2fa7")
+		(uuid "4ba0ecf3-132a-5cfa-bc6d-9772f7577be6")
 	)
 	(wire
 		(pts
@@ -13203,7 +13210,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "966d7512-dce3-52b7-aba0-27463059d813")
+		(uuid "7b7751c6-bbba-534a-bb91-972d88ddabd0")
 	)
 	(wire
 		(pts
@@ -13214,7 +13221,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "63099be5-2daf-5453-8876-2115b5842569")
+		(uuid "ebb6beb2-01e0-5001-bc5b-b1decd9192b2")
 	)
 	(wire
 		(pts
@@ -13225,7 +13232,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "563073b8-4616-52d6-aa3c-d975c25d7f40")
+		(uuid "dfc60983-6672-5c04-ae0a-84f14a200357")
 	)
 	(wire
 		(pts
@@ -13236,7 +13243,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4098d4f3-0c1e-52cd-876e-ab8172f9f315")
+		(uuid "deece8d4-d8b6-5ee3-9439-1e15829c66e3")
 	)
 	(wire
 		(pts
@@ -13247,7 +13254,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "955393a3-5454-51cc-ac49-34bcfc517ecd")
+		(uuid "9db58091-e41e-5146-a3a7-05dfa210c7d5")
 	)
 	(wire
 		(pts
@@ -13258,7 +13265,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f1af27a9-6d60-5c99-90dd-39e79dfe12cb")
+		(uuid "2f2bdc54-e966-5566-aec6-6e6ac01bd973")
 	)
 	(wire
 		(pts
@@ -13269,7 +13276,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57517425-e005-5b3b-a1a4-f17f567ecbac")
+		(uuid "149c3757-e52e-506f-9aa8-f8df99513f37")
 	)
 	(wire
 		(pts
@@ -13280,7 +13287,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e1f73dda-c24e-5b2d-8052-fb7890ad8a3f")
+		(uuid "0cf57df7-077a-52e8-a759-0aee32172b4a")
 	)
 	(wire
 		(pts
@@ -13291,7 +13298,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a43a03d6-0deb-5b07-b989-67cc0be60841")
+		(uuid "ae38f82a-c347-536e-844f-f12112835043")
 	)
 	(wire
 		(pts
@@ -13302,7 +13309,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d88d9b4-3dbc-50ed-ad8a-51fc83d44e00")
+		(uuid "53896d7c-5ce7-5b28-88af-66cc500be0b7")
 	)
 	(wire
 		(pts
@@ -13313,7 +13320,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "44f73976-bf1c-55bf-8cbf-cc6dcb2a4270")
+		(uuid "0a9a4c8a-fc16-57ec-b875-d7630a3213c2")
 	)
 	(wire
 		(pts
@@ -13324,7 +13331,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9fafef88-35fe-5069-aff7-0c27b9aefc0e")
+		(uuid "d6888614-f439-5eca-bb77-496526b0af0b")
 	)
 	(wire
 		(pts
@@ -13335,7 +13342,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9419ed6c-8db5-5830-af40-11d72a2122fb")
+		(uuid "21a23358-f9df-5a84-a2f9-bcb28816bf4f")
 	)
 	(wire
 		(pts
@@ -13346,7 +13353,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8bb601f7-5364-53f1-9084-3c1f3cee9845")
+		(uuid "573eb249-a2fb-550a-a691-990f854cbe1e")
 	)
 	(wire
 		(pts
@@ -13357,7 +13364,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "983ec0f2-f9f3-56fb-9582-1533736a9b1d")
+		(uuid "1628b25f-3802-5ece-aedb-683e01aaf0f3")
 	)
 	(wire
 		(pts
@@ -13368,7 +13375,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "747cffa7-e258-5159-808e-35f90c9f825e")
+		(uuid "38469001-2b6c-5af1-b64c-88473386f1bf")
 	)
 	(wire
 		(pts
@@ -13379,7 +13386,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "458a2c1a-cc26-51f3-909d-aadcb9d8f9c6")
+		(uuid "9dcf9b09-a6eb-5b0c-9ed5-23f4d8614960")
 	)
 	(wire
 		(pts
@@ -13390,7 +13397,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5008a61e-20be-5a75-9c1d-ef457b21f73c")
+		(uuid "d84dce7d-1faa-55c9-9ed2-e708547632c6")
 	)
 	(wire
 		(pts
@@ -13401,7 +13408,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "162cc67c-0c3b-5440-812d-c2d875ff20a2")
+		(uuid "da16305a-242e-501d-a688-a1d0843d12be")
 	)
 	(wire
 		(pts
@@ -13412,7 +13419,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6848ff83-87dc-5ef8-9b91-ef9a21c7bffc")
+		(uuid "635c8e7d-03d2-5d70-bdaf-935086a4e84c")
 	)
 	(wire
 		(pts
@@ -13423,7 +13430,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0101de41-1783-5b50-9cc6-adb93aaca2c8")
+		(uuid "9244f36d-373d-533f-ad70-5984dddf51c7")
 	)
 	(wire
 		(pts
@@ -13434,7 +13441,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8115e7a0-2884-5133-9c07-21ae37281ce3")
+		(uuid "0f2cbf66-13b5-5503-afae-88728db307dc")
 	)
 	(wire
 		(pts
@@ -13445,7 +13452,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "df71d71f-aff8-5dad-861b-984c0d9e3c72")
+		(uuid "d32c5583-035d-5e27-8608-39056d4f629d")
 	)
 	(wire
 		(pts
@@ -13456,7 +13463,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8591f9a3-e58a-5891-a1fb-f85ebc81dce6")
+		(uuid "2d126170-3b8e-55e4-9a83-2e6a0cb57eb2")
 	)
 	(wire
 		(pts
@@ -13467,7 +13474,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5fa1ab0f-44cc-527f-bbc8-735fee54497d")
+		(uuid "38637904-68fe-5384-8c74-875ac4ec07ff")
 	)
 	(wire
 		(pts
@@ -13478,7 +13485,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "50e1fb79-fd15-53de-ae19-fe5b8e5c4813")
+		(uuid "d1c12e9f-14ff-5d06-b3f7-be0e49413215")
 	)
 	(wire
 		(pts
@@ -13489,7 +13496,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e61446e0-dd88-51b8-8ea0-18fb23650ac3")
+		(uuid "c36e0b93-88e4-58f8-97c6-7a252e429a1f")
 	)
 	(wire
 		(pts
@@ -13500,7 +13507,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "eaf7c4ee-cfb2-5c8e-bdb7-c67b7f4cc94f")
+		(uuid "d28f0678-90c2-5cc0-85cc-f71fd7e5c8e5")
 	)
 	(wire
 		(pts
@@ -13511,7 +13518,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e0cbd6b2-4e31-5d44-90af-cd35d6ef3076")
+		(uuid "6d126521-6799-5331-9257-a3280277bca0")
 	)
 	(wire
 		(pts
@@ -13522,7 +13529,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "776b06fc-62f0-5f10-8118-8934e4cff78b")
+		(uuid "a5a0750a-cacd-5a37-8cc7-cfc262642d59")
 	)
 	(wire
 		(pts
@@ -13533,7 +13540,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "51125321-5703-5479-b491-3ffaec41adbd")
+		(uuid "b17caaf9-b2e2-5827-ae3e-9c72f354d640")
 	)
 	(wire
 		(pts
@@ -13544,7 +13551,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "adf2facd-066f-52cf-820b-6e2f96b9d90f")
+		(uuid "07e89275-ce07-5df9-8bdb-c51dc503fe56")
 	)
 	(wire
 		(pts
@@ -13555,7 +13562,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b165966d-e85e-5c8b-8053-6ca4282554e9")
+		(uuid "82dbb322-9836-57d1-9806-0174aa8cd3dc")
 	)
 	(wire
 		(pts
@@ -13566,7 +13573,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c91805ff-28e8-5277-9fd3-da9b6bf5cd16")
+		(uuid "e80d3c9e-7f59-5a5e-a644-7585da80b410")
 	)
 	(wire
 		(pts
@@ -13577,7 +13584,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "98a72646-124e-5725-b5c1-29f83f03f231")
+		(uuid "7d848bf8-3370-5fec-8de6-0fc877e2514e")
 	)
 	(wire
 		(pts
@@ -13588,7 +13595,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bd7ac8e5-1593-5971-9927-2b50118b12e1")
+		(uuid "75fc53ea-906e-5539-8283-f73fbb20bcad")
 	)
 	(wire
 		(pts
@@ -13599,7 +13606,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "53ad4a4d-f677-5b3c-a365-174906fbfc33")
+		(uuid "dd91ab41-9021-54de-bb15-a35977ac978f")
 	)
 	(wire
 		(pts
@@ -13610,7 +13617,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bb7eb2e8-e918-5df3-a7c6-0678ff8a6fec")
+		(uuid "b0effa19-0b43-5362-97c3-c2c57e64af2e")
 	)
 	(wire
 		(pts
@@ -13621,7 +13628,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f48fb57-4f9d-51dd-abaa-b1a2082e4fdf")
+		(uuid "e7aa6501-30ff-5100-87b7-a2e79a5b3ff0")
 	)
 	(wire
 		(pts
@@ -13632,7 +13639,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a56617b1-e94a-5652-ab58-bcd25f551b54")
+		(uuid "e46f4d82-a420-5005-ae74-4c1b7ccab16f")
 	)
 	(wire
 		(pts
@@ -13643,7 +13650,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cff35237-44e4-5271-809a-6d9d9b4a8493")
+		(uuid "95ab5720-cb71-5691-b380-8635c9ff7eb4")
 	)
 	(wire
 		(pts
@@ -13654,7 +13661,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c3f839c2-c477-53c5-bac3-56377cf89762")
+		(uuid "aa08ec1a-3931-5587-8d0b-194ae4ffedf6")
 	)
 	(wire
 		(pts
@@ -13665,7 +13672,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c02f61d4-bdd5-5c24-97a2-58415b68978c")
+		(uuid "830d25d4-bd91-5760-ac1c-cda59f966e00")
 	)
 	(wire
 		(pts
@@ -13676,7 +13683,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "31aa42a2-b2e5-5c30-b0e2-c2e9334dd2a4")
+		(uuid "33cb7e03-17ff-5d45-9f03-9e6b9de288cc")
 	)
 	(wire
 		(pts
@@ -13687,7 +13694,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "34bcc7db-4bfe-5960-aac0-045e6778f7d2")
+		(uuid "38237648-aa14-5c97-b8a0-80add1e6c7bc")
 	)
 	(wire
 		(pts
@@ -13698,7 +13705,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "43be4cab-2502-55a2-986a-e556f1d7d485")
+		(uuid "da5a617e-9011-5ef1-b852-d222677bac7d")
 	)
 	(wire
 		(pts
@@ -13709,7 +13716,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e68d6f42-e4d7-5400-9c6f-dc683e00c878")
+		(uuid "ac5d5adf-54d7-516a-a5ab-517436d3442c")
 	)
 	(wire
 		(pts
@@ -13720,7 +13727,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f190aaab-7965-5d89-8f90-01674fdfa2f6")
+		(uuid "b3b213b1-e05c-5fde-b860-9ee01d5f49b4")
 	)
 	(wire
 		(pts
@@ -13731,7 +13738,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "11f7b341-6616-5232-af9e-d4b92163752d")
+		(uuid "669f73d5-f14d-57de-9fdd-5b2a51b74f5b")
 	)
 	(wire
 		(pts
@@ -13742,7 +13749,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "51a94867-bcec-5367-83ee-c965bbb5d64c")
+		(uuid "cd576972-7152-5510-bead-73a93304bede")
 	)
 	(wire
 		(pts
@@ -13753,7 +13760,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8a578dbc-274e-5558-b9bc-616e177844b6")
+		(uuid "f593b794-ae7c-5870-b733-45738f32886b")
 	)
 	(wire
 		(pts
@@ -13764,7 +13771,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f9e14df7-eba1-5fc5-88c6-6de149b86017")
+		(uuid "98e37bda-87e7-5700-b70f-cc283b23470f")
 	)
 	(wire
 		(pts
@@ -13775,7 +13782,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "57d7abc4-d39a-5a23-af6f-0a4189e4ef6a")
+		(uuid "87834673-9f08-5456-bad7-e3a52eb3cab1")
 	)
 	(wire
 		(pts
@@ -13786,7 +13793,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "306cbe33-c7e0-552b-8574-dc481d8892df")
+		(uuid "f9e23a99-11d4-52fd-a090-e66bb472d45e")
 	)
 	(wire
 		(pts
@@ -13797,7 +13804,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ccbce18b-00d1-5a51-ab98-9c1a8fea78c0")
+		(uuid "6921c6d1-3b04-5af9-8ac1-fd0870f5f4f4")
 	)
 	(wire
 		(pts
@@ -13808,7 +13815,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c3529d48-e930-54a9-9723-aeb66ea2bc9b")
+		(uuid "cfef20a3-f2cc-561c-808e-800b3b1e4bc5")
 	)
 	(wire
 		(pts
@@ -13819,7 +13826,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "894b6f41-5a0d-5c22-a938-d9a60ea81542")
+		(uuid "c9ec1534-68f9-5195-b548-d961c2c50ef4")
 	)
 	(wire
 		(pts
@@ -13830,7 +13837,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c87ed37e-aa75-55ac-80b6-3ead8cd426bb")
+		(uuid "93716375-56f0-5494-8b03-f0ecd16da7a4")
 	)
 	(wire
 		(pts
@@ -13841,7 +13848,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a6ac4602-1712-5873-ab29-c80d4b4efa45")
+		(uuid "0492ff1a-b436-50cc-88c2-a1c1cf8b14eb")
 	)
 	(wire
 		(pts
@@ -13852,7 +13859,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f0b4f39e-27a2-5bd8-9d61-fa7211c60417")
+		(uuid "912b69ff-34ce-5817-95a8-cce4c9877410")
 	)
 	(wire
 		(pts
@@ -13863,7 +13870,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "18666d8d-84dd-5778-821e-6227720aee7f")
+		(uuid "af027386-9932-5e5b-bb89-61ea59c11182")
 	)
 	(wire
 		(pts
@@ -13874,7 +13881,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a57aa8a5-4237-5989-a37e-439b1705fbeb")
+		(uuid "c9fbb05f-d2ba-5f43-8b40-ca7893490fef")
 	)
 	(wire
 		(pts
@@ -13885,7 +13892,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1203cc49-445b-5434-8173-63a8fc04e12c")
+		(uuid "f518d433-15fa-53d8-9b04-9e3d91b9dd56")
 	)
 	(wire
 		(pts
@@ -13896,7 +13903,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8382f4eb-8f94-508e-94e7-57ef9fd059a7")
+		(uuid "8c11c3d4-29a0-5d80-b296-f26b35219362")
 	)
 	(wire
 		(pts
@@ -13907,7 +13914,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e837ff9d-853f-5bb0-a6bc-31209db97ae5")
+		(uuid "e6ab6859-a164-5887-bb70-a2e596ec0582")
 	)
 	(wire
 		(pts
@@ -13918,7 +13925,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4c90c17d-8e70-50b8-ab5a-360f40b0b6ac")
+		(uuid "6f99fa2f-a453-5c2c-97fe-d3b6be819d47")
 	)
 	(wire
 		(pts
@@ -13929,7 +13936,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f7b9a3c9-82fe-597d-931a-94933d894158")
+		(uuid "d8e14157-12e3-5fd7-a3e0-56f449cb563a")
 	)
 	(wire
 		(pts
@@ -13940,7 +13947,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5f25e9e3-1cdd-51fa-bedf-85bb331104df")
+		(uuid "a24ab89b-6d7b-5f9f-b71c-34612697ac18")
 	)
 	(wire
 		(pts
@@ -13951,7 +13958,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c2b6faf4-d782-5255-a8f7-8daeeca89565")
+		(uuid "2483591c-ffc3-5ad2-a241-0a464ba5fa4c")
 	)
 	(wire
 		(pts
@@ -13962,7 +13969,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4fd9364d-6521-5409-bfc3-c0d1e345fc56")
+		(uuid "a8e703b9-8033-5e50-8540-8d8b7325e11f")
 	)
 	(wire
 		(pts
@@ -13973,7 +13980,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c94e8d91-e57e-5096-ab1c-869b88b862e5")
+		(uuid "6629e1b8-2fdf-5229-b16b-e7097fadbcd5")
 	)
 	(wire
 		(pts
@@ -13984,7 +13991,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5d2f90cd-1b43-5dbb-86db-53ecf48bb413")
+		(uuid "527d44f7-bfc0-583c-8f4a-c1ce517b73c9")
 	)
 	(wire
 		(pts
@@ -13995,7 +14002,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0684c741-6bf5-514e-ace5-cc2efb1a7f7b")
+		(uuid "890069a0-f5be-5393-82d1-cf63e1d1c5db")
 	)
 	(wire
 		(pts
@@ -14006,7 +14013,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b898d103-7e53-5c46-9ad4-3e929f424eea")
+		(uuid "7336c1f1-0703-5776-9467-7102865b4d27")
 	)
 	(wire
 		(pts
@@ -14017,7 +14024,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "af150ede-255b-549c-9d70-065e7c020f6c")
+		(uuid "cbdeb44e-0ef0-511f-9027-7053098850fc")
 	)
 	(wire
 		(pts
@@ -14028,7 +14035,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "51435f90-d435-554d-a88c-d72388c9ecb9")
+		(uuid "b2bede8b-ba57-5368-963f-22f5c1a829a5")
 	)
 	(wire
 		(pts
@@ -14039,7 +14046,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ef11a1e4-4cc9-5f02-929b-7dfa27ea56b4")
+		(uuid "aed545fe-31c8-523f-8393-829b889a72b0")
 	)
 	(wire
 		(pts
@@ -14050,7 +14057,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a65fae86-1583-58ed-9e0d-a3cf1bf00cd7")
+		(uuid "b3fe7192-0add-533b-886a-536d8f4cf514")
 	)
 	(wire
 		(pts
@@ -14061,7 +14068,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "421dcae6-3f20-5d56-b8a2-a7b0b5dcc1fc")
+		(uuid "b043b5e8-c125-5f30-8621-b13adf6904df")
 	)
 	(wire
 		(pts
@@ -14072,7 +14079,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8e511cb8-cbc3-55f2-b28c-3ae60243f8ed")
+		(uuid "12cba248-87a1-57e6-a396-21ac1df9aabe")
 	)
 	(wire
 		(pts
@@ -14083,7 +14090,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5f728c0d-f043-507f-90f4-79aeaa7f6b0c")
+		(uuid "27a0df3f-63fe-5222-8688-169b20e967b2")
 	)
 	(wire
 		(pts
@@ -14094,7 +14101,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "222a6561-1b9a-50bb-b891-065ea18f5dca")
+		(uuid "3f6f0704-3e9f-5a98-b5e6-7321c8f882cd")
 	)
 	(wire
 		(pts
@@ -14105,7 +14112,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2186d304-3b4b-5df2-87ff-4641af1cfe7e")
+		(uuid "6c1b19ea-fb86-5012-8904-464b63345762")
 	)
 	(wire
 		(pts
@@ -14116,7 +14123,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4d5a8096-2c8a-5fb3-a7aa-31ef7818d635")
+		(uuid "9e9cdac5-a084-515c-92c2-c55fc9fae661")
 	)
 	(wire
 		(pts
@@ -14127,7 +14134,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2db7944e-9129-5a1e-8c0c-3aa4db90c7b6")
+		(uuid "a60cd7a9-e943-5dfe-8544-b67a8cf17d9d")
 	)
 	(wire
 		(pts
@@ -14138,7 +14145,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "06025c42-43a8-5209-870f-88faa6639ee6")
+		(uuid "c375c57e-96bf-51f8-b602-cb8208da9637")
 	)
 	(wire
 		(pts
@@ -14149,7 +14156,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5191831a-24fa-5450-8800-f29b63c51773")
+		(uuid "ac5feb3c-6861-53e4-a77c-3a35bd2aa580")
 	)
 	(wire
 		(pts
@@ -14160,7 +14167,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f8579ce7-0990-5e70-9e9a-37364cd2b325")
+		(uuid "e03fb188-258d-52b1-8677-0d72e856f53d")
 	)
 	(wire
 		(pts
@@ -14171,7 +14178,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e3f192e7-666b-53dd-85ad-4b5002776210")
+		(uuid "ab66de59-8b8b-594e-8735-9ba8d52a8cee")
 	)
 	(wire
 		(pts
@@ -14182,7 +14189,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ab9edbe5-7fc4-5369-a3f4-4ce10336d18d")
+		(uuid "40c3f439-05e2-54df-8dec-036b6d756dad")
 	)
 	(wire
 		(pts
@@ -14193,7 +14200,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "69b3619f-35b8-5e65-8eff-99ba716e3fdb")
+		(uuid "6d49febc-5a35-5cc0-8173-8cb9b609be78")
 	)
 	(wire
 		(pts
@@ -14204,7 +14211,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "13b23163-ea94-5e96-a8c9-226e58dc65e8")
+		(uuid "b9cc614f-3ffe-5ff2-8e69-281458f8b928")
 	)
 	(wire
 		(pts
@@ -14215,7 +14222,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "369a8196-e59e-5dec-9f9f-b40075d972b8")
+		(uuid "b367ec69-2e0b-58e1-b50a-ba1c1ffc51f0")
 	)
 	(wire
 		(pts
@@ -14226,7 +14233,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "792db25d-49c3-567d-bd0c-024dadaec4aa")
+		(uuid "72db7aff-3912-5960-9cb7-b95224eb57a1")
 	)
 	(wire
 		(pts
@@ -14237,7 +14244,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "95394bad-5b81-553d-ab42-e5c27bebf111")
+		(uuid "bfb2846b-52ff-524e-8e6c-7eb51dacc552")
 	)
 	(wire
 		(pts
@@ -14248,7 +14255,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "40bd0ffd-9f91-5b01-bc0e-4ee450649b2b")
+		(uuid "17c5dae6-ade6-5745-8d2f-bdf3ad83e859")
 	)
 	(wire
 		(pts
@@ -14259,7 +14266,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f95a9932-a3c7-5763-b4a1-8340d95406d5")
+		(uuid "96518123-b54b-5006-bf66-f14a62d28df7")
 	)
 	(wire
 		(pts
@@ -14270,7 +14277,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "48902f7d-57eb-5896-9609-96a4a95c43b9")
+		(uuid "6247472d-e1ce-5490-b708-44320f83cbec")
 	)
 	(wire
 		(pts
@@ -14281,7 +14288,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "12a2c149-5299-54f2-9d28-760566735075")
+		(uuid "f8d742d8-50b0-5293-8e8f-1f075dd736f2")
 	)
 	(wire
 		(pts
@@ -14292,7 +14299,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "37c63f43-9cf1-5732-b1de-30d331b92997")
+		(uuid "57a81ccd-478f-50b5-b070-490e83aa4930")
 	)
 	(wire
 		(pts
@@ -14303,7 +14310,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6e413c9d-e49d-5bd9-bc63-64b8fd498b2b")
+		(uuid "a5776811-73c9-55ec-99c0-6c5f7efb63c0")
 	)
 	(wire
 		(pts
@@ -14314,7 +14321,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "4a13832b-740d-5468-be0e-609cbdde9348")
+		(uuid "a8c44842-3877-53fa-8a07-e1a126111f56")
 	)
 	(wire
 		(pts
@@ -14325,7 +14332,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2b59d5a3-3676-5501-95ac-13c6fd97c616")
+		(uuid "c5534d66-bfeb-597f-bf71-087575e8b6c7")
 	)
 	(wire
 		(pts
@@ -14336,7 +14343,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e3b3d259-eeb1-53ad-9aca-688bd070a012")
+		(uuid "86938524-c998-5e8e-981b-cf138dafd39a")
 	)
 	(wire
 		(pts
@@ -14347,7 +14354,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "85432588-ff3a-528d-8855-fe0e9e0bfdd5")
+		(uuid "624fe96b-788d-5f7e-aab0-c3bc37d0f001")
 	)
 	(wire
 		(pts
@@ -14358,7 +14365,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c4710e4d-d07f-5409-94bc-f317a0662ca3")
+		(uuid "5216df79-0b84-5fcd-ae43-51ac5f67c59c")
 	)
 	(wire
 		(pts
@@ -14369,7 +14376,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9630677f-4f33-5c05-888d-2f59d4dd8bd5")
+		(uuid "f5435f62-497f-5072-a862-c91e61d43add")
 	)
 	(wire
 		(pts
@@ -14380,7 +14387,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "448514f8-176e-55f7-8713-41b448f7f002")
+		(uuid "f645a6d1-ea5d-5027-beda-dbadd1fa8309")
 	)
 	(wire
 		(pts
@@ -14391,7 +14398,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "20035d98-8a8d-5487-b9e0-6bb1279d2e13")
+		(uuid "fb3560dd-5208-507b-87f8-8ecbd5085025")
 	)
 	(wire
 		(pts
@@ -14402,7 +14409,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "476931b3-5d9b-51fc-babf-6a0863c05677")
+		(uuid "46d19fef-e224-544a-8627-a12fcc81946d")
 	)
 	(wire
 		(pts
@@ -14413,7 +14420,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f755fec6-d3ff-5c54-a160-1fe21ec52d86")
+		(uuid "017010b1-5586-5493-99e9-b8eb8ba30055")
 	)
 	(wire
 		(pts
@@ -14424,7 +14431,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f3f1f66b-d24c-58d8-98c0-2b164cba5932")
+		(uuid "593931f3-048b-5b27-84fd-d18e2c80d6b8")
 	)
 	(wire
 		(pts
@@ -14435,7 +14442,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0501d197-cd52-5741-8392-54c0c02cb4c0")
+		(uuid "a3fb8ce8-9c28-505c-ac29-21812d0136f6")
 	)
 	(wire
 		(pts
@@ -14446,7 +14453,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8ac87a06-88ff-5130-95af-8dd4ce2c32d0")
+		(uuid "cce2b372-c674-52fe-9257-36aa3a34526f")
 	)
 	(wire
 		(pts
@@ -14457,7 +14464,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b39d754a-201e-5407-85b2-dacfe9a4470f")
+		(uuid "3737cddf-47ef-56db-906a-a432e2852811")
 	)
 	(wire
 		(pts
@@ -14468,7 +14475,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "820fe708-867b-5aa7-9898-37d0be5202d7")
+		(uuid "e82e69f4-ddac-5ec6-a253-05971b9b2c11")
 	)
 	(wire
 		(pts
@@ -14479,7 +14486,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "281914da-27d6-54a3-a181-af679ef19258")
+		(uuid "00531b80-44fd-5bb4-abae-3a8a8b4eca8e")
 	)
 	(wire
 		(pts
@@ -14490,7 +14497,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a854c97b-58b4-5238-a8ad-ab0026cac370")
+		(uuid "ba9d6732-d428-59ea-bd57-dabd0c50da24")
 	)
 	(wire
 		(pts
@@ -14501,7 +14508,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "28ceb51f-036d-5c02-98b2-1e231718be4b")
+		(uuid "94bda0d5-8d1c-57c9-9cfc-19046c3b4be3")
 	)
 	(wire
 		(pts
@@ -14512,7 +14519,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f64feb1f-1ce7-5370-a24e-38cb44fdba3b")
+		(uuid "3bf1c62a-9416-5c5b-90b4-9397d008596e")
 	)
 	(wire
 		(pts
@@ -14523,7 +14530,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "f979c39a-cf33-5b63-8b4d-7ffc9c46afbf")
+		(uuid "0af456e3-c3eb-5ce2-b6fb-4c1f3c63e580")
 	)
 	(wire
 		(pts
@@ -14534,7 +14541,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "60d91664-721f-51de-a144-9ca1a3c765ba")
+		(uuid "bed09170-4afa-5771-9c40-6507cbd293ec")
 	)
 	(wire
 		(pts
@@ -14545,7 +14552,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d7f906c7-3d78-5214-b168-a7fce775716a")
+		(uuid "6dd57c04-7ac8-5204-9ad2-003bb9e90c3c")
 	)
 	(wire
 		(pts
@@ -14556,7 +14563,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2f0f009a-e586-58d0-a3ed-d47c9a3e50e9")
+		(uuid "296e8d64-d970-5f26-8ad5-b07740de5b09")
 	)
 	(wire
 		(pts
@@ -14567,7 +14574,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e783cdad-d417-52b5-b757-df7b514851bd")
+		(uuid "6741e967-563a-5ff2-a209-039fd562cf5b")
 	)
 	(wire
 		(pts
@@ -14578,7 +14585,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "201ae021-a09b-504e-b221-1bd60603656a")
+		(uuid "dad125ab-1490-5fac-b3b5-6958e32034e0")
 	)
 	(wire
 		(pts
@@ -14589,7 +14596,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "415231ba-6b6a-5222-ac1c-4a7900f8879c")
+		(uuid "0f09b023-1505-58ec-bff0-963a683493b5")
 	)
 	(wire
 		(pts
@@ -14600,7 +14607,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "435e4cc8-5788-5d50-a535-9da0c891a221")
+		(uuid "e5cd6f35-eacb-50b5-9587-61b4f320970b")
 	)
 	(wire
 		(pts
@@ -14611,7 +14618,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "71f5f6dd-0136-53fa-acde-16a716e4d37a")
+		(uuid "f9924690-fdda-5696-9fed-380f0facc003")
 	)
 	(wire
 		(pts
@@ -14622,7 +14629,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "0d8885b6-fa68-5c7a-8250-17db8d0182c9")
+		(uuid "df7f3f89-3128-5824-a9b2-f31d69bb50fc")
 	)
 	(wire
 		(pts
@@ -14633,7 +14640,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5a27d7cd-1bb5-5fdd-9843-93172f8a74f5")
+		(uuid "d77645e4-4688-5de0-857d-cf141e722fe7")
 	)
 	(wire
 		(pts
@@ -14644,7 +14651,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3ff5b95c-2ff4-562d-a80b-7f02cd221b98")
+		(uuid "1c16ab68-fd84-551d-ab26-d5c186c10229")
 	)
 	(wire
 		(pts
@@ -14655,7 +14662,18 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "173a6362-3ee0-503e-a556-4976994e609d")
+		(uuid "f351252f-f82a-55a7-bf99-64cdbaf3af7b")
+	)
+	(wire
+		(pts
+			(xy 283.21 193.04)
+			(xy 288.29 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a47db655-9b0d-5a92-b5d5-69547826d04a")
 	)
 	(wire
 		(pts
@@ -14666,7 +14684,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d31d1dc8-1e6d-530a-92de-67d8aef85d36")
+		(uuid "9645f8d6-1d11-5c15-970c-5356d85afff9")
 	)
 	(wire
 		(pts
@@ -14677,7 +14695,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "53dc29a2-63a0-5ac8-ab1f-dbbb9db764c2")
+		(uuid "8fd67498-c37c-574f-85b7-2dd0f4a96796")
 	)
 	(wire
 		(pts
@@ -14688,7 +14706,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6de23cac-1e02-5909-b0ee-709d1f175cb0")
+		(uuid "ac808054-90fb-5ae2-b2ce-2c3617aa459c")
 	)
 	(wire
 		(pts
@@ -14699,7 +14717,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "ff659079-f0f9-5f94-99a3-e956bce87f0b")
+		(uuid "79cc5c5c-60d7-57af-9bab-031b873b6e9f")
 	)
 	(wire
 		(pts
@@ -14710,7 +14728,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "e889f306-69fd-53f1-95ca-aa12a4b4601b")
+		(uuid "7eeec037-e9f3-5d38-9929-660b48f767ab")
 	)
 	(wire
 		(pts
@@ -14721,7 +14739,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5751d393-da12-57b3-8be2-47baa8417512")
+		(uuid "843db396-005a-5b01-9d92-e6fc112520a1")
 	)
 	(wire
 		(pts
@@ -14732,7 +14750,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "3d8765e0-30ef-5e85-b225-5a6321cea8e3")
+		(uuid "b0b16472-30e8-5897-b15f-bb1f015ab6e1")
 	)
 	(wire
 		(pts
@@ -14743,7 +14761,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2a6ceee7-e35d-5c85-842c-e8643ff5d864")
+		(uuid "029f5336-2b01-5c7b-80a0-67ac90cb8ac2")
 	)
 	(wire
 		(pts
@@ -14754,7 +14772,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "df5bda05-0fa6-5e27-b095-ac453b045622")
+		(uuid "5c6db9ed-b2ac-52c2-9c16-473c887e1e3d")
 	)
 	(wire
 		(pts
@@ -14765,139 +14783,139 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d997e398-3f7d-5965-b6a2-975b351f2597")
+		(uuid "08355670-4572-50e1-946d-ba113dc085a4")
 	)
 	(junction
 		(at 66.04 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "b066255a-81fe-557d-83af-baa6d6da8dbf")
+		(uuid "f7ec6b69-5a40-5e18-9692-a31edf7c7479")
 	)
 	(junction
 		(at 104.14 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "4d2e7cf2-b950-5405-ae1c-e722618e4694")
+		(uuid "b7d29684-0cfb-595d-8125-3fbded3d3968")
 	)
 	(junction
 		(at 142.24 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42004dfc-f87e-55a8-9a5d-4046f2a94221")
+		(uuid "0be59092-581e-5c1a-b126-438de8cc802e")
 	)
 	(junction
 		(at 180.34 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "041044e5-0d06-5ef0-9e26-8901ca7dbb7c")
+		(uuid "7d48e64c-87d3-5541-9a18-9ff415c47a66")
 	)
 	(junction
 		(at 218.44 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e9e16435-6779-5544-adc5-3349b17219fe")
+		(uuid "761c2d67-fdda-5355-80ce-d82644f5755b")
 	)
 	(junction
 		(at 256.54 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8d74cf0b-0a6b-5298-9906-6035586a5f2a")
+		(uuid "f947456e-e903-5306-8f9c-7f562c479780")
 	)
 	(junction
 		(at 294.64 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "8e701973-6a7b-5928-b505-e6ba9ab595bb")
+		(uuid "685921fd-9b6d-5c95-8975-d10a720c4a86")
 	)
 	(junction
 		(at 332.74 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f29326a7-c871-569a-bd8e-01487d18e7e4")
+		(uuid "f9f1aee6-5a47-592e-86d0-118ee2bf52b9")
 	)
 	(junction
 		(at 66.04 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "2ed9cc58-d774-52fd-aa3e-0179a8a81cd7")
+		(uuid "22fc5cba-6885-543c-a714-b2a68cdcbc35")
 	)
 	(junction
 		(at 104.14 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "ce37c036-a11f-5aba-8f86-dafd7d7f1d7e")
+		(uuid "ae5d3c99-a2dd-59aa-bc09-9f514801f0a6")
 	)
 	(junction
 		(at 142.24 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "65efbac7-e62c-5fb9-8dc2-533063c9ff68")
+		(uuid "b95d990a-ec5e-5816-9460-653bc1521414")
 	)
 	(junction
 		(at 180.34 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "42425dbe-5784-5e0b-a66b-be53096547aa")
+		(uuid "427e2821-c8a7-58da-9ce4-122cb3acd1ee")
 	)
 	(junction
 		(at 218.44 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "cc568cc9-fbc5-5ee9-b9bb-d7ac5406bac9")
+		(uuid "abbd454b-719e-50ab-9032-e5edae1169c6")
 	)
 	(junction
 		(at 256.54 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1be5dd8b-25a8-517f-9972-af79081a7708")
+		(uuid "a95dac9f-c3f3-5c62-995e-1baf3920c1fd")
 	)
 	(junction
 		(at 294.64 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "72caec76-1d12-5c3d-adc7-b9efd1a4ec78")
+		(uuid "74b9f331-f66e-5c8f-9f6f-1cb60093dd27")
 	)
 	(junction
 		(at 332.74 147.32)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "100b2b01-619f-5909-a90a-b775a2cf5e70")
+		(uuid "141aa861-a9da-5977-b2c9-5db6075ca160")
 	)
 	(junction
 		(at 66.04 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e99eca63-6521-59d1-9f26-0b8d6859b7c2")
+		(uuid "91980aab-7e2b-51d1-aad9-65b26651b2d9")
 	)
 	(junction
 		(at 104.14 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "04aabff1-fdc0-5520-b3bb-80eaecd2011d")
+		(uuid "f496534e-63c6-5123-a265-61367ba7fe9e")
 	)
 	(junction
 		(at 142.24 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1e57ebfe-ada0-5cc1-9ec7-b3e9c47e19fe")
+		(uuid "cfd65f92-b3e9-5ffc-ad9a-915b5b61b207")
 	)
 	(junction
 		(at 180.34 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7e662dcf-4ded-57d6-89fa-f137d0f178e0")
+		(uuid "52cb3efc-48b7-5f54-9573-38e4a967589f")
 	)
 	(junction
 		(at 218.44 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "40717d3a-c2ed-5394-ad49-ba48c75d0435")
+		(uuid "13935c66-e12a-5ddb-9391-8bc8e6f2d9b9")
 	)
 	(junction
 		(at 256.54 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "33dc89be-9ec0-5ab9-b611-3036376d57e2")
+		(uuid "5acab7fc-846a-5ce6-b494-118498898776")
 	)
 	(embedded_fonts no)
 )

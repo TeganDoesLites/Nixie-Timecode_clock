@@ -798,7 +798,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "IN-14 tubes, 20k anode resistors (your symbol and footprint)"
+	(text "IN-14 tubes, 18k anode resistors (your symbol and footprint)"
 		(exclude_from_sim no)
 		(at 17.78 17.78 0)
 		(effects
@@ -1138,7 +1138,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 100.965 54.61 0)
 			(effects
 				(font
@@ -1510,7 +1510,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 189.865 54.61 0)
 			(effects
 				(font
@@ -1882,7 +1882,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 278.765 54.61 0)
 			(effects
 				(font
@@ -2254,7 +2254,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 367.665 54.61 0)
 			(effects
 				(font
@@ -2626,7 +2626,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 100.965 133.35 0)
 			(effects
 				(font
@@ -2998,7 +2998,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 189.865 133.35 0)
 			(effects
 				(font
@@ -3370,7 +3370,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 278.765 133.35 0)
 			(effects
 				(font
@@ -3742,7 +3742,7 @@
 				)
 			)
 		)
-		(property "Value" "20k"
+		(property "Value" "18k"
 			(at 367.665 133.35 0)
 			(effects
 				(font

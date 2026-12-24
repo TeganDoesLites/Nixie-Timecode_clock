@@ -22,7 +22,7 @@
 // while the pin is floating (reset, programming).
 // ---------------------------------------------------------------------------
 #define PSU_ENABLE_PIN          7
-#define PSU_ON_LEVEL            HIGH // unconfirmed: check the supply
+#define PSU_ON_LEVEL            HIGH // through Q2 and Q1, see the schematic
 
 // ---------------------------------------------------------------------------
 // Power loss: a capacitor holds the board up while usage is saved

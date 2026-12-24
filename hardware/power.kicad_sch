@@ -3825,7 +3825,7 @@
 				)
 			)
 		)
-		(property "Value" "Your 170 V module"
+		(property "Value" "NCH8200HV"
 			(at 162.56 209.55 0)
 			(effects
 				(font
@@ -3833,7 +3833,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "nixie:NCH8200HV"
 			(at 162.56 215.9 0)
 			(effects
 				(font

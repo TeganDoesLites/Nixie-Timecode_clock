@@ -2,4 +2,5 @@
   (version 7)
   (lib (name "nixies-us")(type "Legacy")(uri "${KIPRJMOD}/nixies-us.mod")(options "")(descr ""))
   (lib (name "usr_led")(type "KiCad")(uri "${KIPRJMOD}/usr_led.pretty")(options "")(descr ""))
+  (lib (name "nixie")(type "KiCad")(uri "${KIPRJMOD}/nixie.pretty")(options "")(descr "Project footprints"))
 )

@@ -37,7 +37,7 @@ All pins are 3.3 V and **not 5 V tolerant**.
 | 3.3 V | Microcontroller, comparator output, knob | From the board |
 | 5 V | SN74AHCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A. All 30 LEDs full on is estimated at about 1.8 A |
 | 12 V (10.8-13.2 V) | HV5530 VDD and POL, level shifters, 170 V module | From USB-C |
-| 170 V | Tube and colon anodes, through one resistor each | Your 170 V module, switched by PSU_EN |
+| 170 V | Tube and colon anodes, through one resistor each | NCH8200HV module (170 V fixed, 30 mA max, no enable pin). Q1 switches its 12 V from PSU_EN |
 | GND | Common to all of the above | |
 
 ## Hold-up capacitor
@@ -62,18 +62,18 @@ Test before trusting it: with the tubes disconnected and a USB serial monitor co
 | Parts | Value | Why |
 |---|---|---|
 | R46-R50 | 1k, in series after D11, D8, D10, D51, D52 | Limits current into the buffer and level shifters when the board runs on USB with 12 V off |
-| R30-R45 | 68k, one in each decimal point cathode | With the 20k anode resistor gives about 0.3 mA (the point's rating), assuming 145 V across the tube |
+| R30-R45 | 68k, one in each decimal point cathode | With the 18k anode resistor gives about 0.3 mA (the point's rating), assuming 145 V across the tube |
 | R53 | 330R, buffer output to the first LED | Protects the first data input |
 | R52 | 1M, 250 V rating, 170 V to GND | Bleeds the 170 V rail after switch-off |
 | R4, R51, C49, C48 | 100k, 47k, 1u, 100n around Q1 | Turns the 170 V module's supply on over several ms to limit the surge. Calculated, not simulated |
 | C9, C10 | 1u film, 63 V | Survives phantom power on the timecode input |
 
 - Use a USB-C supply that lists 12 V. Many do not, and the trigger then gives a lower voltage.
-- Before ordering: test one colon to see that both lamps light, and measure the 170 V module and one tube's digit current (20k may be high; the digits are rated 2-3.5 mA).
+- Before ordering: test one colon to see that both lamps light, and measure one tube's digit current (rated 2-3.5 mA).
 
 ## 170 V supply control
 
-Your 170 V module, fed from 12 V. The schematic switches its 12 V input, which is only needed if the module has no on/off pin of its own. If it has one, drive that from PSU_EN and leave out the switch.
+Omnixie NCH8200HV, fed from 12 V: 2.5-15 V in, 170 V fixed out, 30 mA max, 18 x 17 mm, four pins (VIN, GND, VOUT, GND). It has no enable pin, so Q1 switches its 12 V input. Its sheet says to enable the module before turning on the tubes: check on the bench that it starts cleanly, since the firmware does both at once. Footprint `nixie:NCH8200HV`: VIN top left, GND 7.62 mm below it, 170 V 15.24 mm to the right, the other GND 12.70 mm below that (from the maker's wiring picture at docs.omnixie.com/nch8200hv.html). Print it 1:1 and set the module on it before ordering.
 
 | Net | Connections |
 |---|---|
@@ -143,7 +143,7 @@ U2 OUT5 means chip U2, output HVOUT5. This is the order the firmware assumes (`l
 | MM:SS | U4 OUT2 |
 | SS:FF | U4 OUT3 |
 
-U4 OUT4 to OUT32 are spare. Each colon is two IN-3 lamps in parallel in a glass tube, with one pair of wires: one 220k, 1/4 W resistor from 170 V, then the lamps, then the HV5530 output. IN-14 anode resistors are 20k, as in your NIXIE_TC design.
+U4 OUT4 to OUT32 are spare. Each colon is two IN-3 lamps in parallel in a glass tube, with one pair of wires: one 220k, 1/4 W resistor from 170 V, then the lamps, then the HV5530 output. IN-14 anode resistors are 18k, the value Omnixie gives for IN-14 with this module (your NIXIE_TC design had 20k).
 
 ## LEDs
 

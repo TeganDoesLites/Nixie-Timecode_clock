@@ -3426,7 +3426,7 @@
 		)
 		(uuid "c0b169c7-5847-5d01-a261-91d9509f91d9")
 	)
-	(text "NOTES\n- DANGER: HV_170V can give a serious shock.\n- Nothing here has been built or tested.\n- Module pins are drawn by name: check the order on the real modules.\n- If the 170 V module has an on/off pin, drive it from PSU_EN and delete Q1 and Q2.\n- Feed the modules from +12V, never from VIN, or they drain the hold-up capacitor.\n- Use a USB-C supply that lists 12 V. Many do not."
+	(text "NOTES\n- DANGER: HV_170V can give a serious shock.\n- Nothing here has been built or tested.\n- Module pins are drawn by name: check the order on the real modules.\n- The NCH8200HV has no enable pin, so Q1 and Q2 switch its 12 V input.\n- Feed the modules from +12V, never from VIN, or they drain the hold-up capacitor.\n- Use a USB-C supply that lists 12 V. Many do not."
 		(exclude_from_sim no)
 		(at 20.32 254 0)
 		(effects

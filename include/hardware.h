@@ -41,15 +41,14 @@
 #define LTC_INPUT_PIN           3    // interrupt-capable
 
 // ---------------------------------------------------------------------------
-// LED chains, through a 74HCT125 (3.3 V to 5 V).
-// The chosen parts are SK6812 RGBW warm white, on a single chain. The firmware
-// still drives two chains until notes/prompts/06.
+// LED chain, through a 74HCT125 (3.3 V to 5 V). SK6812 RGBW, in chain order:
+// under the tubes, sides of the tube glass, colons.
 // ---------------------------------------------------------------------------
-#define NEOPIXEL_TUBES_PIN      5    // tube base LEDs
-#define NEOPIXEL_COLONS_PIN     6    // colon LEDs
-
-#define NEOPIXEL_TUBES_COUNT    8    // one per tube
-#define NEOPIXEL_COLONS_COUNT   3    // side LEDs
+#define NEOPIXEL_PIN            11   // one of the pins that can send the data by DMA
+#define NEOPIXEL_BASE_COUNT     8    // one under each tube
+#define NEOPIXEL_SIDE_COUNT     16   // two per tube
+#define NEOPIXEL_COLON_COUNT    6    // two per colon
+#define NEOPIXEL_COUNT          (NEOPIXEL_BASE_COUNT + NEOPIXEL_SIDE_COUNT + NEOPIXEL_COLON_COUNT)
 
 // ---------------------------------------------------------------------------
 // Display layout. Tubes left to right: HH MM SS FF.

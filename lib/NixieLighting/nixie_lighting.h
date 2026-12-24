@@ -1,25 +1,23 @@
 #pragma once
 #include <stdint.h>
 
-// Two NeoPixel chains: tube base LEDs and colons, through a 74HCT125.
-// The chosen parts are SK6812 RGBW. The colour order (GRBW) is unverified, and
-// the chains become one in notes/prompts/06.
+// One SK6812 RGBW chain through a 74HCT125, in this order: 8 under the tubes,
+// 16 on the sides of the tube glass (two per tube), 6 in the colons.
+// The colour order (GRBW) is unverified: check it on the parts you buy.
 //
-// The library allocates each pixel buffer once, before setup().
+// The data is sent by DMA, so updating the LEDs does not turn interrupts off
+// and cannot disturb timecode capture. On the Grand Central this only works on
+// pins 11, 14, 23 and MOSI.
+//
 // Never call lighting_show() from an ISR.
 
-#define LIGHTING_MAX_TUBE_PIXELS    8
-#define LIGHTING_MAX_COLON_PIXELS   20
+// Call once from setup(). Pin and count come from hardware.h.
+// Returns false if the DMA output could not be started; the other calls then
+// do nothing.
+bool lighting_init(uint8_t pin, uint8_t count);
 
-// Initialize both chains. Pins and counts come from the caller (hardware.h in main).
-void lighting_init(uint8_t tubes_pin,  uint8_t tubes_count,
-                   uint8_t colons_pin, uint8_t colons_count);
+// Set every LED to the same colour. Does not push.
+void lighting_set_all(uint8_t r, uint8_t g, uint8_t b, uint8_t w);
 
-// Set one colon LED (index 0 to colons_count-1). Does not push.
-void lighting_set_colon(uint8_t index, uint8_t r, uint8_t g, uint8_t b, uint8_t w);
-
-// Set all tube pixels to the same color. Does not push.
-void lighting_set_all_tubes(uint8_t r, uint8_t g, uint8_t b, uint8_t w);
-
-// Push both chains to hardware. Call from loop() only.
+// Push the chain to hardware. Call from loop() only.
 void lighting_show(void);

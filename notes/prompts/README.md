@@ -1,8 +1,8 @@
 # Agent prompts
 
-**Done:** 01, 02, 03, 10, 11, 12, 13. **Partly:** 05. All on 2026-12-23, PC-tested, not run on hardware.
+**Done:** 01, 02, 03, 04, 10, 11, 12, 13. **Partly:** 05. All on 2026-12-23, PC-tested, not run on hardware.
 
-**Left:** 04, 06, 07, 08, 09, 14 and the rest of 05.
+**Left:** 06, 07, 08, 09, 14 and the rest of 05.
 
 One task per file. To use one, tell the agent: "Read notes/prompts/00-shared-context.md, then do notes/prompts/NN-name.md."
 

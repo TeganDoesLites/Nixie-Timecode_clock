@@ -1,6 +1,6 @@
 # Nixie Timecode Clock: design notes
 
-Notes from a review and design session on 2026-12-23. Implemented so far: the decoder fixes, flywheel, HV5530 driver, supply control and cathode poisoning prevention. None has been run on hardware.
+Notes from a review and design session on 2026-12-23. Implemented so far: the decoder fixes, flywheel, scrubbing in both directions, HV5530 driver, supply control, cathode poisoning prevention, saving tube usage (with backup battery support) and a watchdog. None has been run on hardware.
 
 | File | What's in it |
 |---|---|
@@ -15,7 +15,7 @@ Notes from a review and design session on 2026-12-23. Implemented so far: the de
 
 1. ~~Fix the build and the three decoder bugs.~~ Done 2026-12-23, not yet tested on hardware.
 2. Check the HV5530 hardware items before powering the tube board.
-3. ~~Add the flywheel states~~ (done, not yet tested on hardware; `pio test -e host` runs the PC tests), then forward/reverse reading and raw capture over USB serial.
+3. ~~Add the flywheel states~~ (done, not yet tested on hardware; `pio test -e host` runs the PC tests), then forward/reverse reading and raw capture over USB serial (done; `python tools/replay.py capture.log` replays a capture).
 4. Add the analog reshaped output.
 5. Add the screen, then the generator and reference lock.
 

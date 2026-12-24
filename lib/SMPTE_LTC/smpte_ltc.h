@@ -16,5 +16,9 @@ bool ltc_silent(void);
 // Call when ltc_silent() first becomes true. See LtcDecoder::flush().
 bool ltc_flush(LTCFrame *out);
 
+// Called for every edge interval as it is decoded, for raw capture. May be null.
+typedef void (*LtcEdgeTap)(uint32_t interval_us);
+void ltc_set_tap(LtcEdgeTap tap);
+
 // Number of times the edge buffer has overflowed since boot.
 uint32_t ltc_overflow_count(void);

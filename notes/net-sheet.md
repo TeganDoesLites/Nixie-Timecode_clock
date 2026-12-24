@@ -22,6 +22,8 @@ Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not i
 | 33 | BTN_BACK | Menu/Back button, if fitted | Proposed |
 | 22 | SRC_SEL | Output source: reshaped input or generator | Proposed |
 | 23 (timer capable) | LTC_GEN | Generated LTC, to the output filter | Proposed |
+| 24 | BATT_HOLD | Backup booster switch, see Backup battery | FW, off until fitted |
+| A3 | VIN_SENSE | Input voltage divider, see Backup battery | FW, off until fitted |
 | 37 | GPS_PPS | GPS pulse per second, if used | Proposed |
 | A2 | WAVE_ADC | Signal before the comparator, 0-3.3 V | Proposed |
 | 20 (SDA), 21 (SCL) | I2C | DS3231, if used | Proposed |
@@ -33,12 +35,50 @@ All pins are 3.3 V and **not 5 V tolerant**.
 
 | Rail | Feeds | Status |
 |---|---|---|
-| Input | Everything | TBD |
+| Input | Everything. 9-12 V into the board's DC jack for the backup circuit as drawn | TBD |
 | 3.3 V | Microcontroller, comparator output, knob | From the board |
-| 5 V | 74HCT125, LEDs | Size it from the LED datasheets |
+| 5 V | 74HCT125, LEDs, battery charger. **Its own regulator, not the board's 5V pin** | Size it from the LED datasheets, plus up to 1.8 A for the charger |
 | 12 V (10.8-13.2 V) | HV5530 VDD, 12 V level shifter, POL | TBD |
 | 170 V | Tube anodes, through one resistor each | Switched by PSU_EN |
 | GND | Common to all of the above | |
+
+## Backup battery
+
+Keeps the microcontroller alive long enough to save cathode usage when power is removed. Nothing else runs from it. **Not built or tested.**
+
+Parts: [Adafruit PowerBoost 1000C](https://www.adafruit.com/product/2465) (charger and 5 V booster), one **protected** 18650 in a holder with leads, a Schottky diode (1N5817 or similar), one PNP (2N3906), one NPN (2N3904), resistors 3 x 10k, 2 x 100k, 1 x 27k, one 10 nF capacitor.
+
+| Net | From | To |
+|---|---|---|
+| CHG_5V | 5 V rail (not the board) | PowerBoost `USB` pad |
+| BATT | 18650 holder | PowerBoost battery connector. **Check polarity**: some leads are wired backwards |
+| BOOST_5V | PowerBoost `5V` | Schottky anode. Cathode to the Grand Central `5V` header pin |
+| GND | PowerBoost `GND` | Common ground |
+
+Booster switch. It must be off whenever the microcontroller is not driving it, or the board would never turn off. The enable pin cannot connect to pin 24 directly: it needs 0.8 x battery voltage to turn on.
+
+| Net | Connections |
+|---|---|
+| BOOST_EN | PowerBoost `EN`; 10k to GND; PNP collector |
+| PNP emitter | PowerBoost `VS` |
+| PNP base | 100k to `VS`; 10k to NPN collector |
+| NPN emitter | GND |
+| NPN base | 10k to pin 24 (BATT_HOLD); 100k to GND |
+
+Power-loss detection:
+
+| Net | Connections |
+|---|---|
+| VIN_SENSE | Board `VIN` pin, 100k, then pin A3. From A3: 27k to GND and 10 nF to GND |
+
+Then set `POWER_SENSE_FITTED` to 1 in `include/hardware.h`.
+
+How it works: with power on, the board's regulator feeds the 5 V net and the booster waits behind its diode. When `VIN` falls below 7.5 V the firmware turns off the 170 V supply and LEDs, saves to flash, then drops BATT_HOLD, which turns the booster and the board off.
+
+- With the board on battery, its 5 V regulator has voltage on the output and none on the input. The [NCP1117 datasheet](https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf) says its internal diode covers this unless the output capacitance is over 50 mF.
+- The PowerBoost appears not to measure battery temperature (its THERM input has a fixed 15k resistor). Keep the cell away from the regulators and the tube supply.
+
+Test before trusting it: with the tubes disconnected, pull the DC plug, check that "power lost: usage saved" appears on a connected USB serial monitor, then repeat without USB and confirm the board goes dark, and after restoring power that it prints "tube usage restored".
 
 ## 170 V supply control
 

@@ -25,6 +25,16 @@
 #define PSU_ON_LEVEL            HIGH // unconfirmed: check the supply
 
 // ---------------------------------------------------------------------------
+// Power-loss backup (notes/net-sheet.md). Set POWER_SENSE_FITTED to 1 once the
+// divider and battery switch are wired: a floating pin reads anything.
+// ---------------------------------------------------------------------------
+#define POWER_SENSE_FITTED      0
+#define POWER_SENSE_PIN         A3   // VIN through 100k over 27k
+#define POWER_SENSE_TOP_OHMS    100000UL
+#define POWER_SENSE_BOTTOM_OHMS 27000UL
+#define BATT_HOLD_PIN           24   // high = keep the backup booster on
+
+// ---------------------------------------------------------------------------
 // LTC input, 3.3 V logic from the front end (protected balanced receiver, then
 // comparator). Never connect raw LTC audio here.
 // ---------------------------------------------------------------------------

@@ -11,6 +11,7 @@ public:
     void reset();
     void add(const uint8_t cathode[NIXIE_TUBE_COUNT], uint32_t ms);
     uint64_t litMs(uint8_t tube, uint8_t cathode) const { return ms_[tube][cathode]; }
+    void setLitMs(uint8_t tube, uint8_t cathode, uint64_t ms) { ms_[tube][cathode] = ms; }
 
     // The cathode furthest below `percent` of its tube's total, or NIXIE_BLANK
     // if none is below it.

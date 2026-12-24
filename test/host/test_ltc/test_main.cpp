@@ -334,6 +334,164 @@ static void test_detects_pulldown(void) {
     TEST_ASSERT_FALSE(s.fly.pulledDown());
 }
 
+// --- Scrubbing ---------------------------------------------------------------
+// Frames from one timecode on, with a speed for each.
+static Timecode sent_s[600];
+static int      n_sent;
+
+static void gen_run(Timecode t, int frames, int fps, double speed_from, double speed_to) {
+    for (int k = 0; k < frames; k++) {
+        double speed = speed_from + (speed_to - speed_from) * k / frames;
+        sent_s[n_sent++] = t;
+        gen_frame(t, false, fps * speed, 1);
+        t = next_tc(t, fps, false);
+    }
+}
+
+// Playing backwards is the same intervals in the opposite order.
+static void reverse_edges(int from, int to) {
+    for (int i = from, j = to - 1; i < j; i++, j--) {
+        uint32_t x = buf[i]; buf[i] = buf[j]; buf[j] = x;
+    }
+}
+
+struct Result { int got, wrong, rev; };
+
+static Result decode_all(void) {
+    LtcDecoder d;
+    LTCFrame f;
+    Result r = {0, 0, 0};
+    for (int i = 0; i < n_edges; i++) {
+        if (!d.feed(buf[i], &f)) continue;
+        bool found = false;
+        for (int k = 0; k < n_sent; k++) found = found || equals(sent_s[k], f);
+        if (!found) r.wrong++;
+        else { r.got++; if (f.reverse) r.rev++; }
+    }
+    return r;
+}
+
+static void test_reverse(void) {
+    const int rates[3] = {24, 25, 30};
+    for (int i = 0; i < 3; i++) {
+        gen_reset(); n_sent = 0;
+        gen_run({10, 0, 58, 0}, 120, rates[i], 1, 1);
+        reverse_edges(0, n_edges);
+        Result r = decode_all();
+        TEST_ASSERT_EQUAL(0, r.wrong);
+        TEST_ASSERT_TRUE(r.got >= 115);
+        TEST_ASSERT_EQUAL(r.got, r.rev);
+    }
+}
+
+static void test_speed_range_both_directions(void) {
+    const double speeds[6] = {0.1, 0.25, 0.5, 2.0, 3.0, 4.0};
+    for (int i = 0; i < 6; i++) {
+        for (int back = 0; back < 2; back++) {
+            gen_reset(); n_sent = 0;
+            gen_run({1, 2, 3, 0}, 60, 30, speeds[i], speeds[i]);
+            if (back) reverse_edges(0, n_edges);
+            Result r = decode_all();
+            TEST_ASSERT_EQUAL(0, r.wrong);
+            TEST_ASSERT_TRUE(r.got >= 55);
+        }
+    }
+}
+
+static void test_speed_ramps(void) {
+    const double ramps[4][2] = {{0.2, 2.0}, {2.0, 0.2}, {1.0, 4.0}, {4.0, 1.0}};
+    for (int i = 0; i < 4; i++) {
+        gen_reset(); n_sent = 0;
+        gen_run({1, 2, 3, 0}, 200, 25, ramps[i][0], ramps[i][1]);
+        Result r = decode_all();
+        TEST_ASSERT_EQUAL(0, r.wrong);
+        TEST_ASSERT_TRUE(r.got >= 180);
+    }
+}
+
+// Forwards, then backwards from partway through a frame, then forwards.
+static void test_direction_changes_mid_frame(void) {
+    static uint32_t tape[40000];
+    gen_reset(); n_sent = 0;
+    gen_run({1, 2, 3, 0}, 100, 30, 1, 1);
+    int n = n_edges;
+    for (int i = 0; i < n; i++) tape[i] = buf[i];
+    int turn1 = n / 2 + 37, turn2 = n / 4 + 11;
+    n_edges = 0;
+    for (int i = 0; i < turn1; i++)      buf[n_edges++] = tape[i];
+    for (int i = turn1 - 1; i >= turn2; i--) buf[n_edges++] = tape[i];
+    for (int i = turn2; i < n; i++)      buf[n_edges++] = tape[i];
+    Result r = decode_all();
+    TEST_ASSERT_EQUAL(0, r.wrong);
+    TEST_ASSERT_TRUE(r.got >= 110);
+    TEST_ASSERT_TRUE(r.rev >= 15);
+}
+
+// Decoder into flywheel, checking that nothing shown was never sent.
+static void play_edges(Flywheel &fly, LtcDecoder &d, uint32_t &us, int from, int to) {
+    LTCFrame f;
+    for (int i = from; i < to; i++) {
+        us += buf[i];
+        fly.tick(false, us, us / 1000);
+        if (d.feed(buf[i], &f)) fly.onFrame(f, us, us / 1000);
+    }
+}
+
+static void test_shuttle_shows_reverse_then_relocks(void) {
+    gen_reset(); n_sent = 0;
+    gen_run({1, 2, 3, 0}, 60, 30, 1, 1);
+    int forward = n_edges;
+    gen_run({1, 2, 5, 0}, 40, 30, 1, 1);
+    int back = n_edges;
+    reverse_edges(forward, back);
+    gen_run({1, 2, 9, 0}, 20, 30, 1, 1);
+
+    Flywheel fly;
+    LtcDecoder d;
+    uint32_t us = 1000000;
+    Timecode shown;
+    play_edges(fly, d, us, 0, forward);
+    TEST_ASSERT_EQUAL(FLY_LOCKED, fly.state());
+    play_edges(fly, d, us, forward, back);
+    TEST_ASSERT_EQUAL(FLY_SHUTTLE, fly.state());
+    TEST_ASSERT_TRUE(fly.reverse());
+    TEST_ASSERT_TRUE(fly.display(&shown));
+    TEST_ASSERT_EQUAL(5, shown.s);
+    TEST_ASSERT_TRUE(shown.f <= 2);
+    fly.tick(true, us + 100000, us / 1000 + 100);       // platter stops
+    TEST_ASSERT_EQUAL(FLY_HOLD, fly.state());
+    TEST_ASSERT_TRUE(fly.reverse());
+    play_edges(fly, d, us, back, n_edges);
+    TEST_ASSERT_EQUAL(FLY_LOCKED, fly.state());
+    TEST_ASSERT_FALSE(fly.reverse());
+}
+
+static void test_shuttle_fast_forward(void) {
+    gen_reset(); n_sent = 0;
+    gen_run({1, 2, 3, 0}, 90, 30, 2.5, 2.5);
+    Flywheel fly;
+    LtcDecoder d;
+    uint32_t us = 1000000;
+    Timecode shown;
+    play_edges(fly, d, us, 0, n_edges);
+    TEST_ASSERT_EQUAL(FLY_SHUTTLE, fly.state());
+    TEST_ASSERT_UINT16_WITHIN(5, 250, fly.speedPercent());
+    TEST_ASSERT_TRUE(fly.display(&shown));
+    TEST_ASSERT_EQUAL(30, fly.fps());
+    TEST_ASSERT_EQUAL(5, shown.s);
+}
+
+static void test_shuttle_ignores_one_stray_frame(void) {
+    Rig r(30);
+    r.play({1, 0, 0, 0}, 10);
+    LTCFrame f = {1, 0, 0, 8, LTC_FPS_30_NDF, false, r.us, true, 0};
+    r.fly.onFrame(f, r.us, r.us / 1000);
+    TEST_ASSERT_EQUAL(FLY_SHUTTLE, r.fly.state());
+    LTCFrame stray = {17, 33, 44, 5, LTC_FPS_30_NDF, false, r.us, true, 0};
+    r.fly.onFrame(stray, r.us, r.us / 1000);
+    expect_shows(r.fly, {1, 0, 0, 8});
+}
+
 int main(int, char **) {
     UNITY_BEGIN();
     RUN_TEST(test_decode_rates);
@@ -355,5 +513,12 @@ int main(int, char **) {
     RUN_TEST(test_detects_pulldown);
     RUN_TEST(test_dropout_does_not_confirm_rate);
     RUN_TEST(test_long_pause_stops_showing);
+    RUN_TEST(test_reverse);
+    RUN_TEST(test_speed_range_both_directions);
+    RUN_TEST(test_speed_ramps);
+    RUN_TEST(test_direction_changes_mid_frame);
+    RUN_TEST(test_shuttle_shows_reverse_then_relocks);
+    RUN_TEST(test_shuttle_fast_forward);
+    RUN_TEST(test_shuttle_ignores_one_stray_frame);
     return UNITY_END();
 }

@@ -8,6 +8,8 @@
 #include "nixie_lighting.h"
 #include "tube_care.h"
 #include "parse_uint.h"
+#include "nvm_flash.h"
+#include "power_guard.h"
 
 #define IDLE_MIN_SECONDS    30UL
 #define IDLE_MAX_SECONDS    3600UL
@@ -22,6 +24,10 @@ static Flywheel  fly;
 static TubeUsage usage;       // kept in RAM only: lost at power off
 static TubeCare  care;
 static bool      raw_mode = false;
+static NvmFlash  flash;
+static UsageStore store(flash);
+static PowerGuard power;
+static int       lit = -1;    // what the LEDs are showing
 
 // ---------------------------------------------------------------------------
 // Outputs
@@ -58,7 +64,6 @@ static void set_lighting(uint8_t r, uint8_t g, uint8_t b, uint8_t w) {
 // Status colours are in settings.h. Only written on a change, because an LED
 // update blocks interrupts and can cost an LTC frame.
 static void update_lighting(FlyState state, bool asleep) {
-    static int lit = -1;
     if (!asleep && state == FLY_LOCKING) return;
     int want = asleep ? -2 : (int)state;
     if (want == lit) return;
@@ -68,6 +73,7 @@ static void update_lighting(FlyState state, bool asleep) {
         case FLY_LOCKED:    set_lighting(COLOUR_LOCKED);    break;
         case FLY_FREEWHEEL: set_lighting(COLOUR_FREEWHEEL); break;
         case FLY_HOLD:      set_lighting(COLOUR_HOLD);      break;
+        case FLY_SHUTTLE:   set_lighting(COLOUR_SHUTTLE);   break;
         default:            set_lighting(COLOUR_NO_SIGNAL); break;
     }
 }
@@ -100,6 +106,7 @@ static const char *state_name(FlyState s) {
         case FLY_LOCKED:    return "LOCKED";
         case FLY_FREEWHEEL: return "FREEWHEEL";
         case FLY_HOLD:      return "HOLD";
+        case FLY_SHUTTLE:   return "SHUTTLE";
         default:            return "NO SIGNAL";
     }
 }
@@ -119,11 +126,15 @@ static void print_status(CareMode mode) {
     static FlyState prev_state = FLY_NO_SIGNAL;
     static CareMode prev_mode  = CARE_WAIT;
     static uint8_t  prev_sec   = 0xFF;
+    static uint32_t prev_ms    = 0;
     Timecode tc;
     bool have = fly.display(&tc);
     FlyState state = fly.state();
 
     if (state == prev_state && mode == prev_mode && (!have || tc.s == prev_sec)) return;
+    // Scrubbing changes the second constantly: limit the chatter.
+    if (state == FLY_SHUTTLE && state == prev_state && millis() - prev_ms < 200) return;
+    prev_ms    = millis();
     prev_state = state;
     prev_mode  = mode;
     prev_sec   = have ? tc.s : 0xFF;
@@ -140,6 +151,11 @@ static void print_status(CareMode mode) {
                  fly.fpsConfirmed() ? "" : " (unconfirmed)");
     }
     Serial.print(buf);
+    if (state == FLY_SHUTTLE) {
+        snprintf(buf, sizeof(buf), "  %s %u%%", fly.reverse() ? "REV" : "FWD",
+                 (unsigned)fly.speedPercent());
+        Serial.print(buf);
+    }
     if (ltc_overflow_count()) {
         Serial.print("  overflows=");
         Serial.print(ltc_overflow_count());
@@ -149,10 +165,21 @@ static void print_status(CareMode mode) {
 
 static void print_raw(const LTCFrame &f) {
     if (!raw_mode) return;
-    char buf[32];
-    snprintf(buf, sizeof(buf), "raw %02d:%02d:%02d:%02d",
-             f.hours, f.minutes, f.seconds, f.frames);
+    char buf[48];
+    snprintf(buf, sizeof(buf), "raw %02d:%02d:%02d:%02d %s",
+             f.hours, f.minutes, f.seconds, f.frames, f.reverse ? "rev" : "fwd");
     Serial.println(buf);
+}
+
+// Raw capture: edge intervals in microseconds, 16 to a line, for tools/replay.py.
+static void print_edge(uint32_t us) {
+    static uint8_t n = 0;
+    Serial.print(n == 0 ? "e " : " ");
+    Serial.print(us);
+    if (++n == 16) {
+        n = 0;
+        Serial.println();
+    }
 }
 
 // Lit seconds per cathode, one line per tube.
@@ -198,7 +225,10 @@ static bool run_command(const char *cmd) {
     else if (strcmp(cmd, "done cycle") == 0)    care.settings.sleep_when_done = false;
     else if (strcmp(cmd, "usage") == 0)         print_usage();
     else if (strcmp(cmd, "usage reset") == 0)   usage.reset();
-    else if (strcmp(cmd, "raw") == 0)           raw_mode = !raw_mode;
+    else if (strcmp(cmd, "raw") == 0) {
+        raw_mode = !raw_mode;
+        ltc_set_tap(raw_mode ? print_edge : 0);
+    }
     else return false;
     return true;
 }
@@ -224,10 +254,70 @@ static void poll_serial(void) {
 }
 
 // ---------------------------------------------------------------------------
+// Watchdog: a hang resets the board, which turns the 170 V supply off.
+// ---------------------------------------------------------------------------
+static void watchdog_start(void) {
+    WDT->CONFIG.bit.PER = WDT_CONFIG_PER_CYC2048_Val;       // about 2 s
+    WDT->CTRLA.bit.ENABLE = 1;
+    while (WDT->SYNCBUSY.reg) {}
+}
+
+static void watchdog_feed(void) {
+    if (!WDT->SYNCBUSY.bit.CLEAR) WDT->CLEAR.reg = WDT_CLEAR_CLEAR_KEY;
+}
+
+// ---------------------------------------------------------------------------
+// Saving and power loss
+// ---------------------------------------------------------------------------
+// Every SAVE_MINUTES while the tubes are on, and once when they go to sleep.
+static void save_periodically(uint32_t now, bool asleep) {
+    static uint32_t saved_ms = 0;
+    static bool     was_asleep = false;
+    bool slept = asleep && !was_asleep;
+    was_asleep = asleep;
+    if (!slept && (asleep || now - saved_ms < SAVE_MINUTES * 60000UL)) return;
+    saved_ms = now;
+    store.save(usage);
+}
+
+// True while running on the backup battery. Tubes and LEDs go off, the lit
+// times are saved and the battery is released, which turns the board off
+// unless USB is also connected.
+static bool power_lost(void) {
+#if POWER_SENSE_FITTED
+    static PowerState previous = POWER_UNSEEN;
+    uint32_t pin_mv = (uint32_t)analogRead(POWER_SENSE_PIN) * 3300u / 1023u;
+    uint32_t vin_mv = pin_mv * (POWER_SENSE_TOP_OHMS + POWER_SENSE_BOTTOM_OHMS) /
+                      POWER_SENSE_BOTTOM_OHMS;
+    PowerState state = power.update(vin_mv);
+    if (state != previous) {
+        previous = state;
+        if (state == POWER_GOOD) {
+            digitalWrite(BATT_HOLD_PIN, HIGH);
+            lit = -1;                           // redraw the LEDs
+        } else if (state == POWER_LOST) {
+            set_supply(false);
+            set_lighting(0, 0, 0, 0);
+            store.save(usage);
+            while (flash.busy()) {}
+            Serial.println("power lost: usage saved");
+            digitalWrite(BATT_HOLD_PIN, LOW);
+        }
+    }
+    return state == POWER_LOST;
+#else
+    return false;
+#endif
+}
+
+// ---------------------------------------------------------------------------
 void setup(void) {
     // High voltage off before anything else.
     pinMode(PSU_ENABLE_PIN, OUTPUT);
     digitalWrite(PSU_ENABLE_PIN, !PSU_ON_LEVEL);
+
+    pinMode(BATT_HOLD_PIN, OUTPUT);
+    digitalWrite(BATT_HOLD_PIN, LOW);
 
     Serial.begin(115200);
     Serial.println("Nixie Timecode Clock - boot");
@@ -246,6 +336,9 @@ void setup(void) {
     care.settings.sleep_when_done  = SLEEP_WHEN_DONE;
     set_idle(IDLE_SECONDS);
 
+    Serial.println(store.load(usage) ? "tube usage restored" : "no saved tube usage");
+    if (RSTC->RCAUSE.reg & RSTC_RCAUSE_WDT) Serial.println("restarted by the watchdog");
+    watchdog_start();
     Serial.println("Ready");
 }
 
@@ -253,6 +346,13 @@ void loop(void) {
     static bool     was_silent = true;
     static uint32_t counted_ms = 0;
     LTCFrame frame;
+
+    watchdog_feed();
+    if (power_lost()) {
+        counted_ms = millis();
+        poll_serial();
+        return;
+    }
 
     bool silent = ltc_silent();                 // sample before draining
     while (ltc_get_frame(&frame)) {
@@ -277,6 +377,7 @@ void loop(void) {
     set_supply(mode != CARE_SLEEP);
     if (supply_on) update_tubes(mode, tc);
     update_lighting(fly.state(), mode == CARE_SLEEP);
+    save_periodically(now, mode == CARE_SLEEP);
     print_status(mode);
     poll_serial();
 }

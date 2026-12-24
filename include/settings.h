@@ -28,6 +28,10 @@
 // off), false = keep cycling the least-used cathodes.
 #define SLEEP_WHEN_DONE         true
 
+// How often to save cathode lit times to flash while the tubes are on. They
+// are also saved on sleep and on power loss.
+#define SAVE_MINUTES            30UL
+
 // Tube brightness, 0 to 255 (PWM on the driver blanking pin).
 #define TUBE_BRIGHTNESS         255
 
@@ -38,3 +42,4 @@
 #define COLOUR_FREEWHEEL         0, 20, 80,  0     // blue
 #define COLOUR_HOLD             60,  0,  0,  0     // red
 #define COLOUR_NO_SIGNAL        30,  0,  0,  0     // dim red
+#define COLOUR_SHUTTLE           0, 60, 40,  0     // teal

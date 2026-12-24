@@ -33,6 +33,7 @@ static void gen_frame(Timecode t, bool df, double rate, int jitter) {
     for (int u = 4; u < 64; u += 8)                    // random user bits
         for (int i = 0; i < 4; i++) b[u + i] = rand() & 1;
     b[10] = df;
+    // Sync word, bits 64-79: 0011 1111 1111 1101.
     for (int i = 66; i < 78; i++) b[i] = 1;
     b[79] = 1;
     double half = 1e6 / (rate * 160.0);
@@ -299,6 +300,29 @@ static void test_lost_frame_keeps_lock(void) {
     }
 }
 
+static void test_dropout_does_not_confirm_rate(void) {
+    Rig r(30);
+    r.fly.settings.freewheel_on_loss = true;
+    r.play({1, 0, 0, 10}, 15);                  // frames 10 to 24
+    for (int i = 0; i < 5; i++) {               // frames 25 to 29 lost
+        r.us += r.period;
+        r.fly.tick(true, r.us, r.us / 1000);
+    }
+    r.frame({1, 0, 1, 0});
+    TEST_ASSERT_EQUAL(FLY_LOCKED, r.fly.state());
+    TEST_ASSERT_FALSE(r.fly.fpsConfirmed());
+}
+
+// The tube care logic then treats this like a stopped source.
+static void test_long_pause_stops_showing(void) {
+    Rig r(25);
+    r.fly.settings.hold_ms = 2000;
+    r.play({1, 0, 0, 0}, 10);
+    for (int i = 0; i < 90; i++) r.frame({1, 0, 0, 9});
+    Timecode shown;
+    TEST_ASSERT_FALSE(r.fly.display(&shown));
+}
+
 static void test_detects_pulldown(void) {
     Rig r(30);
     r.period = 33367;
@@ -329,5 +353,7 @@ int main(int, char **) {
     RUN_TEST(test_repeated_frame_is_a_pause);
     RUN_TEST(test_lost_frame_keeps_lock);
     RUN_TEST(test_detects_pulldown);
+    RUN_TEST(test_dropout_does_not_confirm_rate);
+    RUN_TEST(test_long_pause_stops_showing);
     return UNITY_END();
 }

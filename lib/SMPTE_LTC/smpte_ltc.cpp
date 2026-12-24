@@ -12,7 +12,7 @@ static volatile bool     overflowed = false;
 static uint32_t          overflows  = 0;
 static LtcDecoder        decoder;
 
-void ltc_isr_edge(void) {
+static void ltc_isr_edge(void) {
     uint32_t now   = micros();
     uint32_t delta = now - last_us;
     last_us        = now;

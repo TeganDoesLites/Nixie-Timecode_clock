@@ -1,5 +1,7 @@
 # Task: harden the LTC decoder and make it testable
 
+**Done 2026-12-23.**
+
 The sync word, sliding window and realignment bugs are already fixed. None of it has run on hardware.
 
 ## Do

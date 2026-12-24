@@ -5,9 +5,9 @@
 Checked against the [HV5530 datasheet](https://ww1.microchip.com/downloads/aemDocuments/documents/OTH/ProductDocuments/DataSheets/20005851A.pdf). The schematic was not reviewed, so some may already be covered.
 
 - **Logic voltage:** VDD is 10.8-13.2 V and a logic high needs VDD - 2 V (about 10 V at 12 V). 3.3 V will not drive it. Level-shift CLK, DATA, LE and BL (for example two TC4427 drivers).
-- **POL pin:** `hv5530.cpp` assumes 0 = lit. That is only true with POL tied to ground. With POL high, "blank" lights every cathode.
-- **SPI mode:** the chip shifts on the falling clock edge. Use `SPI_MODE1`, not `SPI_MODE0` (assuming non-inverting level shifters).
-- **Power-up:** outputs can start in a random state. Wire BL to a GPIO with a pull-down. This also allows PWM dimming.
+- **POL pin:** tie it to VDD. The datasheet's function table gives BL low + POL high = all off, and BL low + POL low = all **on**. The advice here earlier (POL on ground) was wrong.
+- **SPI mode:** the chip shifts on the falling clock edge, so the firmware now uses `SPI_MODE1` (assumes non-inverting level shifters).
+- **Power-up:** outputs can start in a random state. BL is now on pin 8; it needs a pull-down.
 
 ## Firmware blockers (fixed 2026-12-23)
 
@@ -21,20 +21,14 @@ The build now succeeds and the decoder logic passes a Python port test (24, 25, 
 
 ## Other problems
 
-- Anti-poisoning runs 250 ms instead of 2 s: the step time is also divided by the 8 tubes.
-- The poison cycle blocks with `delay()`, so incoming LTC is ignored meanwhile.
-- The edge buffer holds 15 entries, only about 3-6 ms of signal. Use 256.
-- NeoPixel `show()` disables interrupts for about 320 us on the tube chain, longer than an LTC half-bit. Animation needs DMA-driven output.
-- 24 and 25 fps are easy to confuse from pulse timing, especially with pitch changes. See the frame rate section in [ltc-design.md](ltc-design.md).
-- The display will likely lag one frame, since a frame is decoded only after it ends. Add one, with rollover.
+- Fixed: anti-poisoning ran 250 ms instead of 2 s and blocked with `delay()`. Replaced by `lib/TubeCare`.
+- Fixed: the edge buffer now holds 255 entries, and the display adds one frame.
+- Open: NeoPixel `show()` disables interrupts for about 320 us on the tube chain, longer than an LTC half-bit. Animation needs DMA-driven output (prompt 06).
+- Open: 24 and 25 fps are easy to confuse from pulse timing, especially with pitch changes. See [ltc-design.md](ltc-design.md).
 
 ## Resources
 
-The scratch build used 1.3% of RAM and 2.3% of flash.
-
 - LTC input: hardware timer capture with DMA would timestamp edges even with interrupts off.
-- Drop the unused BusIO dependency.
-- Have the HV5530 driver take its constants from `hardware.h`.
 
 ## Grand Central M4 vs. Mega
 

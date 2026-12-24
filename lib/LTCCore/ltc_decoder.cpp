@@ -7,7 +7,8 @@
 #define SYNC_B8  0xFCu
 #define SYNC_B9  0xBFu
 
-// Half-bit periods accepted while hunting: 30 fps fast to 24 fps slow.
+// Half-bit periods accepted while hunting. Nominal is 1e6 / (fps * 160):
+// 208 us at 30 fps, 250 at 25, 260 at 24, with 25% margin at each end.
 #define SEED_MIN_US  156u
 #define SEED_MAX_US  325u
 
@@ -38,15 +39,17 @@ void LtcDecoder::track(uint32_t half_q4) {
 }
 
 static LTCFrameRate fpsFromHalfBit(uint32_t us) {
-    if (us < 156u || us > 325u) return LTC_FPS_UNKNOWN;
-    if (us < 229u)              return LTC_FPS_30_NDF;
-    if (us < 255u)              return LTC_FPS_25;
+    if (us < SEED_MIN_US || us > SEED_MAX_US) return LTC_FPS_UNKNOWN;
+    if (us < 229u) return LTC_FPS_30_NDF;       // midway between 30 and 25
+    if (us < 255u) return LTC_FPS_25;           // midway between 25 and 24
     return LTC_FPS_24;
 }
 
 bool LtcDecoder::parse(LTCFrame *out) {
     if (bit_count_ < 80 || bits_[8] != SYNC_B8 || bits_[9] != SYNC_B9) return false;
 
+    // LTC word, LSB first: each BCD digit starts a nibble, user bits fill the
+    // other nibbles, and bit 10 is the drop-frame flag.
     uint8_t fr_u = bits_[0] & 0x0F, fr_t = bits_[1] & 0x03;
     uint8_t ss_u = bits_[2] & 0x0F, ss_t = bits_[3] & 0x07;
     uint8_t mm_u = bits_[4] & 0x0F, mm_t = bits_[5] & 0x07;
@@ -90,7 +93,8 @@ bool LtcDecoder::feed(uint32_t interval, LTCFrame *out) {
     uint32_t q4  = (interval > 100000u ? 100000u : interval) * 16u;
     uint32_t mid = nom_q4_ + nom_q4_ / 2u;
 
-    // Too short (glitch) or too long (dropout): start over.
+    // Valid intervals are about 1 or 2 half-bits. Below 3/4 is a glitch, above
+    // 5/2 a dropout: start over.
     if (q4 < nom_q4_ * 3u / 4u || q4 > nom_q4_ * 5u / 2u) {
         reset();
         return false;

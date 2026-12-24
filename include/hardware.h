@@ -1,57 +1,50 @@
 #pragma once
 
-// ---------------------------------------------------------------------------
-// SPI - HV5530 Nixie driver chain (4x ICs, 128 channels total)
-// MOSI and SCK are the hardware SPI pins on the Grand Central M4.
-// CS/LATCH is a GPIO; pulse high after transfer to latch outputs.
-// ---------------------------------------------------------------------------
-#define NIXIE_SPI_CS_PIN        10   // HV5530 LE (latch enable), active high pulse
+// Pins and hardware constants. Wiring is listed in notes/net-sheet.md.
 
 // ---------------------------------------------------------------------------
-// LTC input
-// Must be an interrupt-capable pin. Signal comes pre-conditioned via
-// comparator / Schmitt trigger frontend (5V -> 3.3V level shift handled externally).
-// Edge timing uses micros() in a pin interrupt.
+// HV5530 tube drivers, 4 in a chain, through a 3.3 V to 12 V level shifter.
+// Data and clock are the hardware SPI pins (MOSI 51, SCK 52, also on the ICSP
+// header). The shifter is assumed not to invert.
 // ---------------------------------------------------------------------------
-#define LTC_INPUT_PIN           3    // interrupt-capable GPIO
+#define NIXIE_SPI_CS_PIN        10   // LE (latch enable), active high pulse
+#define NIXIE_BLANK_PIN         8    // BL, low = all off. Needs a pull-down.
+
+// The chip shifts on the falling clock edge.
+#define HV5530_SPI_MODE         SPI_MODE1
+// Bit value that lights a cathode. 1 requires POL tied to VDD (datasheet table
+// 3-2), which also makes BL low turn everything off. With POL tied to ground,
+// BL low turns every output ON.
+#define HV5530_LIT_BIT          1
 
 // ---------------------------------------------------------------------------
-// NeoPixel chains
-// Both data lines pass through a 74HCT125 level shifter (3.3V -> 5V).
-// No software compensation needed; the shifter is transparent.
+// 170 V tube supply control input. Needs a resistor that holds the supply off
+// while the pin is floating (reset, programming).
 // ---------------------------------------------------------------------------
-#define NEOPIXEL_TUBES_PIN      5    // chain 1: tube underglow (8x Adafruit 2761, 5050 RGBW GRB)
-#define NEOPIXEL_COLONS_PIN     6    // chain 2: colon LEDs (Inolux IN-PI4818QAS5R5G5BPW RGBW)
+#define PSU_ENABLE_PIN          7
+#define PSU_ON_LEVEL            HIGH // unconfirmed: check the supply
+
+// ---------------------------------------------------------------------------
+// LTC input, 3.3 V logic from the front end (protected balanced receiver, then
+// comparator). Never connect raw LTC audio here.
+// ---------------------------------------------------------------------------
+#define LTC_INPUT_PIN           3    // interrupt-capable
+
+// ---------------------------------------------------------------------------
+// LED chains, through a 74HCT125 (3.3 V to 5 V).
+// The chosen parts are SK6812 RGBW warm white, on a single chain. The firmware
+// still drives two chains until notes/prompts/06.
+// ---------------------------------------------------------------------------
+#define NEOPIXEL_TUBES_PIN      5    // tube base LEDs
+#define NEOPIXEL_COLONS_PIN     6    // colon LEDs
 
 #define NEOPIXEL_TUBES_COUNT    8    // one per tube
-#define NEOPIXEL_COLONS_COUNT   6    // PLACEHOLDER - finalize from visual testing
+#define NEOPIXEL_COLONS_COUNT   6    // placeholder, not final
 
 // ---------------------------------------------------------------------------
-// HV5530 shift register chain
+// Display layout. Tubes left to right: HH MM SS FF.
 // ---------------------------------------------------------------------------
-#define HV5530_IC_COUNT         4
-#define HV5530_CHANNELS_PER_IC  32
-#define HV5530_TOTAL_CHANNELS   128  // 4 * 32
-
-// ---------------------------------------------------------------------------
-// Nixie display layout
-// ---------------------------------------------------------------------------
-#define NIXIE_TUBE_COUNT        8    // HH MM SS FF = 8 tubes
-#define NIXIE_COLON_COUNT       3    // three colon positions
-#define NIXIE_CATHODES_PER_TUBE 12   // 10 digits + left comma + right comma (IN-14)
-#define NIXIE_TOTAL_CATHODES    99   // (8 * 12) + 3 colons; 29 spares on IC4
-
-// Tube indices (display order left to right)
-#define TUBE_HH_TENS            0
-#define TUBE_HH_UNITS           1
-#define TUBE_MM_TENS            2
-#define TUBE_MM_UNITS           3
-#define TUBE_SS_TENS            4
-#define TUBE_SS_UNITS           5
-#define TUBE_FF_TENS            6
-#define TUBE_FF_UNITS           7
-
-// Colon indices
-#define COLON_HH_MM             0
-#define COLON_MM_SS             1
-#define COLON_SS_FF             2
+#define NIXIE_TUBE_COUNT        8
+#define NIXIE_COLON_COUNT       3
+#define NIXIE_CATHODES_PER_TUBE 12   // digits 0-9, left comma, right comma
+#define HV5530_TOTAL_CHANNELS   128  // 99 used: 8 * 12 + 3 colons

@@ -1,7 +1,10 @@
 #include "flywheel.h"
 
 #define LOCK_FRAMES  3u   // frames in sequence needed to lock or jump
-#define BAD_LIMIT    3u   // unusable frames tolerated in Stop mode
+#define BAD_LIMIT    3u   // bad or missing frames before lock is given up
+// Longest gap between two frames received one after the other. Above one
+// frame at 24 fps, below two at 30 fps.
+#define BACK_TO_BACK_US  55000u
 
 static bool same(const Timecode &a, const Timecode &b) {
     return a.h == b.h && a.m == b.m && a.s == b.s && a.f == b.f;
@@ -62,9 +65,10 @@ bool Flywheel::isNext(const Timecode &prev, const Timecode &n, bool confirmed_on
 }
 
 bool Flywheel::display(Timecode *out) const {
+    // While running, show one frame ahead: a frame is decoded after it ends.
     switch (state_) {
-        case FLY_LOCKED:                        // a frame is decoded after it
-        case FLY_FREEWHEEL: *out = increment(cur_); return true;  // ends
+        case FLY_LOCKED:
+        case FLY_FREEWHEEL: *out = increment(cur_); return true;
         case FLY_HOLD:      *out = last_rx_;        return true;
         default:            return false;
     }
@@ -90,8 +94,9 @@ void Flywheel::measure(uint32_t end_us) {
 }
 
 void Flywheel::accept(const Timecode &n, const LTCFrame &frame, uint32_t now_us) {
-    // A rollover shows the true rate.
-    if (n.s != last_rx_.s && isNext(last_rx_, n, false)) {
+    // A rollover shows the true rate, but only if nothing was missed across it.
+    bool adjacent = (uint32_t)(frame.end_us - meas_last_us_) < BACK_TO_BACK_US;
+    if (adjacent && n.s != last_rx_.s && isNext(last_rx_, n, false)) {
         uint8_t count = (uint8_t)(last_rx_.f + 1);
         if (count == 24 || count == 25 || count == 30) confirmed_fps_ = count;
     }
@@ -142,7 +147,7 @@ void Flywheel::onFrame(const LTCFrame &frame, uint32_t now_us, uint32_t now_ms) 
 
     if (cand_count_ >= LOCK_FRAMES) {
         confirmed_fps_ = 0;                     // may be a different source
-        last_rx_ = n;
+        last_rx_ = n;                           // so a jump is not seen as a rollover
         accept(n, frame, now_us);
         return;
     }

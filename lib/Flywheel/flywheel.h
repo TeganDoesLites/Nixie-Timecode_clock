@@ -8,7 +8,13 @@ struct Timecode {
     uint8_t h, m, s, f;
 };
 
-enum FlyState { FLY_NO_SIGNAL, FLY_LOCKING, FLY_LOCKED, FLY_FREEWHEEL, FLY_HOLD };
+enum FlyState {
+    FLY_NO_SIGNAL,   // nothing to show
+    FLY_LOCKING,     // collecting frames, nothing to show
+    FLY_LOCKED,      // following the source
+    FLY_FREEWHEEL,   // source lost, still counting
+    FLY_HOLD         // showing the last frame received
+};
 
 struct FlySettings {
     bool     freewheel_on_loss;   // false = hold the last frame at once
@@ -37,6 +43,7 @@ public:
     bool    pulledDown() const { return pulled_; }   // 23.976 or 29.97
 
 private:
+    // confirmed_only: once the rate is confirmed, require it at a new second.
     bool isNext(const Timecode &prev, const Timecode &n, bool confirmed_only) const;
     Timecode increment(const Timecode &t) const;
     void accept(const Timecode &n, const LTCFrame &frame, uint32_t now_us);

@@ -2,7 +2,7 @@
 
 ## Waveform screen
 
-Shows the shape of the incoming signal, sampled **before the comparator** (scaled and centred to 0-3.3 V on one analog input). Also shows rate, direction, speed, level, state and error count, and could hold the settings menu. Sampling and drawing run in the background so decoding comes first.
+Shows the shape of the incoming signal, sampled **before the comparator** (scaled and centred to 0-3.3 V on one analog input). Also shows rate, direction, speed, level, state and error count. It also shows the settings menu (decided). Sampling and drawing run in the background so decoding comes first.
 
 Verdicts: clean (slightly rounded edges are normal), low level, clipped, noisy, distorted, jittery.
 
@@ -18,7 +18,7 @@ Alternatives considered:
 
 ## DIY backlight
 
-Addressable side-view RGBW LEDs (Inolux IN-PI4818, same as the colons) edge-lighting a light guide on **all four edges**.
+Addressable side-view RGBW LEDs (SK6812 4020, same as the colons) edge-lighting a light guide on **all four edges**.
 
 ```
           0   1   2   3   4   5
@@ -31,7 +31,7 @@ Addressable side-view RGBW LEDs (Inolux IN-PI4818, same as the colons) edge-ligh
 ```
 
 - 18 LEDs to start: 6 top, 6 bottom, 3 each side. Adjust after testing.
-- One chain, clockwise, on its own data line using a spare 74HCT125 channel. One more MCU pin.
+- Clockwise, at the end of the single LED chain (see below).
 - Stack: LCD, diffuser film, light guide, white reflector.
 - Different zones can be different colours (gradients, edge status, direction). The light guide blends neighbours, so zones are soft, and the text has no colour of its own.
 - The datasheet lists a light guide (`EA LED68X51-PC6A`) that may not take light from all four sides; we might cut our own.
@@ -54,7 +54,7 @@ Amber = locked, blue = freewheel, red = lost.
 
 ## Single LED chain (checked against datasheets 2026-12-23)
 
-Order: tubes (8), colons, backlight, on one data line with DMA output. Replaces the separate-chain idea above. Not yet built or tested.
+Order: tube base (8), halo rings (16), colons, backlight (18), on one data line with DMA output. Not yet built or tested. The timing table compares the earlier Inolux part with the SK6812RGBW; the chosen 4020 part still needs its datasheet.
 
 Sources: [Inolux IN-PI4818 v1.3](https://www.inolux-corp.com/datasheet/SMDLED/Addressable%20LED/IN-PI4818QAS5R5G5BPW_v1.3.pdf), [SK6812RGBW](https://cdn-shop.adafruit.com/product-files/2757/p2757_SK6812RGBW_REV01.pdf) (linked from Adafruit 2761).
 

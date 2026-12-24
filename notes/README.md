@@ -1,6 +1,6 @@
 # Nixie Timecode Clock: design notes
 
-Notes from a review and design session on 2026-12-23. Implemented so far: the decoder fixes, flywheel, scrubbing in both directions, HV5530 driver, supply control, cathode poisoning prevention, saving tube usage (with backup battery support) and a watchdog. None has been run on hardware.
+Notes from a review and design session on 2026-12-23. Implemented so far: the decoder fixes, flywheel, scrubbing in both directions, HV5530 driver, supply control, cathode poisoning prevention, saving tube usage (with hold-up capacitor support) and a watchdog. None has been run on hardware.
 
 | File | What's in it |
 |---|---|

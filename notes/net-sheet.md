@@ -1,6 +1,6 @@
 # Net sheet
 
-What connects to what. Last updated 2026-12-23. **Nothing here has been checked against your PCB or schematic, or powered up.**
+What connects to what. The schematic is [hardware/nixie-clock.kicad_sch](../hardware/nixie-clock.kicad_sch). Last updated 2026-12-23. **Nothing here has been checked against your PCB or schematic, or powered up.**
 
 Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not in the firmware. **TBD** = not decided.
 
@@ -22,8 +22,7 @@ Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not i
 | 33 | BTN_BACK | Menu/Back button, if fitted | Proposed |
 | 22 | SRC_SEL | Output source: reshaped input or generator | Proposed |
 | 23 (timer capable) | LTC_GEN | Generated LTC, to the output filter | Proposed |
-| 24 | BATT_HOLD | Backup booster switch, see Backup battery | FW, off until fitted |
-| A3 | VIN_SENSE | Input voltage divider, see Backup battery | FW, off until fitted |
+| A3 | VIN_SENSE | Input voltage divider, see Hold-up capacitor | FW, off until fitted |
 | 37 | GPS_PPS | GPS pulse per second, if used | Proposed |
 | A2 | WAVE_ADC | Signal before the comparator, 0-3.3 V | Proposed |
 | 20 (SDA), 21 (SCL) | I2C | DS3231, if used | Proposed |
@@ -35,58 +34,41 @@ All pins are 3.3 V and **not 5 V tolerant**.
 
 | Rail | Feeds | Status |
 |---|---|---|
-| Input | Everything. 9-12 V into the board's DC jack for the backup circuit as drawn | TBD |
+| 12 V in | USB-C through a PD trigger set to 12 V, then a 2 A fuse. Feeds everything below and the Grand Central DC jack | Decided, not built |
 | 3.3 V | Microcontroller, comparator output, knob | From the board |
-| 5 V | 74HCT125, LEDs, battery charger. **Its own regulator, not the board's 5V pin** | Size it from the LED datasheets, plus up to 1.8 A for the charger |
-| 12 V (10.8-13.2 V) | HV5530 VDD, 12 V level shifter, POL | TBD |
-| 170 V | Tube anodes, through one resistor each | Switched by PSU_EN |
+| 5 V | 74HCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A is a guess, size it from the LED datasheets |
+| 12 V (10.8-13.2 V) | HV5530 VDD and POL, level shifters, 170 V module | From USB-C |
+| 170 V | Tube and colon anodes, through one resistor each | Your 170 V module, switched by PSU_EN |
 | GND | Common to all of the above | |
 
-## Backup battery
+## Hold-up capacitor
 
-Keeps the microcontroller alive long enough to save cathode usage when power is removed. Nothing else runs from it. **Not built or tested.**
-
-Parts: [Adafruit PowerBoost 1000C](https://www.adafruit.com/product/2465) (charger and 5 V booster), one **protected** 18650 in a holder with leads, a Schottky diode (1N5817 or similar), one PNP (2N3906), one NPN (2N3904), resistors 3 x 10k, 2 x 100k, 1 x 27k, one 10 nF capacitor.
-
-| Net | From | To |
-|---|---|---|
-| CHG_5V | 5 V rail (not the board) | PowerBoost `USB` pad |
-| BATT | 18650 holder | PowerBoost battery connector. **Check polarity**: some leads are wired backwards |
-| BOOST_5V | PowerBoost `5V` | Schottky anode. Cathode to the Grand Central `5V` header pin |
-| GND | PowerBoost `GND` | Common ground |
-
-Booster switch. It must be off whenever the microcontroller is not driving it, or the board would never turn off. The enable pin cannot connect to pin 24 directly: it needs 0.8 x battery voltage to turn on.
+Keeps the microcontroller alive long enough to save cathode usage when power is removed. **Not built or tested.**
 
 | Net | Connections |
 |---|---|
-| BOOST_EN | PowerBoost `EN`; 10k to GND; PNP collector |
-| PNP emitter | PowerBoost `VS` |
-| PNP base | 100k to `VS`; 10k to NPN collector |
-| NPN emitter | GND |
-| NPN base | 10k to pin 24 (BATT_HOLD); 100k to GND |
+| HOLDUP | Capacitor plus side (10,000 uF, 25 V). Minus side to GND |
+| VIN | Board `VIN` pin. 47 ohm, 1 W to HOLDUP |
+| Diode | 1N5817 across the 47 ohm: anode on HOLDUP, striped end (cathode) on VIN |
+| VIN_SENSE | `VIN`, 100k, then pin A3. From A3: 27k to GND and 10 nF to GND |
 
-Power-loss detection:
+The resistor limits the charging surge and the diode lets the capacitor discharge freely. Feed the 170 V module, the 5 V module and the driver chips from the 12 V rail, never from `VIN`, or they drain the capacitor.
 
-| Net | Connections |
-|---|---|
-| VIN_SENSE | Board `VIN` pin, 100k, then pin A3. From A3: 27k to GND and 10 nF to GND |
+Then set `POWER_SENSE_FITTED` to 1 in `include/hardware.h`. When `VIN` falls below 7.5 V the firmware turns off the 170 V supply and LEDs and saves to flash. At a guessed 100 mA board draw the capacitor gives about 250 ms after that, and writing the record takes a few ms. Measure the real draw.
 
-Then set `POWER_SENSE_FITTED` to 1 in `include/hardware.h`.
-
-How it works: with power on, the board's regulator feeds the 5 V net and the booster waits behind its diode. When `VIN` falls below 7.5 V the firmware turns off the 170 V supply and LEDs, saves to flash, then drops BATT_HOLD, which turns the booster and the board off.
-
-- With the board on battery, its 5 V regulator has voltage on the output and none on the input. The [NCP1117 datasheet](https://www.onsemi.com/pdf/datasheet/ncp1117-d.pdf) says its internal diode covers this unless the output capacitance is over 50 mF.
-- The PowerBoost appears not to measure battery temperature (its THERM input has a fixed 15k resistor). Keep the cell away from the regulators and the tube supply.
-
-Test before trusting it: with the tubes disconnected, pull the DC plug, check that "power lost: usage saved" appears on a connected USB serial monitor, then repeat without USB and confirm the board goes dark, and after restoring power that it prints "tube usage restored".
+Test before trusting it: with the tubes disconnected and a USB serial monitor connected, unplug the 12 V supply and check that "power lost: usage saved" appears. Then unplug both, restore power and check for "tube usage restored".
 
 ## 170 V supply control
 
+Your 170 V module, fed from 12 V. The schematic switches its 12 V input, which is only needed if the module has no on/off pin of its own. If it has one, drive that from PSU_EN and leave out the switch.
+
 | Net | Connections |
 |---|---|
-| PSU_EN | Pin 7, supply control input, resistor holding the supply **off** |
+| Switch | IRF9540N (P-channel): source to 12 V, drain to module input. 10k from gate to source |
+| Gate drive | 2N3904: collector to the MOSFET gate, emitter to GND, base to pin 7 through 10k, 100k from base to GND |
+| Module input | 470 uF, 25 V to GND |
 
-The firmware assumes HIGH turns the supply on (`PSU_ON_LEVEL`). Check the supply first. The resistor goes to ground if HIGH is on, or to 3.3 V if LOW is on, and only if the input accepts 3.3 V.
+The firmware assumes HIGH on pin 7 turns the supply on (`PSU_ON_LEVEL`).
 
 ## 12 V level shifting
 
@@ -148,18 +130,16 @@ U2 OUT5 means chip U2, output HVOUT5. This is the order the firmware assumes (`l
 | MM:SS | U4 OUT2 |
 | SS:FF | U4 OUT3 |
 
-U4 OUT4 to OUT32 are spare. IN-14 socket pin numbers and the anode resistor value are not listed: take them from the tube datasheet.
+U4 OUT4 to OUT32 are spare. Each colon is two IN-3 lamps in parallel in a glass tube, with one pair of wires: one 220k, 1/4 W resistor from 170 V, then the lamps, then the HV5530 output. IN-14 anode resistors are 20k, as in your NIXIE_TC design.
 
 ## LEDs
 
-As the firmware drives them now:
-
 | Net | From | To |
 |---|---|---|
-| LED_TUBE_5V | 74HCT125 output (input from pin 5) | 8 tube base LEDs in series |
-| LED_COLON_5V | 74HCT125 output (input from pin 6) | Colon LEDs in series (firmware sends 6) |
+| LED_TUBE_5V | 74HCT125 output (input from pin 5) | 8 x IN-PI554FCH under the tubes, chained |
+| LED_COLON_5V | 74HCT125 output (input from pin 6) | 3 x SK6812 side LEDs, chained |
 
-Planned (prompt 06): one chain on one pin, in the order 8 tube base, 16 halo ring, colons, 18 screen backlight. Lay out the PCB for this, with a capacitor at each LED. The pin depends on the DMA library.
+One 100 nF capacitor at each LED. The single-chain plan (prompt 06) is still open.
 
 ## LTC audio
 

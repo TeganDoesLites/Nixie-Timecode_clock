@@ -66,10 +66,10 @@ All on one data line, in this order:
 - [ ] Check the supply's datasheet: which level turns it on, and whether 3.3 V is enough to drive it.
 - [ ] Add a pull resistor so the supply stays off while the microcontroller is in reset or being programmed.
 
-## Backup battery
+## Hold-up capacitor
 
-- [ ] Room for a PowerBoost 1000C, an 18650 holder and two small transistors. Wiring is in [net-sheet.md](net-sheet.md).
-- [ ] Keep the cell away from anything warm.
+- [ ] Room for a 10,000 uF 25 V capacitor, a 47 ohm 1 W resistor and a 1N5817. Wiring is in [net-sheet.md](net-sheet.md).
+- [ ] USB-C 12 V trigger module: check the charger offers 12 V.
 
 ## Controls
 

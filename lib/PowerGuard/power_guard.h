@@ -2,7 +2,7 @@
 #include <stdint.h>
 
 // Decides from the input voltage whether the clock has lost power and is
-// running on the backup battery. No Arduino dependency.
+// running down the hold-up capacitor. No Arduino dependency.
 
 #define POWER_GOOD_MV  8000u
 #define POWER_LOST_MV  7500u
@@ -11,7 +11,7 @@
 enum PowerState {
     POWER_UNSEEN,   // input never seen: on USB, or no divider fitted
     POWER_GOOD,
-    POWER_LOST      // save, then let go of the battery
+    POWER_LOST      // save while the capacitor lasts
 };
 
 class PowerGuard {

@@ -280,9 +280,8 @@ static void save_periodically(uint32_t now, bool asleep) {
     store.save(usage);
 }
 
-// True while running on the backup battery. Tubes and LEDs go off, the lit
-// times are saved and the battery is released, which turns the board off
-// unless USB is also connected.
+// True once input power is gone and the board is running down the hold-up
+// capacitor. Tubes and LEDs go off and the lit times are saved.
 static bool power_lost(void) {
 #if POWER_SENSE_FITTED
     static PowerState previous = POWER_UNSEEN;
@@ -293,7 +292,6 @@ static bool power_lost(void) {
     if (state != previous) {
         previous = state;
         if (state == POWER_GOOD) {
-            digitalWrite(BATT_HOLD_PIN, HIGH);
             lit = -1;                           // redraw the LEDs
         } else if (state == POWER_LOST) {
             set_supply(false);
@@ -301,7 +299,6 @@ static bool power_lost(void) {
             store.save(usage);
             while (flash.busy()) {}
             Serial.println("power lost: usage saved");
-            digitalWrite(BATT_HOLD_PIN, LOW);
         }
     }
     return state == POWER_LOST;
@@ -315,9 +312,6 @@ void setup(void) {
     // High voltage off before anything else.
     pinMode(PSU_ENABLE_PIN, OUTPUT);
     digitalWrite(PSU_ENABLE_PIN, !PSU_ON_LEVEL);
-
-    pinMode(BATT_HOLD_PIN, OUTPUT);
-    digitalWrite(BATT_HOLD_PIN, LOW);
 
     Serial.begin(115200);
     Serial.println("Nixie Timecode Clock - boot");

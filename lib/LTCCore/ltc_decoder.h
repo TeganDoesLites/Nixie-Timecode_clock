@@ -24,7 +24,7 @@ private:
     bool parse(LTCFrame *out);
 
     uint32_t nom_q4_;          // half-bit period in 1/16 us, 0 = hunting
-    uint32_t time_us_;         // sum of all intervals: matches micros()
+    uint32_t time_us_;         // sum of intervals fed; only differences are meaningful
     uint32_t half_interval_;
     uint8_t  bits_[10];        // last 80 bits; bit 0 = oldest
     uint8_t  bit_count_;

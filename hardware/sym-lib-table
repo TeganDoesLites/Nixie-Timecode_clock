@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "nixie")(type "KiCad")(uri "${KIPRJMOD}/nixie.kicad_sym")(options "")(descr ""))
+  (lib (name "nixies-us")(type "KiCad")(uri "${KIPRJMOD}/nixies-us.kicad_sym")(options "")(descr ""))
+  (lib (name "usr_led")(type "KiCad")(uri "${KIPRJMOD}/usr_led.kicad_sym")(options "")(descr ""))
+)

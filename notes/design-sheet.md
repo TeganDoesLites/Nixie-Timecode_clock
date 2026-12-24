@@ -56,8 +56,26 @@ All on one data line, in this order:
 ## HV5530 tube driver: check before powering the board
 
 - [ ] Logic inputs need about 10 V when the chip runs on 12 V. Level-shift CLK, DATA, LE and BL (for example two TC4427).
-- [ ] How is the POL pin wired? The code assumes it is tied to ground. If it is high, "blank" lights every cathode.
-- [ ] Wire BL to a microcontroller pin with a pull-down, so outputs stay off at power-up.
+- [ ] Tie POL to VDD (12 V). Then BL low turns every output off. With POL on ground, BL low turns every output **on**.
+- [ ] Wire BL to pin 8 through the level shifter, with a pull-down, so outputs stay off at power-up.
+- [ ] Full wiring is in [net-sheet.md](net-sheet.md).
+
+## 170 V supply control
+
+- [ ] Wire the supply's control input to pin 7 (`PSU_ENABLE_PIN`). Move it off pin 5, which now carries the tube LED data.
+- [ ] Check the supply's datasheet: which level turns it on, and whether 3.3 V is enough to drive it.
+- [ ] Add a pull resistor so the supply stays off while the microcontroller is in reset or being programmed.
+
+## Hold-up capacitor
+
+- [ ] Room for a 10,000 uF 25 V capacitor, a 47 ohm 1 W resistor and a 1N5817. Wiring is in [net-sheet.md](net-sheet.md).
+- [ ] USB-C 12 V trigger module: check the charger offers 12 V.
+
+## Controls
+
+- [ ] Endless rotary encoder with push switch (three pins in `hardware.h`: A, B, push).
+- [ ] Decide whether to add a Menu/Back button (one more pin). The knob alone can run the menu.
+- [ ] Leave room for the controls on the enclosure.
 
 ## Layout
 

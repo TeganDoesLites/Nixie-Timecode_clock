@@ -1,5 +1,7 @@
 # Task: flywheel and frame lock
 
+**Done 2026-12-23.**
+
 Implement the state table and "Stop, hold and tube saver" rules in `notes/ltc-design.md`, in a new library with no Arduino dependency in its logic.
 
 ## Requirements

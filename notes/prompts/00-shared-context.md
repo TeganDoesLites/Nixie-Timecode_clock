@@ -9,7 +9,7 @@ A Nixie clock that reads SMPTE LTC audio and shows HH MM SS FF on 8 IN-14 tubes,
 
 ## Rules
 - No dynamic allocation in our code, no `String`.
-- Pins and hardware constants go in `include/hardware.h` only.
+- Pins and hardware constants go in `include/hardware.h` only. Settings the owner may want to change go in `include/settings.h`.
 - ISRs stay short. Nothing in `loop()` blocks: no `delay()`.
 - LTC decoding comes first. No feature may cost edges.
 - Do not guess pinouts, register behaviour or library support. Check the datasheet or library source.

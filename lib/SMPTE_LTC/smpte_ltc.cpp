@@ -11,8 +11,9 @@ static volatile uint32_t last_us    = 0;
 static volatile bool     overflowed = false;
 static uint32_t          overflows  = 0;
 static LtcDecoder        decoder;
+static LtcEdgeTap        tap = 0;
 
-void ltc_isr_edge(void) {
+static void ltc_isr_edge(void) {
     uint32_t now   = micros();
     uint32_t delta = now - last_us;
     last_us        = now;
@@ -44,6 +45,7 @@ bool ltc_get_frame(LTCFrame *out) {
     while (edge_read != edge_write) {
         uint32_t interval = edge_buf[edge_read];
         edge_read = (uint8_t)(edge_read + 1u);
+        if (tap) tap(interval);
         if (decoder.feed(interval, out)) return true;
     }
     return false;
@@ -57,5 +59,7 @@ bool ltc_silent(void) {
 }
 
 bool ltc_flush(LTCFrame *out) { return decoder.flush(out); }
+
+void ltc_set_tap(LtcEdgeTap t) { tap = t; }
 
 uint32_t ltc_overflow_count(void) { return overflows; }

@@ -9,8 +9,7 @@ Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not i
 | Pin | Net | Goes to | Status |
 |---|---|---|---|
 | 3 | LTC_IN | Comparator output, 3.3 V | FW |
-| 5 | LED_TUBE_3V3 | 74HCT125 input, tube base LEDs | FW |
-| 6 | LED_COLON_3V3 | 74HCT125 input, colon LEDs | FW |
+| 11 (DMA capable) | LED_TUBE_3V3 | 74HCT125 input, the whole LED chain | FW |
 | 7 | PSU_EN | Control input of the 170 V supply | FW |
 | 8 | HV_BL_3V3 | 12 V level shifter, to BL | FW |
 | 10 | HV_LE_3V3 | 12 V level shifter, to LE | FW |
@@ -36,7 +35,7 @@ All pins are 3.3 V and **not 5 V tolerant**.
 |---|---|---|
 | 12 V in | USB-C through a PD trigger set to 12 V, then a 2 A fuse. Feeds everything below and the Grand Central DC jack | Decided, not built |
 | 3.3 V | Microcontroller, comparator output, knob | From the board |
-| 5 V | 74HCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A is a guess, size it from the LED datasheets |
+| 5 V | 74HCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A. All 30 LEDs full on is estimated at about 1.8 A |
 | 12 V (10.8-13.2 V) | HV5530 VDD and POL, level shifters, 170 V module | From USB-C |
 | 170 V | Tube and colon anodes, through one resistor each | Your 170 V module, switched by PSU_EN |
 | GND | Common to all of the above | |
@@ -134,12 +133,17 @@ U4 OUT4 to OUT32 are spare. Each colon is two IN-3 lamps in parallel in a glass 
 
 ## LEDs
 
-| Net | From | To |
-|---|---|---|
-| LED_TUBE_5V | 74HCT125 output (input from pin 5) | 8 x IN-PI554FCH under the tubes, chained |
-| LED_COLON_5V | 74HCT125 output (input from pin 6) | 3 x SK6812 side LEDs, chained |
+One SK6812 RGBW chain from the 74HCT125 output (input from pin 11), in this order. One 100 nF capacitor at each LED.
 
-One 100 nF capacitor at each LED. The single-chain plan (prompt 06) is still open.
+| Ref | Count | Where | Part |
+|---|---|---|---|
+| D11-D18 | 8 | Under the tubes | SK6812 RGBW 5050, about 3000 K (Adafruit 2757 or 2760) or 4500 K (2758) |
+| D19-D34 | 16 | Sides of the tube glass, two per tube | Side-facing RGBW. **Part not chosen** |
+| D35-D40 | 6 | Colons, two each | Same as D19-D34 |
+
+The side LEDs are drawn with the 6-pin pinout of the [Normand SK6812SIDE-FRGBW](https://www.normandled.com/upload/202011/SK6812SIDE-FRGBW%20LED%20Datasheet.pdf). Its white is 5500-7500 K, so do not buy that one: a warm part must match its pinout, or the symbol must change.
+
+LED data is sent by DMA (Adafruit DMA neopixel library, pin 11), so LED updates do not block interrupts. Not yet tried on hardware.
 
 ## LTC audio
 

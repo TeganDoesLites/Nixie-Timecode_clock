@@ -1,7 +1,7 @@
 # Task: DMA lighting, scrub wave, status colours, screen backlight
 
 ## Do
-- Replace interrupt-blocking NeoPixel output with DMA. Check which Grand Central pins the chosen library supports before assigning pins.
+- Done: DMA output, `lib/NixieLighting` uses Adafruit_NeoPixel_ZeroDMA on pin 11. Still to do: the rest of this list.
 - One chain on one data line: tube base (8), tube halo rings (16, two per tube), colons (count not final), screen backlight (18, clockwise). All RGBW. See "Single LED chain" and "Tube halo rings" in `notes/display-and-lighting.md`.
 - Ring colour and brightness are settable separately from the base LEDs.
 - Fast-scrub wave and status colours exactly as in `notes/display-and-lighting.md`. The backlight can match the wave.

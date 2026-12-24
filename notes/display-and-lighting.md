@@ -65,7 +65,8 @@ Sources: [Inolux IN-PI4818 v1.3](https://www.inolux-corp.com/datasheet/SMDLED/Ad
 | 0 low | 0.75-1.05 | at least 0.8 | 0.8-1.05 |
 | 1 low | 0.45-0.75 | at least 0.2 | 0.45-0.75 |
 
-- Target: 0 = 0.33 high / 1.0 low, 1 = 0.67 high / 0.67 low (4 bits per LED bit at 3.0 MHz). Check what the DMA library actually sends.
+- Target: 0 = 0.33 high / 1.0 low, 1 = 0.67 high / 0.67 low (4 bits per LED bit at 3.0 MHz).
+- What the DMA library (1.3.3) actually sends: 3 bits per LED bit at 2.4 MHz, so 0 = 0.42 high / 0.83 low (in spec) and 1 = 0.83 high / 0.42 low (about 0.08 us outside the SK6812RGBW limits). Test on the real LEDs; if they misread, send our own encoding.
 - Reset: more than 80 us low.
 - Colour order: Inolux sends G,R,B,W. The SK6812 sheet says R,G,B,W, while the current code uses G,R,B,W. Test on hardware; make the order settable per section.
 - White: tubes are natural white (about 4500 K), Inolux is 5500-10000 K. Expect a visible mismatch.

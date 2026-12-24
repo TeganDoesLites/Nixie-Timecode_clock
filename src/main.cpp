@@ -56,13 +56,11 @@ static void set_supply(bool on) {
 }
 
 static void set_lighting(uint8_t r, uint8_t g, uint8_t b, uint8_t w) {
-    lighting_set_all_tubes(r, g, b, w);
-    for (uint8_t i = 0; i < NEOPIXEL_COLONS_COUNT; i++) lighting_set_colon(i, r, g, b, w);
+    lighting_set_all(r, g, b, w);
     lighting_show();
 }
 
-// Status colours are in settings.h. Only written on a change, because an LED
-// update blocks interrupts and can cost an LTC frame.
+// Status colours are in settings.h. Only written when the state changes.
 static void update_lighting(FlyState state, bool asleep) {
     if (!asleep && state == FLY_LOCKING) return;
     int want = asleep ? -2 : (int)state;
@@ -319,8 +317,8 @@ void setup(void) {
     memset(shown, NIXIE_BLANK, sizeof(shown));
     hv5530_init(NIXIE_SPI_CS_PIN, NIXIE_BLANK_PIN);
     hv5530_set_brightness(TUBE_BRIGHTNESS);
-    lighting_init(NEOPIXEL_TUBES_PIN,  NEOPIXEL_TUBES_COUNT,
-                  NEOPIXEL_COLONS_PIN, NEOPIXEL_COLONS_COUNT);
+    if (!lighting_init(NEOPIXEL_PIN, NEOPIXEL_COUNT))
+        Serial.println("LED output failed to start");
     ltc_init(LTC_INPUT_PIN);
 
     fly.settings.freewheel_on_loss = FREEWHEEL_ON_LOSS;

@@ -1,6 +1,6 @@
 # LTC design
 
-**Goal:** read and display LTC audio from any source (not necessarily a CDJ; Pioneer CDJs are not believed to output LTC themselves), clean it up and pass it on, and cope with bad data.
+**Goal:** read and display LTC audio from any source, clean it up and pass it on, and cope with bad data.
 
 ## Signal path
 
@@ -14,8 +14,8 @@ LTC in -> protect + active balanced receiver -> comparator with hysteresis -+-> 
 ## Pass-through (decided: analog reshaping)
 
 - Restores level and edges with only microseconds of delay, and works even if the firmware crashes. Bad data passes through unchanged.
-- Filter the output to rounded edges (about 40 us rise time; from memory, verify against SMPTE ST 12-1).
-- Proposed: a relay that connects input to output when unpowered.
+- Filter the output to rounded edges. Designed for about 24 us rise time; 25 us +/- 5 us is quoted by a secondary source, not yet checked against SMPTE ST 12-1.
+- A relay connects input to output when unpowered (in the schematic, "LTC output" sheet).
 - Use an active balanced receiver on the input. Transformers lose the low frequencies present at slow scrub speeds. An output isolation transformer is an option.
 - Keep the audio section away from the Nixie high-voltage supply.
 
@@ -29,7 +29,6 @@ The clock can also generate its own LTC. At 30 fps that is at most 4,800 transit
 |---|---|---|
 | Video sync (black burst or tri-level) | Frame-exact lock to the video system | 75 ohm input and a sync separator such as LMH1981 |
 | Incoming LTC | Follows the source, carries on at that rate if it drops | None |
-| GPS pulse per second | Long-term drift and time of day, but not video frame alignment | GPS module and antenna |
 | DS3231 (32 kHz output) | About 0.17 s/day drift at 2 ppm | Already planned |
 
 For comparison, a 20 ppm crystal drifts about 1.7 s/day. At 29.97 drop-frame the count still slips from wall-clock time by about 86 ms/day, so re-set daily.

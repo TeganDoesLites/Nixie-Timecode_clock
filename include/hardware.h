@@ -22,7 +22,7 @@
 // while the pin is floating (reset, programming).
 // ---------------------------------------------------------------------------
 #define PSU_ENABLE_PIN          7
-#define PSU_ON_LEVEL            HIGH // unconfirmed: check the supply
+#define PSU_ON_LEVEL            HIGH // through Q2 and Q1, see the schematic
 
 // ---------------------------------------------------------------------------
 // Power loss: a capacitor holds the board up while usage is saved
@@ -30,7 +30,7 @@
 // capacitor are wired: a floating pin reads anything.
 // ---------------------------------------------------------------------------
 #define POWER_SENSE_FITTED      0
-#define POWER_SENSE_PIN         A3   // VIN through 100k over 27k
+#define POWER_SENSE_PIN         A3   // 12 V rail through 100k over 27k
 #define POWER_SENSE_TOP_OHMS    100000UL
 #define POWER_SENSE_BOTTOM_OHMS 27000UL
 
@@ -41,7 +41,7 @@
 #define LTC_INPUT_PIN           3    // interrupt-capable
 
 // ---------------------------------------------------------------------------
-// LED chain, through a 74HCT125 (3.3 V to 5 V). SK6812 RGBW, in chain order:
+// LED chain, through an SN74AHCT125 (3.3 V to 5 V). SK6812 RGBW, in chain order:
 // under the tubes, sides of the tube glass, colons.
 // ---------------------------------------------------------------------------
 #define NEOPIXEL_PIN            11   // one of the pins that can send the data by DMA

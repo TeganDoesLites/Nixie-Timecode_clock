@@ -4,8 +4,8 @@
 // Decides from the input voltage whether the clock has lost power and is
 // running down the hold-up capacitor. No Arduino dependency.
 
-#define POWER_GOOD_MV  8000u
-#define POWER_LOST_MV  7500u
+#define POWER_GOOD_MV  10500u
+#define POWER_LOST_MV  9500u
 #define POWER_SAMPLES  5u        // readings in a row before believing one
 
 enum PowerState {

@@ -6,7 +6,9 @@ Shows the shape of the incoming signal, sampled **before the comparator** (scale
 
 Verdicts: clean (slightly rounded edges are normal), low level, clipped, noisy, distorted, jittery.
 
-## Display choice (leaning, not final)
+## Display choice (decided 2026-12-24: both designed in)
+
+The schematic has a socket for the DOGL128S-6 and a header for the Adafruit 4311 on one shared bus, so either or both can be fitted.
 
 **EA DOGL128S-6** ([datasheet](https://www.lcd-module.de/eng/pdf/grafik/dogl128-6e.pdf)): 128x64, 68 x 51 mm, black background (`S` version), backlight sold separately so we can build our own. It needs a backlight to be readable. Stock and price not checked. Give it its own SPI bus so it does not hold up the tube drivers.
 

@@ -1,0 +1,25 @@
+(version 1)
+
+# Inner layers. Clearance can be tighter than outside because the copper is
+# buried; tracks must be wider because it is thinner (0.5 oz) and cools worse.
+(rule "Inner HV clearance"
+  (layer inner)
+  (condition "A.NetClass == 'HV_170V' || A.NetClass == 'HV_CATHODE' || B.NetClass == 'HV_170V' || B.NetClass == 'HV_CATHODE'")
+  (constraint clearance (min 0.25mm)))
+
+(rule "Inner 12 V width"
+  (layer inner)
+  (condition "A.NetClass == 'PWR_12V'")
+  (constraint track_width (min 3mm) (opt 3mm)))
+
+(rule "Inner 5 V width"
+  (layer inner)
+  (condition "A.NetClass == 'PWR_5V'")
+  (constraint track_width (min 4mm) (opt 4mm)))
+
+# The high voltage classes ask for 0.6 mm clearance, which the HV5530 pads are
+# too close together to allow. Relax it to 0.2 mm inside those four footprints'
+# courtyards only.
+(rule "HV5530 pad escape"
+  (condition "A.intersectsCourtyard('U1') || A.intersectsCourtyard('U2') || A.intersectsCourtyard('U3') || A.intersectsCourtyard('U4')")
+  (constraint clearance (min 0.2mm)))

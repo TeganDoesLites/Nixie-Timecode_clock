@@ -9,7 +9,7 @@ Status: **FW** = the firmware uses it now. **Proposed** = a suggested pin, not i
 | Pin | Net | Goes to | Status |
 |---|---|---|---|
 | 3 | LTC_IN | Comparator output, 3.3 V | FW |
-| 11 (DMA capable) | LED_TUBE_3V3 | 74HCT125 input, the whole LED chain | FW |
+| 11 (DMA capable) | LED_TUBE_3V3 | SN74AHCT125 input, the whole LED chain | FW |
 | 7 | PSU_EN | Control input of the 170 V supply | FW |
 | 8 | HV_BL_3V3 | 12 V level shifter, to BL | FW |
 | 10 | HV_LE_3V3 | 12 V level shifter, to LE | FW |
@@ -35,7 +35,7 @@ All pins are 3.3 V and **not 5 V tolerant**.
 |---|---|---|
 | 12 V in | USB-C through a PD trigger set to 12 V, then a 2 A fuse. Feeds everything below and the Grand Central DC jack | Decided, not built |
 | 3.3 V | Microcontroller, comparator output, knob | From the board |
-| 5 V | 74HCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A. All 30 LEDs full on is estimated at about 1.8 A |
+| 5 V | SN74AHCT125 and LEDs. **A 12 V to 5 V module, not the board's 5V pin** | 3 A. All 30 LEDs full on is estimated at about 1.8 A |
 | 12 V (10.8-13.2 V) | HV5530 VDD and POL, level shifters, 170 V module | From USB-C |
 | 170 V | Tube and colon anodes, through one resistor each | Your 170 V module, switched by PSU_EN |
 | GND | Common to all of the above | |
@@ -49,13 +49,27 @@ Keeps the microcontroller alive long enough to save cathode usage when power is 
 | HOLDUP | Capacitor plus side (10,000 uF, 25 V). Minus side to GND |
 | VIN | Board `VIN` pin. 47 ohm, 1 W to HOLDUP |
 | Diode | 1N5817 across the 47 ohm: anode on HOLDUP, striped end (cathode) on VIN |
-| VIN_SENSE | `VIN`, 100k, then pin A3. From A3: 27k to GND and 10 nF to GND |
+| VIN_SENSE | `+12V` rail, 100k, then pin A3. From A3: 27k to GND and 10 nF to GND |
 
 The resistor limits the charging surge and the diode lets the capacitor discharge freely. Feed the 170 V module, the 5 V module and the driver chips from the 12 V rail, never from `VIN`, or they drain the capacitor.
 
-Then set `POWER_SENSE_FITTED` to 1 in `include/hardware.h`. When `VIN` falls below 7.5 V the firmware turns off the 170 V supply and LEDs and saves to flash. At a guessed 100 mA board draw the capacitor gives about 250 ms after that, and writing the record takes a few ms. Measure the real draw.
+Then set `POWER_SENSE_FITTED` to 1 in `include/hardware.h`. The sense is on the 12 V rail, ahead of the diode in the Grand Central DC jack, so it drops as soon as power goes. When it falls below 9.5 V the firmware turns off the 170 V supply and LEDs and saves to flash. At a guessed 100 mA board draw the capacitor gives about 250 ms after that, and writing the record takes a few ms. Measure the real draw.
 
 Test before trusting it: with the tubes disconnected and a USB serial monitor connected, unplug the 12 V supply and check that "power lost: usage saved" appears. Then unplug both, restore power and check for "tube usage restored".
+
+## Protection and series parts
+
+| Parts | Value | Why |
+|---|---|---|
+| R46-R50 | 1k, in series after D11, D8, D10, D51, D52 | Limits current into the buffer and level shifters when the board runs on USB with 12 V off |
+| R30-R45 | 68k, one in each decimal point cathode | With the 20k anode resistor gives about 0.3 mA (the point's rating), assuming 145 V across the tube |
+| R53 | 330R, buffer output to the first LED | Protects the first data input |
+| R52 | 1M, 250 V rating, 170 V to GND | Bleeds the 170 V rail after switch-off |
+| R4, R51, C49, C48 | 100k, 47k, 1u, 100n around Q1 | Turns the 170 V module's supply on over several ms to limit the surge. Calculated, not simulated |
+| C9, C10 | 1u film, 63 V | Survives phantom power on the timecode input |
+
+- Use a USB-C supply that lists 12 V. Many do not, and the trigger then gives a lower voltage.
+- Before ordering: test one colon to see that both lamps light, and measure the 170 V module and one tube's digit current (20k may be high; the digits are rated 2-3.5 mA).
 
 ## 170 V supply control
 
@@ -133,7 +147,7 @@ U4 OUT4 to OUT32 are spare. Each colon is two IN-3 lamps in parallel in a glass 
 
 ## LEDs
 
-One SK6812 RGBW chain from the 74HCT125 output (input from pin 11), in this order. One 100 nF capacitor at each LED.
+One SK6812 RGBW chain from the SN74AHCT125 output (input from pin 11), in this order. One 100 nF capacitor at each LED.
 
 | Ref | Count | Where | Part |
 |---|---|---|---|
@@ -165,3 +179,38 @@ Never wire raw LTC to a microcontroller pin.
 2. POL reads 12 V on all four chips. BL reads low in reset.
 3. Supply output disconnected from the tubes, run the firmware and check CLK, DATA, LE and BL swing 0-12 V.
 4. With a low current-limited test voltage through a resistor and LED on an output, feed timecode and confirm the cathode map digit by digit.
+
+## PCB trace widths and clearances
+
+Set as net classes in `hardware/nixie-clock.kicad_pro`, so KiCad applies them when routing. Board: 4 layers (signal, ground, power, signal), 1.6 mm, 1 oz outer and 0.5 oz inner.
+
+| Net class | Nets | Track (mm) | Clearance (mm) | Via / drill (mm) |
+|---|---|---|---|---|
+| HV_170V | `HV_170V`, the 11 anode nets after the resistors | 0.5 | 0.6 | 0.8 / 0.4 |
+| HV_CATHODE | `H10_*`, `H1_*`, `M10_*`, `M1_*`, `S10_*`, `S1_*`, `F10_*`, `F1_*`, `COLON*` (99 driver nets) and the 16 decimal point tube pins | 0.3 | 0.6 | 0.6 / 0.3 |
+| PWR_12V | `12V_RAW`, `+12V`, `VIN`, `HOLDUP` | 1.5 | 0.25 | 1.0 / 0.5 |
+| PWR_HV_FEED | `Net-(Q1-D)`, the switched 12 V to the 170 V module | 0.8 | 0.25 | 1.0 / 0.5 |
+| PWR_5V | `+5V` (use a copper pour) | 2.0 | 0.25 | 1.0 / 0.5 |
+| GROUND | `GND` (use the ground plane) | 0.5 | 0.2 | 0.8 / 0.4 |
+| Default | everything else: logic, LED data, LTC, `+3V3` | 0.25 | 0.2 | 0.6 / 0.3 |
+
+- Neck the wide tracks down where they meet small pads. Use several vias where a power net changes layer.
+- `hardware/nixie-clock.kicad_dru` relaxes clearance to 0.2 mm inside the HV5530 courtyards only.
+- The 0.6 mm high voltage clearance assumes solder mask over the tracks. Keep bare pads and test points on those nets farther apart (about 1.25 mm).
+- Anode and `Net-(Q1-D)` names are generated by KiCad from part references. If parts are renumbered, check the classes still match.
+
+### Inner layers
+
+The two inner layers are meant to be planes. If a track has to go there:
+
+| Nets | Inner track (mm) | Inner clearance (mm) |
+|---|---|---|
+| PWR_12V | 3.0 | 0.25 |
+| PWR_HV_FEED | 0.8 | 0.25 |
+| PWR_5V | 4.0 (better as a plane) | 0.25 |
+| HV_170V | 0.5 | 0.25 |
+| HV_CATHODE | 0.3 | 0.25 |
+| Logic and the rest | 0.25 | 0.2 |
+
+Widths are for about 10 C rise in 0.5 oz copper (IPC-2221 internal formula). Set in `hardware/nixie-clock.kicad_dru`.
+

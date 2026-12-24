@@ -259,9 +259,117 @@
         "pcb_color": "rgba(0, 0, 0, 0.000)",
         "priority": 2147483647,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
-        "track_width": 0.2,
+        "track_width": 0.25,
         "via_diameter": 0.6,
         "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.6,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HV_170V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.6,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "HV_CATHODE",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 1,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.3,
+        "via_diameter": 0.6,
+        "via_drill": 0.3,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_12V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.5,
+        "via_diameter": 1.0,
+        "via_drill": 0.5,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_HV_FEED",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.8,
+        "via_diameter": 1.0,
+        "via_drill": 0.5,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.25,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "PWR_5V",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 2.0,
+        "via_diameter": 1.0,
+        "via_drill": 0.5,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "GROUND",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.5,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
         "wire_width": 6
       }
     ],
@@ -270,7 +378,88 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "HV_170V",
+        "pattern": "HV_170V"
+      },
+      {
+        "netclass": "HV_170V",
+        "pattern": "Net-(N*-PadA)"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "H1_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "H10_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "M1_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "M10_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "S1_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "S10_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "F1_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "F10_*"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "COLON*"
+      },
+      {
+        "netclass": "PWR_12V",
+        "pattern": "+12V"
+      },
+      {
+        "netclass": "PWR_12V",
+        "pattern": "/Power/12V_RAW"
+      },
+      {
+        "netclass": "PWR_12V",
+        "pattern": "/Power/VIN"
+      },
+      {
+        "netclass": "PWR_12V",
+        "pattern": "/Power/HOLDUP"
+      },
+      {
+        "netclass": "PWR_HV_FEED",
+        "pattern": "/Power/Net-(Q1-D)"
+      },
+      {
+        "netclass": "PWR_HV_FEED",
+        "pattern": "Net-(Q1-D)"
+      },
+      {
+        "netclass": "PWR_5V",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "GROUND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "HV_CATHODE",
+        "pattern": "Net-(N*-Pad?HDP)"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

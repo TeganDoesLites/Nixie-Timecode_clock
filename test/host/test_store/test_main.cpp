@@ -89,8 +89,8 @@ static void test_power(void) {
     TEST_ASSERT_EQUAL(POWER_GOOD, feed(p, 4000, 4));       // short dip
     TEST_ASSERT_EQUAL(POWER_GOOD, feed(p, 11600, 1));
     TEST_ASSERT_EQUAL(POWER_LOST, feed(p, 4000, 5));
-    TEST_ASSERT_EQUAL(POWER_LOST, feed(p, 7700, 50));      // hysteresis
-    TEST_ASSERT_EQUAL(POWER_GOOD, feed(p, 9000, 5));
+    TEST_ASSERT_EQUAL(POWER_LOST, feed(p, 10000, 50));     // hysteresis
+    TEST_ASSERT_EQUAL(POWER_GOOD, feed(p, 11000, 5));
 }
 
 int main(int, char **) {
